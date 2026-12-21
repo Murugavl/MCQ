@@ -59,19 +59,36 @@ const VALID_ROUTES: PageRoute[] = [
   'settings',
 ];
 
+function routeToPath(page: PageRoute): string {
+  return page === 'home' ? '/' : `/${page}`;
+}
+
+function pathToRoute(pathname: string): PageRoute | null {
+  const cleaned = pathname.replace(/^\/+|\/+$/g, '').split('/')[0];
+  if (!cleaned) return 'home';
+  if (cleaned === 'questions') return 'admin';
+  if (VALID_ROUTES.includes(cleaned as PageRoute)) {
+    return cleaned as PageRoute;
+  }
+  return null;
+}
+
 function getInitialRoute(
   hasActiveSession: boolean,
   hasHistory: boolean
 ): PageRoute {
+  // Gracefully migrate legacy hash URLs (e.g., /#/dashboard -> /dashboard)
   const rawHash = window.location.hash.replace(/^#\/?/, '').split('?')[0];
-  if (rawHash === 'questions') return 'admin';
-  const hash = rawHash as PageRoute;
-  if (VALID_ROUTES.includes(hash)) {
-    if (hash === 'quiz' && !hasActiveSession) return 'start-quiz';
-    if (hash === 'results' && !hasHistory) return 'dashboard';
-    return hash;
+  const fromHash = rawHash ? pathToRoute(`/${rawHash}`) : null;
+  const resolved = fromHash ?? pathToRoute(window.location.pathname) ?? 'home';
+
+  if (fromHash) {
+    window.history.replaceState(null, '', routeToPath(resolved));
   }
-  return 'home';
+
+  if (resolved === 'quiz' && !hasActiveSession) return 'start-quiz';
+  if (resolved === 'results' && !hasHistory) return 'dashboard';
+  return resolved;
 }
 
 export type BackendStatus = 'checking' | 'connected' | 'unconfigured' | 'offline';
@@ -282,33 +299,27 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     saveAdminAuth(isAdminAuthenticated);
   }, [isAdminAuthenticated]);
 
-  // Keep hash synchronized with currentPage
+  // Keep clean browser pathname synchronized with currentPage (no # hash)
   const navigate = useCallback((page: PageRoute) => {
     setCurrentPage(page);
-    const desiredHash = `#/${page}`;
-    if (window.location.hash !== desiredHash) {
-      window.history.pushState(null, '', desiredHash);
+    const desiredPath = routeToPath(page);
+    if (window.location.pathname !== desiredPath || window.location.hash) {
+      window.history.pushState(null, '', desiredPath);
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
   useEffect(() => {
-    const handleHashChange = () => {
-      const rawHash = window.location.hash.replace(/^#\/?/, '').split('?')[0];
-      if (rawHash === 'questions') {
-        setCurrentPage('admin');
-        return;
-      }
-      const hash = rawHash as PageRoute;
-      if (!VALID_ROUTES.includes(hash)) return;
-      if (hash === 'quiz' && !activeSessionRef.current) {
+    const handlePopState = () => {
+      const resolved = pathToRoute(window.location.pathname) ?? 'home';
+      if (resolved === 'quiz' && !activeSessionRef.current) {
         setCurrentPage('start-quiz');
         return;
       }
-      setCurrentPage(hash);
+      setCurrentPage(resolved);
     };
-    window.addEventListener('hashchange', handleHashChange);
-    return () => window.removeEventListener('hashchange', handleHashChange);
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
   }, []);
 
   // Finalize quiz helper

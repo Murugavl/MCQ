@@ -33,6 +33,16 @@ app.add_middleware(
 )
 
 
+@app.get("/", tags=["Health"])
+def root() -> dict[str, str]:
+    return {
+        "name": "PrepDesk MCQ Practice API",
+        "status": "ok",
+        "health": "/api/health",
+        "docs": "/docs",
+    }
+
+
 @app.get("/api/health", tags=["Health"])
 def health_check() -> dict[str, str]:
     if not settings.has_real_mongo_uri:
