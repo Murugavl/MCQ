@@ -1,6 +1,7 @@
 import type { AppSettings, Question, QuestionDraft, QuizResult } from '../types';
 
-const API_BASE = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '');
+const rawApiUrl = (import.meta.env.VITE_API_URL || '/api').trim().replace(/\/+$/, '');
+const API_BASE = rawApiUrl.endsWith('/api') ? rawApiUrl : `${rawApiUrl}/api`;
 const TOKEN_KEY = 'prepdesk_admin_token_v1';
 
 export function getStoredAdminToken(): string | null {

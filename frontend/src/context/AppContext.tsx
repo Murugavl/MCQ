@@ -399,31 +399,34 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const categories = useMemo(() => getUniqueCategories(questions), [questions]);
 
-  // Admin authentication (uses FastAPI JWT + bcrypt when MongoDB is connected)
+  // Admin authentication — always attempts the live backend so cold-start wakeups work
   const loginAdmin = useCallback(
     async (username: string, password: string): Promise<{ ok: boolean; error?: string }> => {
-      if (isDbConnectedRef.current) {
-        try {
-          const res = await api.login(username.trim(), password);
-          setStoredAdminToken(res.accessToken);
-          setIsAdminAuthenticated(true);
-          showToast('success', 'Signed in to Admin Panel');
-          return { ok: true };
-        } catch (err) {
-          return {
-            ok: false,
-            error: err instanceof Error ? err.message : 'Invalid username or password.',
-          };
+      try {
+        const res = await api.login(username.trim(), password);
+        setStoredAdminToken(res.accessToken);
+        setIsAdminAuthenticated(true);
+        if (!isDbConnectedRef.current) {
+          void refreshBackendConnection();
         }
+        showToast('success', 'Signed in to Admin Panel');
+        return { ok: true };
+      } catch (err) {
+        const message = err instanceof Error ? err.message : '';
+        if (
+          message.toLowerCase().includes('invalid username or password') ||
+          message.toLowerCase().includes('invalid authentication')
+        ) {
+          return { ok: false, error: 'Invalid username or password. Please try again.' };
+        }
+        return {
+          ok: false,
+          error:
+            'Admin sign-in is temporarily unavailable. Please try again later or contact the site administrator.',
+        };
       }
-
-      return {
-        ok: false,
-        error:
-          'Admin sign-in is temporarily unavailable. Please try again later or contact the site administrator.',
-      };
     },
-    [showToast]
+    [refreshBackendConnection, showToast]
   );
 
   const logoutAdmin = useCallback(() => {
