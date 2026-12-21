@@ -49,6 +49,7 @@ import {
 } from '../utils/quizHelpers';
 
 const VALID_ROUTES: PageRoute[] = [
+  'home',
   'dashboard',
   'study',
   'start-quiz',
@@ -70,7 +71,7 @@ function getInitialRoute(
     if (hash === 'results' && !hasHistory) return 'dashboard';
     return hash;
   }
-  return 'dashboard';
+  return 'home';
 }
 
 export type BackendStatus = 'checking' | 'connected' | 'unconfigured' | 'offline';
@@ -211,7 +212,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       const health = await api.health();
       if (health.status === 'ok' && health.database === 'connected') {
         setBackendStatus('connected');
-        setBackendMessage(`Connected to MongoDB Atlas (${health.databaseName ?? 'prepdesk_mcq'})`);
+        setBackendMessage('Connected and syncing across devices.');
 
         const [remoteQuestions, remoteHistory, remoteProgress, remoteSettings] =
           await Promise.all([
@@ -244,13 +245,11 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         }
       } else {
         setBackendStatus('unconfigured');
-        setBackendMessage(
-          health.message || 'Set MONGODB_URI in backend/.env and restart FastAPI.'
-        );
+        setBackendMessage('Cloud sync is currently unavailable. Your progress is saved in this browser.');
       }
     } catch {
       setBackendStatus('offline');
-      setBackendMessage('FastAPI backend not reachable — using browser LocalStorage fallback.');
+      setBackendMessage('Cloud sync is currently unavailable. Your progress is saved in this browser.');
     }
   }, []);
 
@@ -326,7 +325,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
       if (isDbConnectedRef.current) {
         void api.saveQuizResult(result).catch(() => {
-          showToast('warning', 'Saved locally only', 'Could not sync quiz result to MongoDB Atlas.');
+          showToast('warning', 'Saved locally only', 'Unable to sync your result right now.');
         });
       }
 
@@ -397,7 +396,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           const res = await api.login(username.trim(), password);
           setStoredAdminToken(res.accessToken);
           setIsAdminAuthenticated(true);
-          showToast('success', 'Signed in to Admin Panel', 'Authenticated with MongoDB Atlas.');
+          showToast('success', 'Signed in to Admin Panel');
           return { ok: true };
         } catch (err) {
           return {
@@ -407,11 +406,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         }
       }
 
-      // Offline LocalStorage fallback when backend/MongoDB isn't configured yet
       return {
         ok: false,
         error:
-          'Backend MongoDB Atlas is not connected yet. Set MONGODB_URI in backend/.env, run seed.py, and start FastAPI to enable server-side admin login.',
+          'Admin sign-in is temporarily unavailable. Please try again later or contact the site administrator.',
       };
     },
     [showToast]
@@ -448,7 +446,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           .createQuestion(draft)
           .then((saved) => {
             setQuestions((prev) => [...prev, saved]);
-            showToast('success', 'Question saved to MongoDB Atlas');
+            showToast('success', 'Question added successfully');
           })
           .catch((err) => {
             showToast(
@@ -478,7 +476,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
             }
             showToast(
               'success',
-              `Imported ${res.added} question${res.added === 1 ? '' : 's'} to MongoDB`,
+              `Imported ${res.added} question${res.added === 1 ? '' : 's'}`,
               res.skipped > 0
                 ? `Skipped ${res.skipped} duplicate${res.skipped === 1 ? '' : 's'}.`
                 : undefined
@@ -543,7 +541,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           .updateQuestion(id, draft)
           .then((updated) => {
             setQuestions((prev) => prev.map((q) => (q.id === id ? updated : q)));
-            showToast('success', 'Question updated in MongoDB Atlas');
+            showToast('success', 'Question updated successfully');
           })
           .catch((err) => {
             showToast(
@@ -616,7 +614,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           .then(() => {
             setQuestions((prev) => prev.filter((q) => q.id !== id));
             setSeenQuestionIds((prev) => prev.filter((seenId) => seenId !== id));
-            showToast('info', 'Question deleted from MongoDB Atlas');
+            showToast('info', 'Question deleted');
           })
           .catch((err) => {
             showToast(
@@ -643,7 +641,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
             const idSet = new Set(ids);
             setQuestions((prev) => prev.filter((q) => !idSet.has(q.id)));
             setSeenQuestionIds((prev) => prev.filter((seenId) => !idSet.has(seenId)));
-            showToast('info', `Deleted ${ids.length} question${ids.length === 1 ? '' : 's'} from MongoDB`);
+            showToast('info', `Deleted ${ids.length} question${ids.length === 1 ? '' : 's'}`);
           })
           .catch((err) => {
             showToast(
@@ -669,7 +667,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         .then((res) => {
           setQuestions(res.questions);
           setSeenQuestionIds([]);
-          showToast('success', 'MongoDB question bank reset to default questions');
+          showToast('success', 'Question bank reset to default questions');
         })
         .catch((err) => {
           showToast(
@@ -976,7 +974,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       }
       if (isDbConnectedRef.current) {
         void api.restoreBackup(data).catch(() => {
-          showToast('warning', 'Restored locally only', 'Sign in as admin to restore MongoDB Atlas.');
+          showToast('warning', 'Restored locally only', 'Sign in as admin to sync backup changes.');
         });
       }
       showToast('success', 'Backup restored successfully', `Loaded ${questionsCount} questions.`);

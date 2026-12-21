@@ -97,6 +97,7 @@ export interface AppSettings {
 }
 
 export type PageRoute =
+  | 'home'
   | 'dashboard'
   | 'study'
   | 'start-quiz'

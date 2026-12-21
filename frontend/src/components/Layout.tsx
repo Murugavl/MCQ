@@ -3,6 +3,7 @@ import {
   BarChart3,
   BookOpenCheck,
   GraduationCap,
+  Home,
   LayoutDashboard,
   Lock,
   Menu,
@@ -35,9 +36,10 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   } = useApp();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const isQuizFocusMode = currentPage === 'quiz';
+  const isFullWidthMode = currentPage === 'quiz' || currentPage === 'home';
 
   const navItems: NavItem[] = [
+    { id: 'home', label: 'Home', icon: Home },
     { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
     {
       id: 'study',
@@ -57,8 +59,8 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
     setMobileMenuOpen(false);
   };
 
-  // Distraction-free shell during active quiz
-  if (isQuizFocusMode) {
+  // Full-width shell for Home landing page and distraction-free Quiz screen
+  if (isFullWidthMode) {
     return <div className="min-h-screen bg-slate-50">{children}</div>;
   }
 
@@ -106,7 +108,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
         <div className="flex h-16 shrink-0 items-center gap-3 border-b border-slate-100 px-5">
           <button
             type="button"
-            onClick={() => handleNav('dashboard')}
+            onClick={() => handleNav('home')}
             className="flex items-center gap-2.5 text-left"
           >
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-sm">

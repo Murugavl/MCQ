@@ -4,6 +4,7 @@ import { ErrorBoundary } from './components/ErrorBoundary';
 import { Layout } from './components/Layout';
 import { ToastContainer } from './components/ToastContainer';
 import { Dashboard } from './pages/Dashboard';
+import { Home } from './pages/Home';
 import { StudyQA } from './pages/StudyQA';
 import { AdminPanel } from './pages/AdminPanel';
 import { StartQuiz } from './pages/StartQuiz';
@@ -16,6 +17,8 @@ const AppContent: React.FC = () => {
 
   const renderPage = () => {
     switch (currentPage) {
+      case 'home':
+        return <Home />;
       case 'dashboard':
         return <Dashboard />;
       case 'study':
@@ -31,7 +34,7 @@ const AppContent: React.FC = () => {
       case 'settings':
         return <Settings />;
       default:
-        return <Dashboard />;
+        return <Home />;
     }
   };
 
