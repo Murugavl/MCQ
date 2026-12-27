@@ -18,7 +18,7 @@ MCQ/
 │   ├── requirements.txt       # Python dependencies
 │   ├── seed.py                # One-time idempotent MongoDB Atlas seeder
 │   ├── data/
-│   │   └── questions_seed.json # 1,139 verified Current Affairs 2026 questions
+│   │   └── questions_seed.json # 2,218 Current Affairs and Basic Science questions
 │   └── app/
 │       ├── main.py            # FastAPI entrypoint, CORS, /api/health
 │       ├── config.py          # Loads backend/.env via pydantic-settings
@@ -66,7 +66,7 @@ python -m venv venv
 # Install dependencies
 pip install -r requirements.txt
 
-# One-time seed: uploads all 1,139 questions + bcrypt-hashed admin account
+# One-time seed: uploads all 2,218 questions + bcrypt-hashed admin account
 python seed.py
 
 # Run FastAPI server
@@ -109,7 +109,7 @@ Open `http://localhost:5173/`.
 | `PUT` | `/api/questions/{id}` | Admin | Updates an existing question |
 | `DELETE` | `/api/questions/{id}` | Admin | Deletes a question |
 | `POST` | `/api/questions/bulk-delete` | Admin | Deletes multiple questions |
-| `POST` | `/api/questions/reset` | Admin | Resets DB bank to the 1,139 seed questions |
+| `POST` | `/api/questions/reset` | Admin | Resets DB bank to all 2,218 seed questions |
 | `GET/POST/DELETE` | `/api/history` | Public | Reads, saves, or clears quiz history |
 | `GET/PUT/DELETE` | `/api/progress` | Public | Reads, updates, or resets `seenQuestionIds` |
 | `GET/PUT` | `/api/settings` | Public | Reads or updates default quiz settings |

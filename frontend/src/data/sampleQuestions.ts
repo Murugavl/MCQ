@@ -2,7 +2,7 @@ import type { Question } from '../types';
 import { RRB_CURRENT_AFFAIRS_2026 } from './rrbCurrentAffairs2026';
 import { BSM_BASIC_SCIENCE_2026 } from './bsmBasicScience';
 
-export const DATASET_VERSION = 'rrb-bsm-2026-v10';
+export const DATASET_VERSION = 'rrb-bsm-2026-v11';
 
 export const LEGACY_SAMPLE_IDS = new Set([
   'sample-python-1',

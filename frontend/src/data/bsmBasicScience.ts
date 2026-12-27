@@ -9600,5 +9600,7669 @@ export const BSM_BASIC_SCIENCE_2026: Question[] = [
     "subtopic": "Volume of solid figures",
     "createdAt": "2026-12-26T16:19:00.000Z",
     "updatedAt": "2026-12-26T16:19:00.000Z"
+  },
+  {
+    "text": "A fair coin is tossed once. The probability of a head is",
+    "options": {
+      "A": "1",
+      "B": "1/2",
+      "C": "2",
+      "D": "1/4"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0001",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A die is rolled. The probability of a number greater than 4 is",
+    "options": {
+      "A": "1/6",
+      "B": "1/2",
+      "C": "2/3",
+      "D": "1/3"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The probability of a sure event is",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "1/2",
+      "D": "Infinity"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The probability of an impossible event is",
+    "options": {
+      "A": "1/2",
+      "B": "1",
+      "C": "-1",
+      "D": "0"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A bag has 3 red and 5 blue balls. The probability of drawing red is",
+    "options": {
+      "A": "3/5",
+      "B": "3/8",
+      "C": "5/8",
+      "D": "1/3"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The probability of rain is 0.35. The probability of no rain is",
+    "options": {
+      "A": "0.35",
+      "B": "1.35",
+      "C": "0.65",
+      "D": "0.75"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The probability of drawing a king from a pack of 52 cards is",
+    "options": {
+      "A": "1/13",
+      "B": "1/52",
+      "C": "4/13",
+      "D": "1/4"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The probability of drawing a red face card from 52 cards is",
+    "options": {
+      "A": "1/26",
+      "B": "6/13",
+      "C": "3/26",
+      "D": "1/13"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "For any event A, P(A) + P(not A) =",
+    "options": {
+      "A": "2",
+      "B": "P(A)²",
+      "C": "1",
+      "D": "0"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which of these CANNOT be a probability?",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "1.2",
+      "D": "0.5"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Two coins are tossed. The probability of both heads is",
+    "options": {
+      "A": "1/2",
+      "B": "1/8",
+      "C": "1/4",
+      "D": "3/4"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Two dice are rolled. The probability that the sum is 7 is",
+    "options": {
+      "A": "1/6",
+      "B": "1/9",
+      "C": "1/12",
+      "D": "7/36"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The probability of drawing a spade from a pack of 52 cards is",
+    "options": {
+      "A": "1/2",
+      "B": "1/4",
+      "C": "1/13",
+      "D": "3/4"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A number is chosen from 1 to 20. The probability it is a multiple of 5 is",
+    "options": {
+      "A": "1/10",
+      "B": "1/5",
+      "C": "1/4",
+      "D": "1/20 Subtopic: Favourable outcomes"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Probability",
+    "subtopic": "Basic probability",
+    "id": "bsm-probability-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "When a die is rolled, how many favourable outcomes are there for a prime number?",
+    "options": {
+      "A": "6",
+      "B": "3",
+      "C": "4",
+      "D": "2"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "With two dice, how many favourable outcomes give a sum of 8?",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "When drawing from 52 cards, how many favourable outcomes are there for an ace?",
+    "options": {
+      "A": "4",
+      "B": "13",
+      "C": "12",
+      "D": "1"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "How many favourable outcomes are there for a multiple of 3 when a number from 1 to 30 is chosen?",
+    "options": {
+      "A": "10",
+      "B": "15",
+      "C": "9",
+      "D": "11"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "How many favourable outcomes are there for choosing a vowel from the letters of MATHEMATICS?",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "3"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "In 3 coin tosses, how many favourable outcomes give exactly two heads?",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "1",
+      "D": "4"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "In 3 coin tosses, how many favourable outcomes give at least one head?",
+    "options": {
+      "A": "8",
+      "B": "4",
+      "C": "7",
+      "D": "6"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "If favourable outcomes are 15 out of 60 total, the probability is",
+    "options": {
+      "A": "1/5",
+      "B": "1/3",
+      "C": "1/4",
+      "D": "3/4"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "From 1 to 50, how many favourable outcomes are there for a number divisible by 4?",
+    "options": {
+      "A": "25",
+      "B": "10",
+      "C": "13",
+      "D": "12"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "With two dice, how many favourable outcomes give a product of 12?",
+    "options": {
+      "A": "6",
+      "B": "5",
+      "C": "4",
+      "D": "3"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "With two dice, favourable outcomes for both showing the same number",
+    "options": {
+      "A": "36",
+      "B": "6",
+      "C": "12",
+      "D": "3"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A bag has 4 red, 6 blue and 5 green balls. How many favourable outcomes are there for 'not blue'?",
+    "options": {
+      "A": "6",
+      "B": "10",
+      "C": "11",
+      "D": "9"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "From 1 to 25, how many favourable outcomes are there for a perfect square?",
+    "options": {
+      "A": "6",
+      "B": "10",
+      "C": "5",
+      "D": "4 Subtopic: Total possible outcomes"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Favourable outcomes",
+    "id": "bsm-probability-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Total outcomes when 3 coins are tossed:",
+    "options": {
+      "A": "8",
+      "B": "6",
+      "C": "9",
+      "D": "3"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Total outcomes when two dice are rolled:",
+    "options": {
+      "A": "36",
+      "B": "6",
+      "C": "12",
+      "D": "18"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Total outcomes when one card is drawn from a standard pack:",
+    "options": {
+      "A": "13",
+      "B": "26",
+      "C": "54",
+      "D": "52"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Total outcomes when 4 coins are tossed:",
+    "options": {
+      "A": "12",
+      "B": "16",
+      "C": "4",
+      "D": "8"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Total outcomes when choosing a two-digit number:",
+    "options": {
+      "A": "90",
+      "B": "99",
+      "C": "100",
+      "D": "89"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Total outcomes when a die is rolled and a coin is tossed:",
+    "options": {
+      "A": "18",
+      "B": "12",
+      "C": "6",
+      "D": "8"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Total outcomes when 3 dice are rolled:",
+    "options": {
+      "A": "18",
+      "B": "108",
+      "C": "216",
+      "D": "36"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A box has 5 red, 7 green and 8 yellow balls. Total outcomes for drawing one ball:",
+    "options": {
+      "A": "15",
+      "B": "12",
+      "C": "40",
+      "D": "20"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Total ways to arrange the letters of CAT:",
+    "options": {
+      "A": "3",
+      "B": "12",
+      "C": "6",
+      "D": "9"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Total outcomes when a day of non-leap February is picked:",
+    "options": {
+      "A": "29",
+      "B": "30",
+      "C": "28",
+      "D": "31"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Total ways to select 2 persons from 4:",
+    "options": {
+      "A": "12",
+      "B": "8",
+      "C": "4",
+      "D": "6"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Total outcomes when a letter of the English alphabet is chosen:",
+    "options": {
+      "A": "26",
+      "B": "25",
+      "C": "52",
+      "D": "24"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "P(E) = 3/7 and favourable outcomes are 9. Total outcomes are",
+    "options": {
+      "A": "21",
+      "B": "27",
+      "C": "18",
+      "D": "12"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Probability",
+    "subtopic": "Total possible outcomes",
+    "id": "bsm-probability-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mean of 4, 8, 12, 16 and 20 is",
+    "options": {
+      "A": "14",
+      "B": "11",
+      "C": "13",
+      "D": "12"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Statistics",
+    "subtopic": "Mean",
+    "id": "bsm-statistics-0001",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mean of the first 10 natural numbers is",
+    "options": {
+      "A": "5.5",
+      "B": "6.5",
+      "C": "5",
+      "D": "6"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Statistics",
+    "subtopic": "Mean",
+    "id": "bsm-statistics-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mean of 5 numbers is 18. Four of them are 14, 16, 20 and 22. The fifth is",
+    "options": {
+      "A": "19",
+      "B": "20",
+      "C": "18",
+      "D": "17"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Mean",
+    "id": "bsm-statistics-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mean of 6, 8, 10 and x is 9. Then x =",
+    "options": {
+      "A": "12",
+      "B": "11",
+      "C": "13",
+      "D": "14"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Statistics",
+    "subtopic": "Mean",
+    "id": "bsm-statistics-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mean of x, x+2, x+4 and x+6 is 11. Then x =",
+    "options": {
+      "A": "9",
+      "B": "8",
+      "C": "7",
+      "D": "10"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Statistics",
+    "subtopic": "Mean",
+    "id": "bsm-statistics-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mean of 20 observations is 15. Each is increased by 3. The new mean is",
+    "options": {
+      "A": "20",
+      "B": "18",
+      "C": "17",
+      "D": "19"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Statistics",
+    "subtopic": "Mean",
+    "id": "bsm-statistics-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mean of 40, 45, 50, 55 and 60 is",
+    "options": {
+      "A": "52",
+      "B": "51",
+      "C": "49",
+      "D": "50"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Statistics",
+    "subtopic": "Mean",
+    "id": "bsm-statistics-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mean of 55, 60, 65, 70, 75, 80 and 85 is",
+    "options": {
+      "A": "70",
+      "B": "69",
+      "C": "72",
+      "D": "71"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Statistics",
+    "subtopic": "Mean",
+    "id": "bsm-statistics-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Values 2, 4, 6 have frequencies 3, 2, 5. The mean is",
+    "options": {
+      "A": "5",
+      "B": "4.4",
+      "C": "4",
+      "D": "4.6"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Statistics",
+    "subtopic": "Mean",
+    "id": "bsm-statistics-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "With assumed mean 50 and the sum of deviations 20 for 10 items, the mean is",
+    "options": {
+      "A": "54",
+      "B": "51",
+      "C": "53",
+      "D": "52 Subtopic: Median"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Statistics",
+    "subtopic": "Mean",
+    "id": "bsm-statistics-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The median of 3, 7, 5, 9, 1 is",
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "4",
+      "D": "5"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Statistics",
+    "subtopic": "Median",
+    "id": "bsm-statistics-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The median of 12, 8, 15, 10 is",
+    "options": {
+      "A": "12",
+      "B": "10",
+      "C": "11",
+      "D": "13"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Median",
+    "id": "bsm-statistics-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The median of the first 9 natural numbers is",
+    "options": {
+      "A": "6",
+      "B": "4",
+      "C": "7",
+      "D": "5"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Statistics",
+    "subtopic": "Median",
+    "id": "bsm-statistics-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The median of 2, 2, 3, 4, 10, 12, 13 is",
+    "options": {
+      "A": "3",
+      "B": "6",
+      "C": "4",
+      "D": "5"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Median",
+    "id": "bsm-statistics-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The median of 40, 25, 60, 35, 50, 45 is",
+    "options": {
+      "A": "42.5",
+      "B": "45",
+      "C": "47.5",
+      "D": "40"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Statistics",
+    "subtopic": "Median",
+    "id": "bsm-statistics-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The ordered data 7, 9, x, 15, 21 has median 11. Then x =",
+    "options": {
+      "A": "10",
+      "B": "13",
+      "C": "11",
+      "D": "12"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Median",
+    "id": "bsm-statistics-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "For n = 25 observations, the median is the",
+    "options": {
+      "A": "25th observation",
+      "B": "12.5th observation",
+      "C": "13th observation",
+      "D": "12th observation"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Median",
+    "id": "bsm-statistics-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "For n = 40 observations, the median is the",
+    "options": {
+      "A": "Average of the 19th and 20th",
+      "B": "21st observation",
+      "C": "20th observation",
+      "D": "Average of the 20th and 21st"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Statistics",
+    "subtopic": "Median",
+    "id": "bsm-statistics-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The median of -3, -1, 0, 2, 4, 6 is",
+    "options": {
+      "A": "-1",
+      "B": "1",
+      "C": "2",
+      "D": "0"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Statistics",
+    "subtopic": "Median",
+    "id": "bsm-statistics-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The median of 2.5, 3.5, 4.5, 5.5 and 6.5 is",
+    "options": {
+      "A": "5.5",
+      "B": "4.5",
+      "C": "3.5",
+      "D": "4 Subtopic: Mode"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Statistics",
+    "subtopic": "Median",
+    "id": "bsm-statistics-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mode of 2, 3, 3, 4, 5, 3, 6 is",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "5",
+      "D": "3"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Statistics",
+    "subtopic": "Mode",
+    "id": "bsm-statistics-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mode of 5, 7, 7, 9, 9, 9, 11 is",
+    "options": {
+      "A": "11",
+      "B": "8",
+      "C": "9",
+      "D": "10"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Mode",
+    "id": "bsm-statistics-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A data set with two values of the highest frequency is called",
+    "options": {
+      "A": "Trimodal",
+      "B": "Unimodal",
+      "C": "Bimodal",
+      "D": "Multimodal only"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Mode",
+    "id": "bsm-statistics-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mode of 40, 45, 45, 50, 55, 55, 55, 60 is",
+    "options": {
+      "A": "57",
+      "B": "56",
+      "C": "54",
+      "D": "55"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Statistics",
+    "subtopic": "Mode",
+    "id": "bsm-statistics-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mode of 1, 2, 3, 4, 5 is",
+    "options": {
+      "A": "3",
+      "B": "1",
+      "C": "No mode",
+      "D": "5"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Mode",
+    "id": "bsm-statistics-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Median = 20 and mean = 21. Using Mode = 3 Median - 2 Mean, the mode is",
+    "options": {
+      "A": "17",
+      "B": "19",
+      "C": "18",
+      "D": "20"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Mode",
+    "id": "bsm-statistics-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Mean = 12 and median = 11. The mode is",
+    "options": {
+      "A": "11",
+      "B": "9",
+      "C": "10",
+      "D": "8"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Statistics",
+    "subtopic": "Mode",
+    "id": "bsm-statistics-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Shoe sizes: 6, 7, 7, 8, 8, 8, 9, 9. The mode is",
+    "options": {
+      "A": "9",
+      "B": "7",
+      "C": "8",
+      "D": "10"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Mode",
+    "id": "bsm-statistics-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Classes 0-10 (f=4), 10-20 (f=9), 20-30 (f=6). The modal class is",
+    "options": {
+      "A": "10-20",
+      "B": "0-10",
+      "C": "20-30",
+      "D": "Cannot say"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Statistics",
+    "subtopic": "Mode",
+    "id": "bsm-statistics-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mode of 12, 15, 12, 18, 15, 12, 20, 15, 12 is",
+    "options": {
+      "A": "12",
+      "B": "14",
+      "C": "11",
+      "D": "13 Subtopic: Basic statistical calculations"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Statistics",
+    "subtopic": "Mode",
+    "id": "bsm-statistics-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The range of 12, 5, 20, 8 and 15 is",
+    "options": {
+      "A": "15",
+      "B": "14",
+      "C": "16",
+      "D": "17"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Statistics",
+    "subtopic": "Basic statistical calculations",
+    "id": "bsm-statistics-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The algebraic sum of deviations from the mean is always",
+    "options": {
+      "A": "Zero",
+      "B": "Positive",
+      "C": "Equal to the mean",
+      "D": "One"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Statistics",
+    "subtopic": "Basic statistical calculations",
+    "id": "bsm-statistics-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The maximum is 87 and the minimum is 23. The range is",
+    "options": {
+      "A": "63",
+      "B": "66",
+      "C": "64",
+      "D": "65"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Basic statistical calculations",
+    "id": "bsm-statistics-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The class mark of the class 20-30 is",
+    "options": {
+      "A": "24",
+      "B": "27",
+      "C": "25",
+      "D": "26"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Basic statistical calculations",
+    "id": "bsm-statistics-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The cumulative frequency of the last class equals the",
+    "options": {
+      "A": "Total frequency",
+      "B": "Mean",
+      "C": "Class width",
+      "D": "Modal frequency"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Statistics",
+    "subtopic": "Basic statistical calculations",
+    "id": "bsm-statistics-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The class width of the classes 10-20 and 20-30 is",
+    "options": {
+      "A": "12",
+      "B": "10",
+      "C": "11",
+      "D": "9"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Statistics",
+    "subtopic": "Basic statistical calculations",
+    "id": "bsm-statistics-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The variance of 3, 5, 7 and 9 (population) is",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "4",
+      "D": "7"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Statistics",
+    "subtopic": "Basic statistical calculations",
+    "id": "bsm-statistics-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The standard deviation of 2, 4, 4, 4, 5, 5, 7, 9 is",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "2",
+      "D": "1"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Statistics",
+    "subtopic": "Basic statistical calculations",
+    "id": "bsm-statistics-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "If every observation is multiplied by 2, the mean",
+    "options": {
+      "A": "Is doubled",
+      "B": "Stays the same",
+      "C": "Is halved",
+      "D": "Increases by 2"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Statistics",
+    "subtopic": "Basic statistical calculations",
+    "id": "bsm-statistics-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A category with 25% of the data has a pie chart angle (degrees) of",
+    "options": {
+      "A": "92",
+      "B": "90",
+      "C": "89",
+      "D": "91"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Statistics",
+    "subtopic": "Basic statistical calculations",
+    "id": "bsm-statistics-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which of these is a fundamental quantity?",
+    "options": {
+      "A": "Mass",
+      "B": "Velocity",
+      "C": "Force",
+      "D": "Area"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Fundamental and derived units",
+    "id": "bsm-units-and-measurements-0001",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "How many SI base units are there?",
+    "options": {
+      "A": "7",
+      "B": "5",
+      "C": "9",
+      "D": "6"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Fundamental and derived units",
+    "id": "bsm-units-and-measurements-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which of these is a derived unit?",
+    "options": {
+      "A": "Kelvin",
+      "B": "Newton",
+      "C": "Metre",
+      "D": "Kilogram"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Fundamental and derived units",
+    "id": "bsm-units-and-measurements-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The derived SI unit of area is",
+    "options": {
+      "A": "kg",
+      "B": "m",
+      "C": "m²",
+      "D": "m³"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Fundamental and derived units",
+    "id": "bsm-units-and-measurements-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The dimensions of velocity are",
+    "options": {
+      "A": "ML⁻¹",
+      "B": "LT⁻¹",
+      "C": "LT⁻²",
+      "D": "L²T⁻¹"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Fundamental and derived units",
+    "id": "bsm-units-and-measurements-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which is NOT a fundamental unit?",
+    "options": {
+      "A": "Ampere",
+      "B": "Second",
+      "C": "Joule",
+      "D": "Metre"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Fundamental and derived units",
+    "id": "bsm-units-and-measurements-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The derived SI unit of density is",
+    "options": {
+      "A": "kg/m²",
+      "B": "kg/m³",
+      "C": "g/m³",
+      "D": "N/m³"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Fundamental and derived units",
+    "id": "bsm-units-and-measurements-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI base unit of luminous intensity is",
+    "options": {
+      "A": "Lux",
+      "B": "Watt",
+      "C": "Candela",
+      "D": "Lumen"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Fundamental and derived units",
+    "id": "bsm-units-and-measurements-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which pair is entirely fundamental quantities?",
+    "options": {
+      "A": "Area and length",
+      "B": "Length and time",
+      "C": "Speed and time",
+      "D": "Force and mass"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Fundamental and derived units",
+    "id": "bsm-units-and-measurements-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The newton in base units is",
+    "options": {
+      "A": "kg·m²/s²",
+      "B": "kg·m/s²",
+      "C": "kg·m/s",
+      "D": "kg/m·s² Subtopic: SI units"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Fundamental and derived units",
+    "id": "bsm-units-and-measurements-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of force is",
+    "options": {
+      "A": "Pascal",
+      "B": "Joule",
+      "C": "Newton",
+      "D": "Watt"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "SI units",
+    "id": "bsm-units-and-measurements-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of pressure is",
+    "options": {
+      "A": "Bar",
+      "B": "Newton",
+      "C": "Pascal",
+      "D": "Joule"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "SI units",
+    "id": "bsm-units-and-measurements-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of energy is",
+    "options": {
+      "A": "Hertz",
+      "B": "Newton",
+      "C": "Joule",
+      "D": "Watt"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "SI units",
+    "id": "bsm-units-and-measurements-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of power is",
+    "options": {
+      "A": "Watt",
+      "B": "Volt",
+      "C": "Newton",
+      "D": "Joule"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "SI units",
+    "id": "bsm-units-and-measurements-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of frequency is",
+    "options": {
+      "A": "Pascal",
+      "B": "Watt",
+      "C": "Hertz",
+      "D": "Second"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "SI units",
+    "id": "bsm-units-and-measurements-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of electric current is",
+    "options": {
+      "A": "Ohm",
+      "B": "Ampere",
+      "C": "Coulomb",
+      "D": "Volt"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Units and Measurements",
+    "subtopic": "SI units",
+    "id": "bsm-units-and-measurements-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of temperature is",
+    "options": {
+      "A": "Kelvin",
+      "B": "Fahrenheit",
+      "C": "Celsius",
+      "D": "Calorie"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "SI units",
+    "id": "bsm-units-and-measurements-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of amount of substance is",
+    "options": {
+      "A": "Kilogram",
+      "B": "Candela",
+      "C": "Mole",
+      "D": "Gram"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "SI units",
+    "id": "bsm-units-and-measurements-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of electric charge is",
+    "options": {
+      "A": "Volt",
+      "B": "Ampere",
+      "C": "Farad",
+      "D": "Coulomb"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Units and Measurements",
+    "subtopic": "SI units",
+    "id": "bsm-units-and-measurements-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of electrical resistance is",
+    "options": {
+      "A": "Ohm",
+      "B": "Ampere",
+      "C": "Volt",
+      "D": "Siemens Subtopic: Unit conversions"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "SI units",
+    "id": "bsm-units-and-measurements-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "5 km in metres:",
+    "options": {
+      "A": "4900",
+      "B": "5200",
+      "C": "5100",
+      "D": "5000"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Unit conversions",
+    "id": "bsm-units-and-measurements-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "2.5 kg in grams:",
+    "options": {
+      "A": "2500",
+      "B": "2400",
+      "C": "2700",
+      "D": "2600"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Unit conversions",
+    "id": "bsm-units-and-measurements-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "72 km/h in m/s:",
+    "options": {
+      "A": "22",
+      "B": "20",
+      "C": "21",
+      "D": "19"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Unit conversions",
+    "id": "bsm-units-and-measurements-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "3 hours in seconds:",
+    "options": {
+      "A": "9800",
+      "B": "12800",
+      "C": "10800",
+      "D": "11800"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Unit conversions",
+    "id": "bsm-units-and-measurements-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "1 litre in cm³:",
+    "options": {
+      "A": "1000",
+      "B": "1100",
+      "C": "900",
+      "D": "1200"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Unit conversions",
+    "id": "bsm-units-and-measurements-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "1 m³ in litres:",
+    "options": {
+      "A": "1000",
+      "B": "1100",
+      "C": "1200",
+      "D": "900"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Unit conversions",
+    "id": "bsm-units-and-measurements-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "36 km/h in m/s:",
+    "options": {
+      "A": "10",
+      "B": "9",
+      "C": "12",
+      "D": "11"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Unit conversions",
+    "id": "bsm-units-and-measurements-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "500 mL in litres:",
+    "options": {
+      "A": "0.5",
+      "B": "0.25",
+      "C": "0.05",
+      "D": "5"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Unit conversions",
+    "id": "bsm-units-and-measurements-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "1 g/cm³ in kg/m³:",
+    "options": {
+      "A": "1100",
+      "B": "1000",
+      "C": "1200",
+      "D": "900"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Unit conversions",
+    "id": "bsm-units-and-measurements-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "1 N in dynes:",
+    "options": {
+      "A": "10⁷",
+      "B": "10²",
+      "C": "10⁵",
+      "D": "10³ Subtopic: Measurement of physical quantities"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Unit conversions",
+    "id": "bsm-units-and-measurements-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which instrument measures small lengths precisely?",
+    "options": {
+      "A": "Vernier calliper",
+      "B": "Odometer",
+      "C": "Metre scale",
+      "D": "Measuring tape"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Measurement of physical quantities",
+    "id": "bsm-units-and-measurements-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The least count of a normal metre scale is",
+    "options": {
+      "A": "0.01 mm",
+      "B": "0.1 mm",
+      "C": "1 cm",
+      "D": "1 mm"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Measurement of physical quantities",
+    "id": "bsm-units-and-measurements-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A barometer measures",
+    "options": {
+      "A": "Temperature",
+      "B": "Humidity",
+      "C": "Atmospheric pressure",
+      "D": "Wind speed"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Measurement of physical quantities",
+    "id": "bsm-units-and-measurements-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A physical balance measures",
+    "options": {
+      "A": "Weight",
+      "B": "Volume",
+      "C": "Density",
+      "D": "Mass"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Measurement of physical quantities",
+    "id": "bsm-units-and-measurements-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A stopwatch measures",
+    "options": {
+      "A": "Frequency",
+      "B": "Speed",
+      "C": "Distance",
+      "D": "Time"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Measurement of physical quantities",
+    "id": "bsm-units-and-measurements-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "An ammeter measures",
+    "options": {
+      "A": "Electric current",
+      "B": "Resistance",
+      "C": "Power",
+      "D": "Voltage"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Measurement of physical quantities",
+    "id": "bsm-units-and-measurements-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A measuring cylinder measures the",
+    "options": {
+      "A": "Mass of a liquid",
+      "B": "Volume of a liquid",
+      "C": "Temperature",
+      "D": "Density"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Measurement of physical quantities",
+    "id": "bsm-units-and-measurements-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A clinical thermometer typically reads from about",
+    "options": {
+      "A": "0 °C to 100 °C",
+      "B": "-10 °C to 50 °C",
+      "C": "35 °C to 42 °C",
+      "D": "20 °C to 60 °C"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Measurement of physical quantities",
+    "id": "bsm-units-and-measurements-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The least count of a typical screw gauge is",
+    "options": {
+      "A": "1 mm",
+      "B": "0.01 mm",
+      "C": "0.1 cm",
+      "D": "0.5 mm"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Measurement of physical quantities",
+    "id": "bsm-units-and-measurements-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "With 1 MSD = 1 mm and 10 VSD = 9 MSD, the vernier least count is",
+    "options": {
+      "A": "0.9 mm",
+      "B": "1 mm",
+      "C": "0.1 mm",
+      "D": "0.01 mm"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Units and Measurements",
+    "subtopic": "Measurement of physical quantities",
+    "id": "bsm-units-and-measurements-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The weight of a 5 kg body (g = 10 m/s²) is (N)",
+    "options": {
+      "A": "51",
+      "B": "52",
+      "C": "50",
+      "D": "49"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0001",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The weight of a 60 kg man (g = 9.8 m/s²) is (N)",
+    "options": {
+      "A": "588",
+      "B": "608",
+      "C": "598",
+      "D": "578"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of mass is",
+    "options": {
+      "A": "Kilogram",
+      "B": "Newton",
+      "C": "Pound",
+      "D": "Gram"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of weight is",
+    "options": {
+      "A": "Joule",
+      "B": "Pascal",
+      "C": "Kilogram",
+      "D": "Newton"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body weighs 196 N (g = 9.8 m/s²). Its mass (kg) is",
+    "options": {
+      "A": "19",
+      "B": "20",
+      "C": "22",
+      "D": "21"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A beam balance measures",
+    "options": {
+      "A": "Force",
+      "B": "Weight",
+      "C": "Pressure",
+      "D": "Mass"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A spring balance measures",
+    "options": {
+      "A": "Weight",
+      "B": "Mass",
+      "C": "Density",
+      "D": "Volume"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The value of g on the Moon is about what fraction of g on Earth?",
+    "options": {
+      "A": "1/6",
+      "B": "1/3",
+      "C": "1/10",
+      "D": "1/2"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 72 kg man on the Moon (g = 1.6 m/s²) has a weight of (N)",
+    "options": {
+      "A": "72",
+      "B": "720",
+      "C": "432",
+      "D": "115.2"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 2 kg object on the Moon (g = 1.6 m/s²) weighs (N)",
+    "options": {
+      "A": "12.8",
+      "B": "3.2",
+      "C": "2",
+      "D": "19.6"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "An object weighs 150 N (g = 10 m/s²). Its mass (kg) is",
+    "options": {
+      "A": "17",
+      "B": "16",
+      "C": "15",
+      "D": "14"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "1 kgf equals how many newtons (approx.)?",
+    "options": {
+      "A": "9.8",
+      "B": "98",
+      "C": "1",
+      "D": "10.8"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The weight of a 250 g object (g = 10 m/s²) is (N)",
+    "options": {
+      "A": "25",
+      "B": "2.5",
+      "C": "0.25",
+      "D": "250 Subtopic: Difference between mass and weight"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Mass and weight",
+    "id": "bsm-mass-weight-and-density-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which of these is a scalar quantity?",
+    "options": {
+      "A": "Force",
+      "B": "Mass",
+      "C": "Weight",
+      "D": "Displacement"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Weight is a",
+    "options": {
+      "A": "Vector quantity",
+      "B": "Scalar quantity",
+      "C": "Dimensionless quantity",
+      "D": "Constant quantity"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "At the centre of the Earth, the weight of a body is",
+    "options": {
+      "A": "Doubled",
+      "B": "Zero",
+      "C": "Maximum",
+      "D": "Unchanged"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mass of a body in outer space compared with Earth is",
+    "options": {
+      "A": "The same",
+      "B": "Zero",
+      "C": "Greater",
+      "D": "Less"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The weight of a body depends on",
+    "options": {
+      "A": "Its temperature",
+      "B": "The value of g",
+      "C": "Its shape only",
+      "D": "Its colour"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body's mass on the Moon compared with on Earth is",
+    "options": {
+      "A": "Equal",
+      "B": "Zero",
+      "C": "Six times",
+      "D": "One-sixth"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body weighs more at",
+    "options": {
+      "A": "The poles",
+      "B": "The equator",
+      "C": "Outer space",
+      "D": "The Moon"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "In a freely falling lift the apparent weight of a person is",
+    "options": {
+      "A": "Infinite",
+      "B": "Zero",
+      "C": "Doubled",
+      "D": "Equal to mass"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which quantity stays constant everywhere?",
+    "options": {
+      "A": "Mass",
+      "B": "Weight",
+      "C": "Both mass and weight",
+      "D": "Neither"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 60 kg body weighs 600 N on Earth (g = 10). Its weight on the Moon (g = 1.67) is about (N)",
+    "options": {
+      "A": "90",
+      "B": "110",
+      "C": "120",
+      "D": "100"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which instrument gives a result that changes with location?",
+    "options": {
+      "A": "Physical balance",
+      "B": "Spring balance",
+      "C": "Beam balance",
+      "D": "Common balance"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "If g doubles and mass is unchanged, weight",
+    "options": {
+      "A": "Becomes zero",
+      "B": "Is unchanged",
+      "C": "Halves",
+      "D": "Doubles"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which quantity changes when a body is taken from the Earth to the Moon?",
+    "options": {
+      "A": "Weight",
+      "B": "Volume",
+      "C": "Mass",
+      "D": "Amount of matter Subtopic: Density and numerical problems"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Difference between mass and weight",
+    "id": "bsm-mass-weight-and-density-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 500 g body has volume 250 cm³. Its density (g/cm³) is",
+    "options": {
+      "A": "3",
+      "B": "1",
+      "C": "4",
+      "D": "2"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Aluminium has density 2.7 g/cm³. The mass of 50 cm³ (g) is",
+    "options": {
+      "A": "135",
+      "B": "125",
+      "C": "145",
+      "D": "155"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The density of water in kg/m³ is",
+    "options": {
+      "A": "1200",
+      "B": "1100",
+      "C": "900",
+      "D": "1000"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 2 kg block has volume 0.001 m³. Its density (kg/m³) is",
+    "options": {
+      "A": "1900",
+      "B": "2000",
+      "C": "2100",
+      "D": "2200"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The volume of 800 kg of liquid with density 800 kg/m³ (m³) is",
+    "options": {
+      "A": "3",
+      "B": "0",
+      "C": "1",
+      "D": "2"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The relative density of a substance of density 13600 kg/m³ is",
+    "options": {
+      "A": "1360",
+      "B": "136",
+      "C": "1.36",
+      "D": "13.6"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body floats in a liquid if its density is",
+    "options": {
+      "A": "Less than the liquid",
+      "B": "Twice the liquid",
+      "C": "Equal to nothing",
+      "D": "Greater than the liquid"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The CGS unit of density is",
+    "options": {
+      "A": "g/cm³",
+      "B": "kg/m³",
+      "C": "kg/cm³",
+      "D": "g/m³"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mass of 5 litres of mercury (density 13.6 g/cm³) in kg is",
+    "options": {
+      "A": "69",
+      "B": "67",
+      "C": "68",
+      "D": "70"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Oil of density 0.8 g/cm³ has what density in kg/m³?",
+    "options": {
+      "A": "820",
+      "B": "790",
+      "C": "810",
+      "D": "800"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 10 cm cube has mass 5 kg. Its density (g/cm³) is",
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "7",
+      "D": "6"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Equal volumes of liquids with densities 2 and 4 g/cm³ are mixed. The mixture's density (g/cm³) is",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "2",
+      "D": "3"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 156 g iron piece displaces 20 mL of water. Its density (g/cm³) is",
+    "options": {
+      "A": "3.9",
+      "B": "6.8",
+      "C": "7.8",
+      "D": "15.6"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which has the highest density?",
+    "options": {
+      "A": "Gold",
+      "B": "Water",
+      "C": "Iron",
+      "D": "Mercury"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Mass, Weight and Density",
+    "subtopic": "Density and numerical problems",
+    "id": "bsm-mass-weight-and-density-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 30 N force acts along a 6 m displacement. Work done (J):",
+    "options": {
+      "A": "190",
+      "B": "180",
+      "C": "170",
+      "D": "200"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work",
+    "id": "bsm-work-power-and-energy-0001",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A force acts at 90° to the displacement. Work done is",
+    "options": {
+      "A": "2",
+      "B": "0",
+      "C": "3",
+      "D": "1"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work",
+    "id": "bsm-work-power-and-energy-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Lifting a 10 kg load by 3 m (g = 10 m/s²) requires work (J):",
+    "options": {
+      "A": "290",
+      "B": "320",
+      "C": "310",
+      "D": "300"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work",
+    "id": "bsm-work-power-and-energy-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Work done by friction is generally",
+    "options": {
+      "A": "Zero always",
+      "B": "Infinite",
+      "C": "Negative",
+      "D": "Positive"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work",
+    "id": "bsm-work-power-and-energy-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The CGS unit of work is",
+    "options": {
+      "A": "Watt",
+      "B": "Dyne",
+      "C": "Erg",
+      "D": "Joule"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work",
+    "id": "bsm-work-power-and-energy-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 5 N force at 60° moves a body 4 m. Work done (J):",
+    "options": {
+      "A": "9",
+      "B": "10",
+      "C": "12",
+      "D": "11"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work",
+    "id": "bsm-work-power-and-energy-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Work done by gravity on a body moving horizontally (J):",
+    "options": {
+      "A": "0",
+      "B": "2",
+      "C": "1",
+      "D": "3"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work",
+    "id": "bsm-work-power-and-energy-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A person pushes a wall without moving it. The work done is",
+    "options": {
+      "A": "Infinite",
+      "B": "Negative",
+      "C": "Maximum",
+      "D": "Zero"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work",
+    "id": "bsm-work-power-and-energy-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "One joule equals",
+    "options": {
+      "A": "1 kg × 1 m",
+      "B": "1 N × 1 m",
+      "C": "1 W × 1 m",
+      "D": "1 N / 1 m"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work",
+    "id": "bsm-work-power-and-energy-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A coolie walks horizontally with a load on his head. Work done by the lifting force is",
+    "options": {
+      "A": "Zero",
+      "B": "Equal to the load",
+      "C": "Negative",
+      "D": "Positive Subtopic: Power"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work",
+    "id": "bsm-work-power-and-energy-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "1000 J of work in 5 s means power (W):",
+    "options": {
+      "A": "200",
+      "B": "190",
+      "C": "210",
+      "D": "220"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Power",
+    "id": "bsm-work-power-and-energy-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "1 kW equals how many watts?",
+    "options": {
+      "A": "1200",
+      "B": "900",
+      "C": "1000",
+      "D": "1100"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Power",
+    "id": "bsm-work-power-and-energy-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 4 kW engine works for 10 s. Work done (J):",
+    "options": {
+      "A": "42000",
+      "B": "41000",
+      "C": "40000",
+      "D": "39000"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Power",
+    "id": "bsm-work-power-and-energy-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A lift raises 200 kg by 15 m in 20 s (g = 10). Power (W):",
+    "options": {
+      "A": "1600",
+      "B": "1500",
+      "C": "1700",
+      "D": "1400"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Power",
+    "id": "bsm-work-power-and-energy-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The commercial unit of energy is",
+    "options": {
+      "A": "Joule",
+      "B": "Kilowatt-hour",
+      "C": "Calorie",
+      "D": "Watt"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Power",
+    "id": "bsm-work-power-and-energy-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "1 horsepower equals",
+    "options": {
+      "A": "7460 W",
+      "B": "100 W",
+      "C": "1000 W",
+      "D": "746 W"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Power",
+    "id": "bsm-work-power-and-energy-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 200 N force acts on a body moving at 5 m/s. Power (W):",
+    "options": {
+      "A": "900",
+      "B": "1000",
+      "C": "1100",
+      "D": "1200"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Power",
+    "id": "bsm-work-power-and-energy-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 1.5 kW heater runs for 4 h. Energy used (kWh):",
+    "options": {
+      "A": "8",
+      "B": "7",
+      "C": "6",
+      "D": "5"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Power",
+    "id": "bsm-work-power-and-energy-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "For the same work, if time is halved, power",
+    "options": {
+      "A": "Is unchanged",
+      "B": "Becomes zero",
+      "C": "Halves",
+      "D": "Doubles"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Power",
+    "id": "bsm-work-power-and-energy-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 100 W bulb runs 10 h at ₹7 per unit. Cost (₹):",
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "7",
+      "D": "9 Subtopic: Energy and its forms"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Power",
+    "id": "bsm-work-power-and-energy-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The kinetic energy of a 4 kg body at 5 m/s is (J)",
+    "options": {
+      "A": "51",
+      "B": "52",
+      "C": "49",
+      "D": "50"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Energy and its forms",
+    "id": "bsm-work-power-and-energy-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The potential energy of 10 kg at 8 m (g = 10) is (J)",
+    "options": {
+      "A": "790",
+      "B": "820",
+      "C": "800",
+      "D": "810"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Energy and its forms",
+    "id": "bsm-work-power-and-energy-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A dynamo converts",
+    "options": {
+      "A": "Chemical to heat",
+      "B": "Electrical to mechanical energy",
+      "C": "Light to electrical energy",
+      "D": "Mechanical to electrical energy"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Energy and its forms",
+    "id": "bsm-work-power-and-energy-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A stretched spring stores",
+    "options": {
+      "A": "Elastic potential energy",
+      "B": "Sound energy",
+      "C": "Heat energy",
+      "D": "Kinetic energy"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Energy and its forms",
+    "id": "bsm-work-power-and-energy-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A solar cell converts",
+    "options": {
+      "A": "Chemical to light",
+      "B": "Heat to sound",
+      "C": "Light to electrical energy",
+      "D": "Sound to electrical energy"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Energy and its forms",
+    "id": "bsm-work-power-and-energy-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which is a renewable source of energy?",
+    "options": {
+      "A": "Petroleum",
+      "B": "Natural gas",
+      "C": "Coal",
+      "D": "Wind"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Energy and its forms",
+    "id": "bsm-work-power-and-energy-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A battery converts",
+    "options": {
+      "A": "Electrical to chemical only",
+      "B": "Heat to light",
+      "C": "Chemical to electrical energy",
+      "D": "Light to heat"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Energy and its forms",
+    "id": "bsm-work-power-and-energy-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body at rest at a height has",
+    "options": {
+      "A": "Potential energy",
+      "B": "Kinetic energy",
+      "C": "No energy",
+      "D": "Sound energy"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Energy and its forms",
+    "id": "bsm-work-power-and-energy-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A microphone converts",
+    "options": {
+      "A": "Light to sound",
+      "B": "Heat to sound",
+      "C": "Sound to electrical energy",
+      "D": "Electrical to sound energy"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Energy and its forms",
+    "id": "bsm-work-power-and-energy-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "With 1 cal = 4.18 J, 100 cal equals (J)",
+    "options": {
+      "A": "408",
+      "B": "438",
+      "C": "428",
+      "D": "418 Subtopic: Work-energy relationship"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Energy and its forms",
+    "id": "bsm-work-power-and-energy-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The work-energy theorem states that net work equals the change in",
+    "options": {
+      "A": "Potential energy",
+      "B": "Kinetic energy",
+      "C": "Power",
+      "D": "Momentum"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work-energy relationship",
+    "id": "bsm-work-power-and-energy-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Work needed to accelerate a 2 kg body from rest to 6 m/s (J):",
+    "options": {
+      "A": "38",
+      "B": "37",
+      "C": "36",
+      "D": "35"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work-energy relationship",
+    "id": "bsm-work-power-and-energy-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The kinetic energy of a 1000 kg car at 20 m/s (J):",
+    "options": {
+      "A": "190000",
+      "B": "220000",
+      "C": "200000",
+      "D": "210000"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work-energy relationship",
+    "id": "bsm-work-power-and-energy-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "If the speed of a body doubles, its kinetic energy becomes",
+    "options": {
+      "A": "Unchanged",
+      "B": "4 times",
+      "C": "Half",
+      "D": "2 times"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work-energy relationship",
+    "id": "bsm-work-power-and-energy-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "If the mass doubles at the same speed, the kinetic energy",
+    "options": {
+      "A": "Halves",
+      "B": "Doubles",
+      "C": "Is unchanged",
+      "D": "Quadruples"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work-energy relationship",
+    "id": "bsm-work-power-and-energy-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body dropped from 20 m reaches the ground with speed (m/s) (g = 10):",
+    "options": {
+      "A": "19",
+      "B": "22",
+      "C": "21",
+      "D": "20"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work-energy relationship",
+    "id": "bsm-work-power-and-energy-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A ball is thrown up at 10 m/s. Maximum height (m) (g = 10):",
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "6",
+      "D": "4"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work-energy relationship",
+    "id": "bsm-work-power-and-energy-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "In free fall (no air resistance) the total mechanical energy is",
+    "options": {
+      "A": "Constant",
+      "B": "Zero",
+      "C": "Increasing",
+      "D": "Decreasing"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work-energy relationship",
+    "id": "bsm-work-power-and-energy-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A car with KE 50000 J stops in 25 m. The braking force (N) is",
+    "options": {
+      "A": "2100",
+      "B": "2000",
+      "C": "2200",
+      "D": "1900"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work-energy relationship",
+    "id": "bsm-work-power-and-energy-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Work needed to speed a 1500 kg car from 10 to 20 m/s (J):",
+    "options": {
+      "A": "215000",
+      "B": "245000",
+      "C": "225000",
+      "D": "235000"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Work, Power and Energy",
+    "subtopic": "Work-energy relationship",
+    "id": "bsm-work-power-and-energy-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Kinetic energy is the energy a body has due to its",
+    "options": {
+      "A": "Position",
+      "B": "Temperature",
+      "C": "Motion",
+      "D": "Shape"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0001",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The kinetic energy of a body at rest is",
+    "options": {
+      "A": "Infinite",
+      "B": "Negative",
+      "C": "Zero",
+      "D": "Maximum"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which has more kinetic energy: 1 kg at 10 m/s or 2 kg at 5 m/s?",
+    "options": {
+      "A": "Cannot say",
+      "B": "1 kg at 10 m/s",
+      "C": "2 kg at 5 m/s",
+      "D": "Both equal"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Kinetic energy is always",
+    "options": {
+      "A": "Only positive integer",
+      "B": "Zero or positive",
+      "C": "A vector",
+      "D": "Negative"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of kinetic energy is",
+    "options": {
+      "A": "Watt",
+      "B": "Joule",
+      "C": "Pascal",
+      "D": "Newton"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "When car brakes stop a moving car, its kinetic energy mostly becomes",
+    "options": {
+      "A": "Heat",
+      "B": "Gravitational energy",
+      "C": "Chemical energy",
+      "D": "Light"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "If the speed of a body is tripled, its kinetic energy becomes",
+    "options": {
+      "A": "3 times",
+      "B": "6 times",
+      "C": "27 times",
+      "D": "9 times"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Flowing water turns a turbine using its",
+    "options": {
+      "A": "Elastic energy",
+      "B": "Kinetic energy",
+      "C": "Nuclear energy",
+      "D": "Chemical energy"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "As an object falls freely, its potential energy changes into",
+    "options": {
+      "A": "Sound only",
+      "B": "Chemical energy",
+      "C": "Nuclear energy",
+      "D": "Kinetic energy"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A windmill works by using the",
+    "options": {
+      "A": "Heat of wind",
+      "B": "Potential energy of air",
+      "C": "Kinetic energy of wind",
+      "D": "Chemical energy of air"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which of these has kinetic energy?",
+    "options": {
+      "A": "A stretched spring",
+      "B": "A book on a shelf",
+      "C": "A flying bird",
+      "D": "A parked car"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Kinetic energy in terms of momentum p and mass m is",
+    "options": {
+      "A": "p²/2m",
+      "B": "p/2m",
+      "C": "pm/2",
+      "D": "2p²/m"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A pendulum has maximum kinetic energy at its",
+    "options": {
+      "A": "Extreme right",
+      "B": "Highest point",
+      "C": "Extreme left",
+      "D": "Lowest point"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which change increases kinetic energy more?",
+    "options": {
+      "A": "Doubling the mass",
+      "B": "Doubling the speed",
+      "C": "Neither",
+      "D": "Both equally"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Kinetic energy is a",
+    "options": {
+      "A": "Scalar quantity",
+      "B": "Dimensionless quantity",
+      "C": "Tensor",
+      "D": "Vector quantity"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Two bodies of equal mass have speeds in the ratio 2:3. Their kinetic energies are in the ratio",
+    "options": {
+      "A": "3:2",
+      "B": "2:3",
+      "C": "4:9",
+      "D": "9:4"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Two bodies move at the same speed with masses in ratio 1:4. Their kinetic energies are in the ratio",
+    "options": {
+      "A": "1:4",
+      "B": "4:1",
+      "C": "1:16",
+      "D": "1:2"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "When a moving body stops, its kinetic energy",
+    "options": {
+      "A": "Is destroyed",
+      "B": "Becomes potential only",
+      "C": "Doubles",
+      "D": "Is converted into other forms"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A stone thrown upwards has, at the highest point, kinetic energy",
+    "options": {
+      "A": "Equal to potential",
+      "B": "Doubled",
+      "C": "Zero",
+      "D": "Maximum"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A satellite orbiting the Earth has",
+    "options": {
+      "A": "Both kinetic and potential energy",
+      "B": "No energy",
+      "C": "Only kinetic energy",
+      "D": "Only potential energy Subtopic: Formula and numerical problems"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Kinetic energy of moving objects",
+    "id": "bsm-kinetic-energy-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The formula for kinetic energy is",
+    "options": {
+      "A": "½mv²",
+      "B": "½mv",
+      "C": "mgh",
+      "D": "mv²"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The kinetic energy of a 2 kg body at 3 m/s (J):",
+    "options": {
+      "A": "11",
+      "B": "10",
+      "C": "8",
+      "D": "9"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The kinetic energy of a 1000 kg car at 10 m/s (J):",
+    "options": {
+      "A": "51000",
+      "B": "49000",
+      "C": "52000",
+      "D": "50000"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 4 kg body has kinetic energy 200 J. Its speed (m/s) is",
+    "options": {
+      "A": "10",
+      "B": "9",
+      "C": "12",
+      "D": "11"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body moving at 6 m/s has kinetic energy 90 J. Its mass (kg) is",
+    "options": {
+      "A": "4",
+      "B": "7",
+      "C": "6",
+      "D": "5"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 0.05 kg bullet moves at 400 m/s. Its kinetic energy (J):",
+    "options": {
+      "A": "4200",
+      "B": "3900",
+      "C": "4100",
+      "D": "4000"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 50 kg cyclist rides at 36 km/h. Kinetic energy (J):",
+    "options": {
+      "A": "2600",
+      "B": "2400",
+      "C": "2700",
+      "D": "2500"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 2 kg body speeds up from 10 to 20 m/s. Increase in kinetic energy (J):",
+    "options": {
+      "A": "310",
+      "B": "320",
+      "C": "300",
+      "D": "290"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "If the mass is halved and the speed doubled, the kinetic energy",
+    "options": {
+      "A": "Quadruples",
+      "B": "Is unchanged",
+      "C": "Doubles",
+      "D": "Halves"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 25 kg body has 800 J of kinetic energy. Its speed (m/s) is",
+    "options": {
+      "A": "8",
+      "B": "9",
+      "C": "7",
+      "D": "10"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 0.5 kg ball falls from 20 m (g = 10). Kinetic energy at the ground (J):",
+    "options": {
+      "A": "90",
+      "B": "100",
+      "C": "110",
+      "D": "120"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 1200 kg car travels at 54 km/h. Kinetic energy (J):",
+    "options": {
+      "A": "125000",
+      "B": "145000",
+      "C": "135000",
+      "D": "155000"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body has kinetic energy 100 J and momentum 20 kg·m/s. Its mass (kg) is",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "1",
+      "D": "3"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body has kinetic energy 128 J and momentum 16 kg·m/s. Its mass (kg) is",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "0",
+      "D": "1"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Work needed to stop a 1500 kg car at 20 m/s (J):",
+    "options": {
+      "A": "300000",
+      "B": "320000",
+      "C": "310000",
+      "D": "290000"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Two bodies of mass 4 kg and 16 kg have equal kinetic energy. Their speed ratio is",
+    "options": {
+      "A": "1:4",
+      "B": "1:2",
+      "C": "4:1",
+      "D": "2:1"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 4 kg body speeds up from 5 to 10 m/s. Gain in kinetic energy (J):",
+    "options": {
+      "A": "160",
+      "B": "140",
+      "C": "170",
+      "D": "150"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 0.2 kg ball moves at 30 m/s. Kinetic energy (J):",
+    "options": {
+      "A": "92",
+      "B": "90",
+      "C": "89",
+      "D": "91"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 5000 kg truck moves at 72 km/h. Kinetic energy (kJ):",
+    "options": {
+      "A": "900",
+      "B": "1200",
+      "C": "1100",
+      "D": "1000"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 60 kg runner moves at 8 m/s. Kinetic energy (J):",
+    "options": {
+      "A": "1920",
+      "B": "2020",
+      "C": "2120",
+      "D": "1820"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Kinetic Energy",
+    "subtopic": "Formula and numerical problems",
+    "id": "bsm-kinetic-energy-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Friction is a force that",
+    "options": {
+      "A": "Acts only on liquids",
+      "B": "Opposes relative motion",
+      "C": "Acts only in air",
+      "D": "Aids motion"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0001",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The direction of friction is",
+    "options": {
+      "A": "Perpendicular to the motion",
+      "B": "Along the motion",
+      "C": "Opposite to the motion",
+      "D": "Upward always"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which is a type of friction?",
+    "options": {
+      "A": "Magnetic",
+      "B": "Nuclear",
+      "C": "Static",
+      "D": "Thermal"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which type of friction is the smallest?",
+    "options": {
+      "A": "Rolling",
+      "B": "Static",
+      "C": "Sliding",
+      "D": "Fluid"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Limiting static friction compared with kinetic friction is",
+    "options": {
+      "A": "Zero",
+      "B": "Smaller",
+      "C": "Equal",
+      "D": "Greater"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Friction mainly depends on",
+    "options": {
+      "A": "Area of contact",
+      "B": "Nature of the surfaces",
+      "C": "Colour",
+      "D": "Speed of motion"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Friction in liquids and gases is called",
+    "options": {
+      "A": "Rolling friction",
+      "B": "Solid friction",
+      "C": "Static friction",
+      "D": "Fluid friction"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body has μ = 0.3 and normal force 50 N. Friction (N):",
+    "options": {
+      "A": "17",
+      "B": "14",
+      "C": "15",
+      "D": "16"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 10 kg block on a horizontal surface with μ = 0.4 (g = 10) has friction (N):",
+    "options": {
+      "A": "41",
+      "B": "42",
+      "C": "40",
+      "D": "39"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The coefficient of friction is",
+    "options": {
+      "A": "Dimensionless",
+      "B": "Measured in joules",
+      "C": "Measured in m/s",
+      "D": "Measured in newtons"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Static friction acts when",
+    "options": {
+      "A": "A body at rest tends to move",
+      "B": "A body slides",
+      "C": "A body rolls",
+      "D": "A body floats"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Friction between solids is nearly independent of",
+    "options": {
+      "A": "Surface roughness",
+      "B": "Normal force",
+      "C": "Surface material",
+      "D": "Area of contact"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Pushing a box along a floor involves",
+    "options": {
+      "A": "Sliding friction",
+      "B": "Fluid friction",
+      "C": "Rolling friction",
+      "D": "No friction"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Ball bearings use",
+    "options": {
+      "A": "Rolling friction",
+      "B": "Sliding friction",
+      "C": "No friction",
+      "D": "Static friction Subtopic: Advantages and disadvantages"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Meaning and types of friction",
+    "id": "bsm-friction-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which activity depends on friction?",
+    "options": {
+      "A": "Flying a rocket in space",
+      "B": "Walking",
+      "C": "Floating",
+      "D": "Free fall in vacuum"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A disadvantage of friction is",
+    "options": {
+      "A": "Wear and tear",
+      "B": "Better grip",
+      "C": "Braking",
+      "D": "Writing"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Rubbing hands produces heat because of",
+    "options": {
+      "A": "Friction",
+      "B": "Radiation",
+      "C": "Magnetism",
+      "D": "Gravity"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Friction helps vehicles to",
+    "options": {
+      "A": "Float",
+      "B": "Move without fuel",
+      "C": "Fly",
+      "D": "Stop using brakes"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Friction in machines causes",
+    "options": {
+      "A": "Higher efficiency",
+      "B": "Energy loss",
+      "C": "Energy creation",
+      "D": "Lower mass"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Friction is reduced by",
+    "options": {
+      "A": "Wetting dry ground",
+      "B": "Roughening",
+      "C": "Lubrication",
+      "D": "Adding weight"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Friction is increased by",
+    "options": {
+      "A": "Rough surfaces",
+      "B": "Polishing",
+      "C": "Oil",
+      "D": "Ball bearings"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Without friction, a nail driven into wood would",
+    "options": {
+      "A": "Hold firmly",
+      "B": "Slip out",
+      "C": "Heat up",
+      "D": "Break"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Lighting a matchstick uses friction as a",
+    "options": {
+      "A": "Cooling effect",
+      "B": "Neutral effect",
+      "C": "Harmful effect",
+      "D": "Useful effect"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Friction in a machine lowers its",
+    "options": {
+      "A": "Colour",
+      "B": "Efficiency",
+      "C": "Mass",
+      "D": "Volume"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Lubricants reduce friction by",
+    "options": {
+      "A": "Forming a thin layer between surfaces",
+      "B": "Increasing roughness",
+      "C": "Adding weight",
+      "D": "Cooling the surfaces"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Powder on a carrom board",
+    "options": {
+      "A": "Removes gravity",
+      "B": "Increases friction",
+      "C": "Reduces friction",
+      "D": "Heats the board"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Sand on a slippery road",
+    "options": {
+      "A": "Reduces friction",
+      "B": "Increases friction",
+      "C": "Increases speed",
+      "D": "Removes friction Subtopic: Applications of friction"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Friction",
+    "subtopic": "Advantages and disadvantages",
+    "id": "bsm-friction-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Ball bearings are used to",
+    "options": {
+      "A": "Store energy",
+      "B": "Replace sliding with rolling friction",
+      "C": "Increase friction",
+      "D": "Cool machines"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Tyre treads are made to",
+    "options": {
+      "A": "Reduce weight",
+      "B": "Increase speed",
+      "C": "Save paint",
+      "D": "Improve grip"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Brake pads work using",
+    "options": {
+      "A": "Gravity",
+      "B": "Magnetism",
+      "C": "Friction",
+      "D": "Buoyancy"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Grooves on shoe soles",
+    "options": {
+      "A": "Cool the foot",
+      "B": "Increase speed",
+      "C": "Increase grip",
+      "D": "Reduce weight"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Sharpening a knife uses",
+    "options": {
+      "A": "Friction",
+      "B": "Buoyancy",
+      "C": "Convection",
+      "D": "Magnetism"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Rock climbers use chalk to",
+    "options": {
+      "A": "Cool hands",
+      "B": "Reduce weight",
+      "C": "Increase friction",
+      "D": "Reduce friction"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Streamlined shapes reduce",
+    "options": {
+      "A": "Fluid friction",
+      "B": "Temperature",
+      "C": "Gravity",
+      "D": "Mass"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Engine oil is used to",
+    "options": {
+      "A": "Increase weight",
+      "B": "Reduce friction",
+      "C": "Cool air",
+      "D": "Increase friction"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A conveyor belt moves objects mainly through",
+    "options": {
+      "A": "Gravity",
+      "B": "Friction",
+      "C": "Magnetism",
+      "D": "Buoyancy"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Skis are waxed to",
+    "options": {
+      "A": "Reduce friction",
+      "B": "Make them colourful",
+      "C": "Add weight",
+      "D": "Increase friction"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Cricketers wear gloves to",
+    "options": {
+      "A": "Reduce grip",
+      "B": "Increase grip",
+      "C": "Increase weight",
+      "D": "Reduce speed"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A rope wound around a pulley holds a load because of",
+    "options": {
+      "A": "Friction",
+      "B": "Buoyancy",
+      "C": "Conduction",
+      "D": "Magnetism"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A parachute slows descent using",
+    "options": {
+      "A": "Buoyancy",
+      "B": "Conduction",
+      "C": "Air resistance",
+      "D": "Magnetism"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Friction",
+    "subtopic": "Applications of friction",
+    "id": "bsm-friction-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Speed equals",
+    "options": {
+      "A": "Time / distance",
+      "B": "Distance / time",
+      "C": "Displacement × time",
+      "D": "Force / mass"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0001",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of speed is",
+    "options": {
+      "A": "N",
+      "B": "m/s",
+      "C": "m/s²",
+      "D": "km"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Velocity is a",
+    "options": {
+      "A": "Vector quantity",
+      "B": "Dimensionless quantity",
+      "C": "Constant",
+      "D": "Scalar quantity"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A car covers 150 km in 3 h. Its average speed (km/h):",
+    "options": {
+      "A": "50",
+      "B": "49",
+      "C": "51",
+      "D": "52"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A runner returns to the starting point. His average velocity is",
+    "options": {
+      "A": "Maximum",
+      "B": "Equal to speed",
+      "C": "Zero",
+      "D": "Negative"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "In uniform motion a body covers",
+    "options": {
+      "A": "Increasing distances",
+      "B": "No distance",
+      "C": "Equal distances in equal intervals",
+      "D": "Decreasing distances"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A speedometer shows",
+    "options": {
+      "A": "Instantaneous speed",
+      "B": "Average speed",
+      "C": "Acceleration",
+      "D": "Velocity"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Acceleration is the rate of change of",
+    "options": {
+      "A": "Distance",
+      "B": "Force",
+      "C": "Velocity",
+      "D": "Mass"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body is displaced 20 m north in 5 s. Its velocity (m/s north) is",
+    "options": {
+      "A": "5",
+      "B": "3",
+      "C": "4",
+      "D": "6"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Negative acceleration is also called",
+    "options": {
+      "A": "Retardation",
+      "B": "Inertia",
+      "C": "Velocity",
+      "D": "Momentum Subtopic: Difference between speed and velocity"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which of these is a scalar?",
+    "options": {
+      "A": "Displacement",
+      "B": "Speed",
+      "C": "Velocity",
+      "D": "Acceleration"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Difference between speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body in uniform circular motion has constant",
+    "options": {
+      "A": "Acceleration",
+      "B": "Speed",
+      "C": "Velocity",
+      "D": "Displacement"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Difference between speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Compared with distance, displacement can be",
+    "options": {
+      "A": "Greater always",
+      "B": "Negative distance",
+      "C": "Equal only for circles",
+      "D": "Zero while distance is not"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Difference between speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A runner completes a 400 m track in 50 s. The average speed (m/s) is",
+    "options": {
+      "A": "8",
+      "B": "9",
+      "C": "10",
+      "D": "7"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Difference between speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Speed can never be",
+    "options": {
+      "A": "Negative",
+      "B": "Zero",
+      "C": "Constant",
+      "D": "Positive"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Difference between speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A person walks 3 m east and then 4 m north. Displacement magnitude (m):",
+    "options": {
+      "A": "7",
+      "B": "4",
+      "C": "6",
+      "D": "5"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Difference between speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which quantity can be negative?",
+    "options": {
+      "A": "Speed",
+      "B": "Distance",
+      "C": "Mass",
+      "D": "Velocity"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Difference between speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The magnitude of instantaneous velocity is the",
+    "options": {
+      "A": "Instantaneous speed",
+      "B": "Displacement",
+      "C": "Average speed",
+      "D": "Acceleration"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Difference between speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Average speed equals average velocity magnitude when motion is",
+    "options": {
+      "A": "In a straight line without reversal",
+      "B": "Random",
+      "C": "Zigzag",
+      "D": "Circular"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Difference between speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A person walks 10 m east, then 4 m west. Displacement (m):",
+    "options": {
+      "A": "8",
+      "B": "5",
+      "C": "7",
+      "D": "6 Subtopic: Relative velocity"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Difference between speed and velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Two trains move toward each other at 60 and 40 km/h. Relative speed (km/h):",
+    "options": {
+      "A": "100",
+      "B": "110",
+      "C": "90",
+      "D": "120"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Relative velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Two cars move in the same direction at 80 and 50 km/h. Relative speed (km/h):",
+    "options": {
+      "A": "32",
+      "B": "31",
+      "C": "29",
+      "D": "30"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Relative velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A car at 20 m/s follows a truck at 15 m/s. Relative speed (m/s):",
+    "options": {
+      "A": "6",
+      "B": "5",
+      "C": "4",
+      "D": "7"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Relative velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A man walks at 5 km/h inside a train at 60 km/h in the same direction. Ground speed (km/h):",
+    "options": {
+      "A": "66",
+      "B": "65",
+      "C": "67",
+      "D": "64"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Relative velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A man walks at 5 km/h against the direction of a train at 60 km/h. Ground speed (km/h):",
+    "options": {
+      "A": "55",
+      "B": "57",
+      "C": "56",
+      "D": "54"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Relative velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Rain falls vertically at 10 m/s on a cyclist moving at 10 m/s. Relative speed (m/s):",
+    "options": {
+      "A": "10√2",
+      "B": "10",
+      "C": "5√2",
+      "D": "20"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Relative velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A boat at 4 m/s heads across a 3 m/s stream. Resultant speed (m/s):",
+    "options": {
+      "A": "6",
+      "B": "4",
+      "C": "5",
+      "D": "7"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Relative velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Cars move toward each other at 72 and 54 km/h. Relative speed (m/s):",
+    "options": {
+      "A": "34",
+      "B": "37",
+      "C": "36",
+      "D": "35"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Relative velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A moves at 10 m/s and B at 4 m/s in the same direction, 60 m apart. A catches B after (s):",
+    "options": {
+      "A": "9",
+      "B": "10",
+      "C": "12",
+      "D": "11"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Relative velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A moves at +20 m/s and B at -15 m/s. Velocity of A relative to B (m/s):",
+    "options": {
+      "A": "34",
+      "B": "37",
+      "C": "36",
+      "D": "35 Subtopic: Motion calculations"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Relative velocity",
+    "id": "bsm-speed-velocity-and-relative-velocity-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body starts from rest with a = 2 m/s² for 5 s. Final velocity (m/s):",
+    "options": {
+      "A": "11",
+      "B": "12",
+      "C": "10",
+      "D": "9"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Motion calculations",
+    "id": "bsm-speed-velocity-and-relative-velocity-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body with u = 5 m/s and a = 2 m/s² for 4 s travels (m):",
+    "options": {
+      "A": "35",
+      "B": "38",
+      "C": "36",
+      "D": "37"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Motion calculations",
+    "id": "bsm-speed-velocity-and-relative-velocity-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body starts at rest with a = 4 m/s² and covers 8 m. Final velocity (m/s):",
+    "options": {
+      "A": "9",
+      "B": "8",
+      "C": "7",
+      "D": "10"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Motion calculations",
+    "id": "bsm-speed-velocity-and-relative-velocity-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A car goes from 0 to 72 km/h in 10 s. Acceleration (m/s²):",
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "2",
+      "D": "4"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Motion calculations",
+    "id": "bsm-speed-velocity-and-relative-velocity-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body falls freely for 3 s (g = 10). Distance (m):",
+    "options": {
+      "A": "46",
+      "B": "44",
+      "C": "45",
+      "D": "47"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Motion calculations",
+    "id": "bsm-speed-velocity-and-relative-velocity-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A car at 20 m/s decelerates at 5 m/s². Stopping distance (m):",
+    "options": {
+      "A": "42",
+      "B": "40",
+      "C": "41",
+      "D": "39"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Motion calculations",
+    "id": "bsm-speed-velocity-and-relative-velocity-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Time to cover 100 m at 20 m/s (s):",
+    "options": {
+      "A": "6",
+      "B": "4",
+      "C": "5",
+      "D": "7"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Motion calculations",
+    "id": "bsm-speed-velocity-and-relative-velocity-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A ball thrown up at 20 m/s (g = 10) reaches the top in (s):",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "3",
+      "D": "1"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Motion calculations",
+    "id": "bsm-speed-velocity-and-relative-velocity-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A car covers 60 km at 30 km/h and 60 km at 60 km/h. Average speed (km/h):",
+    "options": {
+      "A": "42",
+      "B": "40",
+      "C": "41",
+      "D": "39"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Motion calculations",
+    "id": "bsm-speed-velocity-and-relative-velocity-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A body at 15 m/s accelerates at 2 m/s² for 5 s. Final velocity (m/s):",
+    "options": {
+      "A": "26",
+      "B": "27",
+      "C": "25",
+      "D": "24"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Speed, Velocity and Relative Velocity",
+    "subtopic": "Motion calculations",
+    "id": "bsm-speed-velocity-and-relative-velocity-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Heat is a form of",
+    "options": {
+      "A": "Mass",
+      "B": "Energy",
+      "C": "Pressure",
+      "D": "Force"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat and temperature",
+    "id": "bsm-heat-and-temperature-0001",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of heat is",
+    "options": {
+      "A": "Newton",
+      "B": "Joule",
+      "C": "Watt",
+      "D": "Kelvin"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat and temperature",
+    "id": "bsm-heat-and-temperature-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Temperature is measured using a",
+    "options": {
+      "A": "Barometer",
+      "B": "Hygrometer",
+      "C": "Thermometer",
+      "D": "Ammeter"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat and temperature",
+    "id": "bsm-heat-and-temperature-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Heat flows from",
+    "options": {
+      "A": "Low to high pressure",
+      "B": "Hot to cold body",
+      "C": "Cold to hot body",
+      "D": "Hot to hot body"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat and temperature",
+    "id": "bsm-heat-and-temperature-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Temperature is a measure of",
+    "options": {
+      "A": "Total heat",
+      "B": "Volume",
+      "C": "Average kinetic energy of molecules",
+      "D": "Mass"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat and temperature",
+    "id": "bsm-heat-and-temperature-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "1 calorie equals about how many joules?",
+    "options": {
+      "A": "42",
+      "B": "4.18",
+      "C": "1",
+      "D": "4.8"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat and temperature",
+    "id": "bsm-heat-and-temperature-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The specific heat of water is about (J/kg·K):",
+    "options": {
+      "A": "4200",
+      "B": "4300",
+      "C": "4100",
+      "D": "4400"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat and temperature",
+    "id": "bsm-heat-and-temperature-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Heat needed to raise 2 kg of water by 5°C (J), c = 4200:",
+    "options": {
+      "A": "42000",
+      "B": "41000",
+      "C": "44000",
+      "D": "43000"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat and temperature",
+    "id": "bsm-heat-and-temperature-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Latent heat is the heat absorbed",
+    "options": {
+      "A": "Only in gases",
+      "B": "While temperature rises",
+      "C": "Only in metals",
+      "D": "During a change of state at constant temperature"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat and temperature",
+    "id": "bsm-heat-and-temperature-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "While ice melts at 0°C, its temperature",
+    "options": {
+      "A": "Fluctuates",
+      "B": "Falls",
+      "C": "Rises",
+      "D": "Stays constant Subtopic: Temperature scales"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat and temperature",
+    "id": "bsm-heat-and-temperature-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The freezing point of water in °F is",
+    "options": {
+      "A": "34",
+      "B": "31",
+      "C": "32",
+      "D": "33"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Temperature scales",
+    "id": "bsm-heat-and-temperature-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The boiling point of water in °F is",
+    "options": {
+      "A": "222",
+      "B": "212",
+      "C": "232",
+      "D": "202"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Temperature scales",
+    "id": "bsm-heat-and-temperature-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "0°C in kelvin is",
+    "options": {
+      "A": "293",
+      "B": "283",
+      "C": "263",
+      "D": "273"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Temperature scales",
+    "id": "bsm-heat-and-temperature-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "37°C in kelvin is",
+    "options": {
+      "A": "320",
+      "B": "310",
+      "C": "300",
+      "D": "330"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Temperature scales",
+    "id": "bsm-heat-and-temperature-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "98.6°F in °C is",
+    "options": {
+      "A": "36",
+      "B": "39",
+      "C": "37",
+      "D": "38"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Temperature scales",
+    "id": "bsm-heat-and-temperature-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "At what temperature do the Celsius and Fahrenheit scales read the same (°)?",
+    "options": {
+      "A": "-41",
+      "B": "-39",
+      "C": "-40",
+      "D": "-38"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Temperature scales",
+    "id": "bsm-heat-and-temperature-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "50°C in °F is",
+    "options": {
+      "A": "132",
+      "B": "122",
+      "C": "112",
+      "D": "142"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Temperature scales",
+    "id": "bsm-heat-and-temperature-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "77°F in °C is",
+    "options": {
+      "A": "24",
+      "B": "27",
+      "C": "25",
+      "D": "26"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Temperature scales",
+    "id": "bsm-heat-and-temperature-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Absolute zero in °C is",
+    "options": {
+      "A": "-283",
+      "B": "-273",
+      "C": "-253",
+      "D": "-263"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Temperature scales",
+    "id": "bsm-heat-and-temperature-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Number of divisions between freezing and boiling points on the Fahrenheit scale:",
+    "options": {
+      "A": "170",
+      "B": "190",
+      "C": "180",
+      "D": "200 Subtopic: Heat transfer"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Temperature scales",
+    "id": "bsm-heat-and-temperature-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The modes of heat transfer are",
+    "options": {
+      "A": "Conduction, reflection, refraction",
+      "B": "Convection, diffusion, absorption",
+      "C": "Conduction, convection, radiation",
+      "D": "Radiation, refraction, diffusion"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat transfer",
+    "id": "bsm-heat-and-temperature-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Heat transfers through a vacuum by",
+    "options": {
+      "A": "Radiation",
+      "B": "Diffusion",
+      "C": "Convection",
+      "D": "Conduction"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat transfer",
+    "id": "bsm-heat-and-temperature-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Heat transfers in solids mainly by",
+    "options": {
+      "A": "Convection",
+      "B": "Evaporation",
+      "C": "Conduction",
+      "D": "Radiation"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat transfer",
+    "id": "bsm-heat-and-temperature-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Heat transfers in fluids mainly by",
+    "options": {
+      "A": "Radiation",
+      "B": "Sublimation",
+      "C": "Convection",
+      "D": "Conduction"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat transfer",
+    "id": "bsm-heat-and-temperature-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A good conductor of heat is",
+    "options": {
+      "A": "Copper",
+      "B": "Rubber",
+      "C": "Wood",
+      "D": "Plastic"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat transfer",
+    "id": "bsm-heat-and-temperature-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A poor conductor of heat is",
+    "options": {
+      "A": "Wood",
+      "B": "Aluminium",
+      "C": "Silver",
+      "D": "Copper"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat transfer",
+    "id": "bsm-heat-and-temperature-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Heat from the Sun reaches the Earth by",
+    "options": {
+      "A": "Convection",
+      "B": "Radiation",
+      "C": "Conduction",
+      "D": "Diffusion"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat transfer",
+    "id": "bsm-heat-and-temperature-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A sea breeze is caused by",
+    "options": {
+      "A": "Evaporation",
+      "B": "Radiation only",
+      "C": "Conduction",
+      "D": "Convection"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat transfer",
+    "id": "bsm-heat-and-temperature-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Dull black surfaces are",
+    "options": {
+      "A": "Poor absorbers",
+      "B": "Good absorbers of radiation",
+      "C": "Good reflectors",
+      "D": "Perfect insulators"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat transfer",
+    "id": "bsm-heat-and-temperature-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A thermos flask reduces heat transfer using",
+    "options": {
+      "A": "A vacuum between double walls",
+      "B": "Black paint",
+      "C": "A thick metal body",
+      "D": "Iron walls Subtopic: Conduction, convection and radiation"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Heat transfer",
+    "id": "bsm-heat-and-temperature-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A spoon's handle gets hot in hot tea by",
+    "options": {
+      "A": "Radiation",
+      "B": "Conduction",
+      "C": "Evaporation",
+      "D": "Convection"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Conduction, convection and radiation",
+    "id": "bsm-heat-and-temperature-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Water heats evenly in a pot mainly due to",
+    "options": {
+      "A": "Convection currents",
+      "B": "Condensation",
+      "C": "Radiation",
+      "D": "Conduction"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Conduction, convection and radiation",
+    "id": "bsm-heat-and-temperature-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Heat felt from a fire at a distance is from",
+    "options": {
+      "A": "Convection",
+      "B": "Radiation",
+      "C": "Evaporation",
+      "D": "Conduction"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Conduction, convection and radiation",
+    "id": "bsm-heat-and-temperature-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Ventilators near the roof work by",
+    "options": {
+      "A": "Absorption",
+      "B": "Convection",
+      "C": "Radiation",
+      "D": "Conduction"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Conduction, convection and radiation",
+    "id": "bsm-heat-and-temperature-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "White clothes are worn in summer because they",
+    "options": {
+      "A": "Store heat",
+      "B": "Absorb radiation",
+      "C": "Conduct heat",
+      "D": "Reflect radiation"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Conduction, convection and radiation",
+    "id": "bsm-heat-and-temperature-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Convection cannot occur in",
+    "options": {
+      "A": "Air",
+      "B": "Liquids",
+      "C": "Solids",
+      "D": "Gases"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Conduction, convection and radiation",
+    "id": "bsm-heat-and-temperature-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Radiation needs a material medium",
+    "options": {
+      "A": "Only in solids",
+      "B": "Yes",
+      "C": "No",
+      "D": "Only in liquids"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Conduction, convection and radiation",
+    "id": "bsm-heat-and-temperature-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "During the day, a sea breeze blows from",
+    "options": {
+      "A": "Land to sea",
+      "B": "Sea to land",
+      "C": "North to south",
+      "D": "Sky to land"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Conduction, convection and radiation",
+    "id": "bsm-heat-and-temperature-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Cooking pans have wooden handles because wood is a",
+    "options": {
+      "A": "Good absorber",
+      "B": "Good conductor",
+      "C": "Good radiator",
+      "D": "Poor conductor"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Conduction, convection and radiation",
+    "id": "bsm-heat-and-temperature-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Radiation travels in vacuum at about",
+    "options": {
+      "A": "340 m/s",
+      "B": "3 × 10⁵ m/s",
+      "C": "3 × 10⁸ m/s",
+      "D": "3 × 10⁶ m/s"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Heat and Temperature",
+    "subtopic": "Conduction, convection and radiation",
+    "id": "bsm-heat-and-temperature-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "10 C of charge passes a point in 2 s. The current (A) is",
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "5",
+      "D": "7"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electric current",
+    "id": "bsm-basic-electricity-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Conventional current flows from",
+    "options": {
+      "A": "Neutral to positive",
+      "B": "Positive to negative terminal",
+      "C": "Negative to positive terminal",
+      "D": "Earth to negative"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electric current",
+    "id": "bsm-basic-electricity-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "An ammeter is connected in",
+    "options": {
+      "A": "Across the battery only",
+      "B": "Either way",
+      "C": "Series",
+      "D": "Parallel"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electric current",
+    "id": "bsm-basic-electricity-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The charge on an electron is",
+    "options": {
+      "A": "1.6 × 10⁻⁹ C",
+      "B": "9.1 × 10⁻³¹ C",
+      "C": "1.6 × 10⁻¹⁹ A",
+      "D": "1.6 × 10⁻¹⁹ C"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electric current",
+    "id": "bsm-basic-electricity-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Current flows in a circuit only when it is",
+    "options": {
+      "A": "Switched off",
+      "B": "Broken",
+      "C": "Open",
+      "D": "Closed"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electric current",
+    "id": "bsm-basic-electricity-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 3 A current flows for 4 minutes. The charge (C) is",
+    "options": {
+      "A": "740",
+      "B": "710",
+      "C": "730",
+      "D": "720 Subtopic: Voltage"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electric current",
+    "id": "bsm-basic-electricity-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of potential difference is",
+    "options": {
+      "A": "Ampere",
+      "B": "Watt",
+      "C": "Ohm",
+      "D": "Volt"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Voltage",
+    "id": "bsm-basic-electricity-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A voltmeter is connected in",
+    "options": {
+      "A": "Series",
+      "B": "Only in AC",
+      "C": "Parallel",
+      "D": "Either way"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Voltage",
+    "id": "bsm-basic-electricity-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "60 J of work moves 10 C of charge. The potential difference (V) is",
+    "options": {
+      "A": "8",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Voltage",
+    "id": "bsm-basic-electricity-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The emf of a typical dry cell (V) is",
+    "options": {
+      "A": "1.5",
+      "B": "3",
+      "C": "1",
+      "D": "2.5"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Voltage",
+    "id": "bsm-basic-electricity-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Household supply voltage in India (V) is",
+    "options": {
+      "A": "250",
+      "B": "230",
+      "C": "220",
+      "D": "240"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Voltage",
+    "id": "bsm-basic-electricity-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Potential difference is the",
+    "options": {
+      "A": "Energy per unit time",
+      "B": "Force per unit area",
+      "C": "Charge per unit time",
+      "D": "Work done per unit charge Subtopic: Resistance"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Voltage",
+    "id": "bsm-basic-electricity-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of resistance is",
+    "options": {
+      "A": "Volt",
+      "B": "Ohm",
+      "C": "Ampere",
+      "D": "Watt"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Resistance",
+    "id": "bsm-basic-electricity-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Resistance of a wire does NOT depend on",
+    "options": {
+      "A": "Cross-section",
+      "B": "Material",
+      "C": "Length",
+      "D": "Applied voltage"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Resistance",
+    "id": "bsm-basic-electricity-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "If the length of a wire doubles (area constant), its resistance",
+    "options": {
+      "A": "Quadruples",
+      "B": "Doubles",
+      "C": "Halves",
+      "D": "Is unchanged"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Resistance",
+    "id": "bsm-basic-electricity-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Two 4 Ω resistors in series give (Ω):",
+    "options": {
+      "A": "8",
+      "B": "7",
+      "C": "10",
+      "D": "9"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Resistance",
+    "id": "bsm-basic-electricity-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Two 6 Ω resistors in parallel give (Ω):",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "5",
+      "D": "3"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Resistance",
+    "id": "bsm-basic-electricity-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 10 Ω wire is stretched to twice its length (same volume). New resistance (Ω):",
+    "options": {
+      "A": "41",
+      "B": "40",
+      "C": "39",
+      "D": "42"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Resistance",
+    "id": "bsm-basic-electricity-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which is the best conductor of electricity?",
+    "options": {
+      "A": "Silver",
+      "B": "Nichrome",
+      "C": "Glass",
+      "D": "Iron Subtopic: Ohm's law"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Resistance",
+    "id": "bsm-basic-electricity-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "V = 12 V and R = 4 Ω. The current (A) is",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "4",
+      "D": "5"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Ohm's law",
+    "id": "bsm-basic-electricity-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "I = 2 A and R = 5 Ω. The voltage (V) is",
+    "options": {
+      "A": "9",
+      "B": "11",
+      "C": "12",
+      "D": "10"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Ohm's law",
+    "id": "bsm-basic-electricity-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "V = 20 V and I = 4 A. The resistance (Ω) is",
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "5",
+      "D": "4"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Ohm's law",
+    "id": "bsm-basic-electricity-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Ohm's law states that at constant temperature,",
+    "options": {
+      "A": "Current is proportional to voltage",
+      "B": "Voltage is constant",
+      "C": "Resistance is zero",
+      "D": "Current is inversely proportional to voltage"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Ohm's law",
+    "id": "bsm-basic-electricity-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The slope of a V-I graph gives",
+    "options": {
+      "A": "Power",
+      "B": "Resistance",
+      "C": "Charge",
+      "D": "Energy"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Ohm's law",
+    "id": "bsm-basic-electricity-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which obeys Ohm's law?",
+    "options": {
+      "A": "Discharge tube",
+      "B": "Transistor",
+      "C": "Metallic conductor at constant temperature",
+      "D": "Diode"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Ohm's law",
+    "id": "bsm-basic-electricity-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 10 Ω resistor has 5 V across it. The current (A) is",
+    "options": {
+      "A": "5",
+      "B": "2",
+      "C": "0.5",
+      "D": "0.2 Subtopic: Simple electrical circuits"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Ohm's law",
+    "id": "bsm-basic-electricity-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "In a series circuit, the same quantity through all components is",
+    "options": {
+      "A": "Resistance",
+      "B": "Current",
+      "C": "Voltage",
+      "D": "Power"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Simple electrical circuits",
+    "id": "bsm-basic-electricity-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "In a parallel circuit, the same quantity across all branches is",
+    "options": {
+      "A": "Voltage",
+      "B": "Power",
+      "C": "Current",
+      "D": "Resistance"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Simple electrical circuits",
+    "id": "bsm-basic-electricity-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A fuse is connected in",
+    "options": {
+      "A": "Across the load",
+      "B": "Parallel",
+      "C": "Series",
+      "D": "Either"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Simple electrical circuits",
+    "id": "bsm-basic-electricity-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Household appliances are connected in",
+    "options": {
+      "A": "Parallel",
+      "B": "Both",
+      "C": "Series",
+      "D": "Neither"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Simple electrical circuits",
+    "id": "bsm-basic-electricity-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Three 2 Ω resistors in series give (Ω):",
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "8",
+      "D": "6"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Simple electrical circuits",
+    "id": "bsm-basic-electricity-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "3 Ω and 6 Ω resistors in parallel give (Ω):",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "3",
+      "D": "1 Subtopic: Electrical power"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Simple electrical circuits",
+    "id": "bsm-basic-electricity-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 230 V supply drives a 2 A current. Power (W):",
+    "options": {
+      "A": "480",
+      "B": "470",
+      "C": "450",
+      "D": "460"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electrical power",
+    "id": "bsm-basic-electricity-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 3 A current flows through 10 Ω. Power (W):",
+    "options": {
+      "A": "90",
+      "B": "92",
+      "C": "89",
+      "D": "91"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electrical power",
+    "id": "bsm-basic-electricity-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "1 kWh equals",
+    "options": {
+      "A": "3.6 × 10⁶ J",
+      "B": "1 × 10⁶ J",
+      "C": "3.6 × 10³ J",
+      "D": "36 × 10⁹ J"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electrical power",
+    "id": "bsm-basic-electricity-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 60 W bulb runs for 5 h. Energy used (kWh):",
+    "options": {
+      "A": "0.3",
+      "B": "0.6",
+      "C": "3",
+      "D": "0.03"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electrical power",
+    "id": "bsm-basic-electricity-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 2 kW heater runs for 2 h at ₹8 per unit. Cost (₹):",
+    "options": {
+      "A": "34",
+      "B": "32",
+      "C": "31",
+      "D": "33"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electrical power",
+    "id": "bsm-basic-electricity-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of electric power is",
+    "options": {
+      "A": "Ampere",
+      "B": "Joule",
+      "C": "Volt",
+      "D": "Watt"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electrical power",
+    "id": "bsm-basic-electricity-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 1000 W appliance runs on a 250 V supply. Current (A):",
+    "options": {
+      "A": "3",
+      "B": "6",
+      "C": "4",
+      "D": "5"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Basic Electricity",
+    "subtopic": "Electrical power",
+    "id": "bsm-basic-electricity-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "In a first-class lever, the fulcrum lies",
+    "options": {
+      "A": "At the load",
+      "B": "Between effort and load",
+      "C": "Beyond the effort",
+      "D": "Beyond the load"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Levers",
+    "subtopic": "First-class lever",
+    "id": "bsm-levers-0001",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Which is a first-class lever?",
+    "options": {
+      "A": "Seesaw",
+      "B": "Nutcracker",
+      "C": "Tweezers",
+      "D": "Wheelbarrow"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "First-class lever",
+    "id": "bsm-levers-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Scissors are an example of a",
+    "options": {
+      "A": "Wheel and axle",
+      "B": "Second-class lever",
+      "C": "First-class lever",
+      "D": "Third-class lever"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Levers",
+    "subtopic": "First-class lever",
+    "id": "bsm-levers-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A pair of pliers is a",
+    "options": {
+      "A": "Pulley",
+      "B": "Second-class lever",
+      "C": "Third-class lever",
+      "D": "First-class lever"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Levers",
+    "subtopic": "First-class lever",
+    "id": "bsm-levers-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mechanical advantage of a first-class lever can be",
+    "options": {
+      "A": "Greater than, equal to or less than 1",
+      "B": "Always less than 1",
+      "C": "Always 1",
+      "D": "Always greater than 1"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "First-class lever",
+    "id": "bsm-levers-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "An equal-arm balance has a mechanical advantage of",
+    "options": {
+      "A": "Zero",
+      "B": "0.5",
+      "C": "2",
+      "D": "1"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Levers",
+    "subtopic": "First-class lever",
+    "id": "bsm-levers-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Effort arm 60 cm and load arm 20 cm give a mechanical advantage of",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "3",
+      "D": "5"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Levers",
+    "subtopic": "First-class lever",
+    "id": "bsm-levers-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A 30 kg child sits 2 m from the pivot of a seesaw. A 20 kg child balances at (m):",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "3",
+      "D": "2"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Levers",
+    "subtopic": "First-class lever",
+    "id": "bsm-levers-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A claw hammer pulling a nail acts as a",
+    "options": {
+      "A": "Second-class lever",
+      "B": "Pulley",
+      "C": "First-class lever",
+      "D": "Third-class lever"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Levers",
+    "subtopic": "First-class lever",
+    "id": "bsm-levers-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A hand-pump handle is a",
+    "options": {
+      "A": "Second-class lever",
+      "B": "First-class lever",
+      "C": "Inclined plane",
+      "D": "Third-class lever Subtopic: Second-class lever"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Levers",
+    "subtopic": "First-class lever",
+    "id": "bsm-levers-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "In a second-class lever, the load lies",
+    "options": {
+      "A": "Between fulcrum and effort",
+      "B": "At the effort",
+      "C": "Beyond the fulcrum",
+      "D": "Beyond the effort"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Second-class lever",
+    "id": "bsm-levers-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A wheelbarrow is a",
+    "options": {
+      "A": "Pulley",
+      "B": "Second-class lever",
+      "C": "Third-class lever",
+      "D": "First-class lever"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Levers",
+    "subtopic": "Second-class lever",
+    "id": "bsm-levers-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A nutcracker is a",
+    "options": {
+      "A": "Third-class lever",
+      "B": "Second-class lever",
+      "C": "First-class lever",
+      "D": "Wedge"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Levers",
+    "subtopic": "Second-class lever",
+    "id": "bsm-levers-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A bottle opener is a",
+    "options": {
+      "A": "First-class lever",
+      "B": "Screw",
+      "C": "Second-class lever",
+      "D": "Third-class lever"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Levers",
+    "subtopic": "Second-class lever",
+    "id": "bsm-levers-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mechanical advantage of a second-class lever is always",
+    "options": {
+      "A": "Greater than 1",
+      "B": "Zero",
+      "C": "Equal to 1",
+      "D": "Less than 1"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Second-class lever",
+    "id": "bsm-levers-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Load arm 20 cm and effort arm 100 cm give a mechanical advantage of",
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "4",
+      "D": "6"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Second-class lever",
+    "id": "bsm-levers-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A load of 200 N is lifted by a lever of MA 5. The effort (N) is",
+    "options": {
+      "A": "41",
+      "B": "39",
+      "C": "42",
+      "D": "40"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Levers",
+    "subtopic": "Second-class lever",
+    "id": "bsm-levers-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A lemon squeezer is a",
+    "options": {
+      "A": "Wedge",
+      "B": "Third-class lever",
+      "C": "Second-class lever",
+      "D": "First-class lever"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Levers",
+    "subtopic": "Second-class lever",
+    "id": "bsm-levers-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A paper cutter is a",
+    "options": {
+      "A": "First-class lever",
+      "B": "Pulley",
+      "C": "Third-class lever",
+      "D": "Second-class lever"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Levers",
+    "subtopic": "Second-class lever",
+    "id": "bsm-levers-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "In a wheelbarrow, the wheel's axle acts as the",
+    "options": {
+      "A": "Moment arm",
+      "B": "Fulcrum",
+      "C": "Load",
+      "D": "Effort Subtopic: Third-class lever"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Levers",
+    "subtopic": "Second-class lever",
+    "id": "bsm-levers-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "In a third-class lever, the effort lies",
+    "options": {
+      "A": "Beyond the load",
+      "B": "At the load",
+      "C": "Between fulcrum and load",
+      "D": "Beyond the fulcrum"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Levers",
+    "subtopic": "Third-class lever",
+    "id": "bsm-levers-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Tweezers are a",
+    "options": {
+      "A": "First-class lever",
+      "B": "Wedge",
+      "C": "Third-class lever",
+      "D": "Second-class lever"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Levers",
+    "subtopic": "Third-class lever",
+    "id": "bsm-levers-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A fishing rod is a",
+    "options": {
+      "A": "Second-class lever",
+      "B": "First-class lever",
+      "C": "Pulley",
+      "D": "Third-class lever"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Levers",
+    "subtopic": "Third-class lever",
+    "id": "bsm-levers-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The mechanical advantage of a third-class lever is",
+    "options": {
+      "A": "Less than 1",
+      "B": "Infinite",
+      "C": "Greater than 1",
+      "D": "Exactly 1"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Third-class lever",
+    "id": "bsm-levers-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The human forearm lifting a weight acts as a",
+    "options": {
+      "A": "Third-class lever",
+      "B": "Pulley",
+      "C": "Second-class lever",
+      "D": "First-class lever"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Third-class lever",
+    "id": "bsm-levers-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A broom used for sweeping is a",
+    "options": {
+      "A": "Second-class lever",
+      "B": "Wedge",
+      "C": "First-class lever",
+      "D": "Third-class lever"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Levers",
+    "subtopic": "Third-class lever",
+    "id": "bsm-levers-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Sugar tongs are a",
+    "options": {
+      "A": "Inclined plane",
+      "B": "Second-class lever",
+      "C": "First-class lever",
+      "D": "Third-class lever"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Levers",
+    "subtopic": "Third-class lever",
+    "id": "bsm-levers-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Third-class levers are used mainly to gain",
+    "options": {
+      "A": "Speed and range of motion",
+      "B": "Stability",
+      "C": "Large force",
+      "D": "Weight"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Third-class lever",
+    "id": "bsm-levers-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Effort arm 10 cm and load arm 40 cm give a mechanical advantage of",
+    "options": {
+      "A": "0.25",
+      "B": "2.5",
+      "C": "4",
+      "D": "0.4"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Third-class lever",
+    "id": "bsm-levers-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A third-class lever has MA 0.25. To lift a 20 N load the effort (N) is",
+    "options": {
+      "A": "79",
+      "B": "81",
+      "C": "82",
+      "D": "80 Subtopic: Fulcrum, effort and load"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Levers",
+    "subtopic": "Third-class lever",
+    "id": "bsm-levers-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The fulcrum of a lever is the",
+    "options": {
+      "A": "Applied force",
+      "B": "Resistance",
+      "C": "Pivot point",
+      "D": "Handle"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Levers",
+    "subtopic": "Fulcrum, effort and load",
+    "id": "bsm-levers-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The effort is the",
+    "options": {
+      "A": "Resistance",
+      "B": "Moment arm",
+      "C": "Force applied",
+      "D": "Pivot"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Levers",
+    "subtopic": "Fulcrum, effort and load",
+    "id": "bsm-levers-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The load is the",
+    "options": {
+      "A": "Resistance to be overcome",
+      "B": "Handle length",
+      "C": "Force applied",
+      "D": "Pivot"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Fulcrum, effort and load",
+    "id": "bsm-levers-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The principle of the lever is",
+    "options": {
+      "A": "Effort × effort arm = Load × load arm",
+      "B": "Effort / load = arm",
+      "C": "Effort + effort arm = Load + load arm",
+      "D": "Load × effort = 1"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Fulcrum, effort and load",
+    "id": "bsm-levers-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Load 100 N, load arm 0.5 m, effort arm 2 m. Effort (N) is",
+    "options": {
+      "A": "27",
+      "B": "24",
+      "C": "26",
+      "D": "25"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Levers",
+    "subtopic": "Fulcrum, effort and load",
+    "id": "bsm-levers-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Effort 40 N, effort arm 1.5 m, load arm 0.5 m. Load (N) is",
+    "options": {
+      "A": "120",
+      "B": "110",
+      "C": "140",
+      "D": "130"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Fulcrum, effort and load",
+    "id": "bsm-levers-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The SI unit of moment of a force is",
+    "options": {
+      "A": "N·m",
+      "B": "N",
+      "C": "J/s",
+      "D": "N/m"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Fulcrum, effort and load",
+    "id": "bsm-levers-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Moving the fulcrum closer to the load makes the mechanical advantage",
+    "options": {
+      "A": "Zero",
+      "B": "Stay the same",
+      "C": "Decrease",
+      "D": "Increase"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Levers",
+    "subtopic": "Fulcrum, effort and load",
+    "id": "bsm-levers-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "For a lever in equilibrium, the net moment is",
+    "options": {
+      "A": "Zero",
+      "B": "Infinite",
+      "C": "Negative",
+      "D": "Maximum"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Levers",
+    "subtopic": "Fulcrum, effort and load",
+    "id": "bsm-levers-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A rod has a fulcrum with a 60 N load 1 m away; effort acts 2 m on the other side. Effort (N):",
+    "options": {
+      "A": "29",
+      "B": "32",
+      "C": "31",
+      "D": "30"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Levers",
+    "subtopic": "Fulcrum, effort and load",
+    "id": "bsm-levers-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Mechanical advantage is",
+    "options": {
+      "A": "Load − effort",
+      "B": "Load × effort",
+      "C": "Load / effort",
+      "D": "Effort / load"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Simple Machines",
+    "subtopic": "Mechanical advantage",
+    "id": "bsm-simple-machines-0001",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Load 500 N and effort 100 N give an MA of",
+    "options": {
+      "A": "6",
+      "B": "5",
+      "C": "4",
+      "D": "7"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Simple Machines",
+    "subtopic": "Mechanical advantage",
+    "id": "bsm-simple-machines-0002",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Mechanical advantage has",
+    "options": {
+      "A": "Unit newton",
+      "B": "Unit joule",
+      "C": "No unit",
+      "D": "Unit watt"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Simple Machines",
+    "subtopic": "Mechanical advantage",
+    "id": "bsm-simple-machines-0003",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The MA of a single fixed pulley is",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "0.5",
+      "D": "4"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Mechanical advantage",
+    "id": "bsm-simple-machines-0004",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A machine of MA 4 is driven by 50 N. The load (N) is",
+    "options": {
+      "A": "220",
+      "B": "200",
+      "C": "210",
+      "D": "190"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Simple Machines",
+    "subtopic": "Mechanical advantage",
+    "id": "bsm-simple-machines-0005",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "An inclined plane 5 m long and 1 m high has ideal MA",
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "4",
+      "D": "6"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Mechanical advantage",
+    "id": "bsm-simple-machines-0006",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "MA less than 1 means",
+    "options": {
+      "A": "No effort is needed",
+      "B": "Load is larger than effort",
+      "C": "Load is smaller than effort",
+      "D": "Machine is ideal"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Simple Machines",
+    "subtopic": "Mechanical advantage",
+    "id": "bsm-simple-machines-0007",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A load of 1200 N is lifted with MA 6. Effort (N):",
+    "options": {
+      "A": "210",
+      "B": "200",
+      "C": "220",
+      "D": "190"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Simple Machines",
+    "subtopic": "Mechanical advantage",
+    "id": "bsm-simple-machines-0008",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A lever with arms 80 cm and 20 cm has an ideal MA of",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "6",
+      "D": "4"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Mechanical advantage",
+    "id": "bsm-simple-machines-0009",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A screw jack has a",
+    "options": {
+      "A": "MA exactly 1",
+      "B": "High mechanical advantage",
+      "C": "MA less than 1",
+      "D": "No mechanical advantage Subtopic: Velocity ratio"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Simple Machines",
+    "subtopic": "Mechanical advantage",
+    "id": "bsm-simple-machines-0010",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Velocity ratio is",
+    "options": {
+      "A": "Distance moved by effort / distance moved by load",
+      "B": "Load / effort",
+      "C": "Work output / input",
+      "D": "Effort / load"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Velocity ratio",
+    "id": "bsm-simple-machines-0011",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Effort moves 8 m while the load moves 2 m. VR =",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "5",
+      "D": "6"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Velocity ratio",
+    "id": "bsm-simple-machines-0012",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The VR of a single movable pulley is",
+    "options": {
+      "A": "1",
+      "B": "0.5",
+      "C": "4",
+      "D": "2"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Velocity ratio",
+    "id": "bsm-simple-machines-0013",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A block and tackle with 4 supporting strands has VR",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "4",
+      "D": "8"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Simple Machines",
+    "subtopic": "Velocity ratio",
+    "id": "bsm-simple-machines-0014",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "An inclined plane 6 m long and 2 m high has VR",
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "3",
+      "D": "2"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Simple Machines",
+    "subtopic": "Velocity ratio",
+    "id": "bsm-simple-machines-0015",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A wheel (R = 30 cm) and axle (r = 5 cm) have VR",
+    "options": {
+      "A": "5",
+      "B": "8",
+      "C": "7",
+      "D": "6"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Velocity ratio",
+    "id": "bsm-simple-machines-0016",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The VR of a given machine is",
+    "options": {
+      "A": "Constant",
+      "B": "Dependent on friction",
+      "C": "Zero",
+      "D": "Variable with load"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Velocity ratio",
+    "id": "bsm-simple-machines-0017",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A gear with 20 teeth drives a gear with 40 teeth. The ratio of driven to driver teeth is",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "3",
+      "D": "4"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Velocity ratio",
+    "id": "bsm-simple-machines-0018",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "For an ideal machine,",
+    "options": {
+      "A": "MA = VR",
+      "B": "MA = 0",
+      "C": "MA > VR",
+      "D": "MA < VR"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Velocity ratio",
+    "id": "bsm-simple-machines-0019",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A screw jack has handle radius 14 cm and pitch 2 cm (π = 22/7). VR =",
+    "options": {
+      "A": "45",
+      "B": "44",
+      "C": "46",
+      "D": "43 Subtopic: Efficiency"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Simple Machines",
+    "subtopic": "Velocity ratio",
+    "id": "bsm-simple-machines-0020",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Efficiency of a machine is",
+    "options": {
+      "A": "Load × effort",
+      "B": "Effort / load",
+      "C": "VR / MA × 100%",
+      "D": "MA / VR × 100%"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Efficiency",
+    "id": "bsm-simple-machines-0021",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "MA = 4 and VR = 5. Efficiency (%):",
+    "options": {
+      "A": "79",
+      "B": "82",
+      "C": "81",
+      "D": "80"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Efficiency",
+    "id": "bsm-simple-machines-0022",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Output 400 J and input 500 J. Efficiency (%):",
+    "options": {
+      "A": "80",
+      "B": "81",
+      "C": "79",
+      "D": "82"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Efficiency",
+    "id": "bsm-simple-machines-0023",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The efficiency of an ideal machine is",
+    "options": {
+      "A": "Above 100%",
+      "B": "50%",
+      "C": "Zero",
+      "D": "100%"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Efficiency",
+    "id": "bsm-simple-machines-0024",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "The efficiency of a real machine is always",
+    "options": {
+      "A": "Zero",
+      "B": "More than 100%",
+      "C": "Equal to 100%",
+      "D": "Less than 100%"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Efficiency",
+    "id": "bsm-simple-machines-0025",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A machine is 75% efficient with 2000 J input. Output (J):",
+    "options": {
+      "A": "1600",
+      "B": "1500",
+      "C": "1400",
+      "D": "1700"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Simple Machines",
+    "subtopic": "Efficiency",
+    "id": "bsm-simple-machines-0026",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Load 300 N, effort 100 N and VR 4. Efficiency (%):",
+    "options": {
+      "A": "75",
+      "B": "74",
+      "C": "77",
+      "D": "76"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Efficiency",
+    "id": "bsm-simple-machines-0027",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Efficiency is reduced mainly by",
+    "options": {
+      "A": "Friction",
+      "B": "Shape",
+      "C": "Mass",
+      "D": "Gravity"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Efficiency",
+    "id": "bsm-simple-machines-0028",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A machine is 60% efficient with 1800 J output. Input (J):",
+    "options": {
+      "A": "3000",
+      "B": "2900",
+      "C": "3200",
+      "D": "3100"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Efficiency",
+    "id": "bsm-simple-machines-0029",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A machine has MA 6 and efficiency 80%. Its VR is",
+    "options": {
+      "A": "6",
+      "B": "7.5",
+      "C": "8",
+      "D": "9 Subtopic: Applications of simple machines"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Simple Machines",
+    "subtopic": "Efficiency",
+    "id": "bsm-simple-machines-0030",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Pulleys are used to",
+    "options": {
+      "A": "Heat water",
+      "B": "Cut objects",
+      "C": "Measure time",
+      "D": "Lift heavy loads"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Applications of simple machines",
+    "id": "bsm-simple-machines-0031",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A ramp for loading goods is an",
+    "options": {
+      "A": "Lever",
+      "B": "Pulley",
+      "C": "Wedge",
+      "D": "Inclined plane"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Applications of simple machines",
+    "id": "bsm-simple-machines-0032",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "An axe or knife works as a",
+    "options": {
+      "A": "Wedge",
+      "B": "Screw",
+      "C": "Wheel",
+      "D": "Pulley"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Applications of simple machines",
+    "id": "bsm-simple-machines-0033",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A jar lid or bolt works as a",
+    "options": {
+      "A": "Lever",
+      "B": "Wedge",
+      "C": "Pulley",
+      "D": "Screw"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Applications of simple machines",
+    "id": "bsm-simple-machines-0034",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A steering wheel is a",
+    "options": {
+      "A": "Wedge",
+      "B": "Lever",
+      "C": "Inclined plane",
+      "D": "Wheel and axle"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Applications of simple machines",
+    "id": "bsm-simple-machines-0035",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A bicycle uses",
+    "options": {
+      "A": "Fixed pulleys only",
+      "B": "Gears",
+      "C": "Wedges only",
+      "D": "Screws only"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Simple Machines",
+    "subtopic": "Applications of simple machines",
+    "id": "bsm-simple-machines-0036",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Scissors are a",
+    "options": {
+      "A": "Single pulley",
+      "B": "Wedge",
+      "C": "Screw",
+      "D": "Compound lever"
+    },
+    "correctAnswer": "D",
+    "subcategory": "Simple Machines",
+    "subtopic": "Applications of simple machines",
+    "id": "bsm-simple-machines-0037",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A flag raised on a pole uses a",
+    "options": {
+      "A": "Screw jack",
+      "B": "Wedge",
+      "C": "Fixed pulley",
+      "D": "Movable pulley"
+    },
+    "correctAnswer": "C",
+    "subcategory": "Simple Machines",
+    "subtopic": "Applications of simple machines",
+    "id": "bsm-simple-machines-0038",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "A crane uses",
+    "options": {
+      "A": "Pulley systems",
+      "B": "Screws only",
+      "C": "Levers only",
+      "D": "Wedges"
+    },
+    "correctAnswer": "A",
+    "subcategory": "Simple Machines",
+    "subtopic": "Applications of simple machines",
+    "id": "bsm-simple-machines-0039",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "text": "Zigzag mountain roads work like an",
+    "options": {
+      "A": "Pulley",
+      "B": "Inclined plane",
+      "C": "Screw",
+      "D": "Wedge"
+    },
+    "correctAnswer": "B",
+    "subcategory": "Simple Machines",
+    "subtopic": "Applications of simple machines",
+    "id": "bsm-simple-machines-0040",
+    "category": "Basic Science and Mathematics",
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z"
   }
 ];

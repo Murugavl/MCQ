@@ -303,7 +303,7 @@ export const Settings: React.FC = () => {
       <ConfirmModal
         open={resetSamplesOpen}
         title="Reset to default question bank?"
-        description="Your current question bank will be replaced with the 1,139 verified Current Affairs 2026 questions."
+        description="Your current question bank will be replaced with all 2,218 default questions across Current Affairs and Basic Science and Mathematics."
         confirmLabel="Reset Bank"
         variant="warning"
         onCancel={() => setResetSamplesOpen(false)}

@@ -1,6 +1,6 @@
 """One-time idempotent seed script for MongoDB Atlas.
 
-Loads all 1,139 verified questions from backend/data/questions_seed.json
+Loads all 2,218 questions from backend/data/questions_seed.json
 and ensures the bcrypt-hashed admin user from backend/.env exists.
 
 Usage:
