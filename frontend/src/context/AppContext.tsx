@@ -42,8 +42,8 @@ import {
   createActiveSession,
   createEmptyAttempt,
   generateId,
-  getCategoryLabel,
   getUniqueCategories,
+  questionMatchesCategorySelections,
   shuffleArray,
   shuffleQuestionsAndOptions,
 } from '../utils/quizHelpers';
@@ -608,10 +608,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         showToast('info', 'Question cycle reset', 'All questions are now eligible for new quizzes.');
         return;
       }
-      const scopeSet = new Set(targetCategories);
       const idsInScope = new Set(
         questions
-          .filter((q) => scopeSet.has(getCategoryLabel(q.category)))
+          .filter((q) => questionMatchesCategorySelections(q, targetCategories))
           .map((q) => q.id)
       );
       setSeenQuestionIds((prev) => {
@@ -724,7 +723,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       const matching =
         config.categories.length === 0
           ? [...questions]
-          : questions.filter((q) => config.categories.includes(getCategoryLabel(q.category)));
+          : questions.filter((q) =>
+              questionMatchesCategorySelections(q, config.categories)
+            );
 
       if (matching.length === 0) {
         showToast('error', 'No questions available', 'Select a topic with questions to start a quiz.');

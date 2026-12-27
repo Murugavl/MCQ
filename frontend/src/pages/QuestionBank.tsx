@@ -18,8 +18,10 @@ import { QuestionFormModal } from '../components/QuestionFormModal';
 import { ImportModal } from '../components/ImportModal';
 import { ConfirmModal } from '../components/ConfirmModal';
 import {
-  compareCategories,
+  getCategoryHierarchy,
   getCategoryLabel,
+  getSubcategorySelectionKey,
+  questionMatchesCategorySelections,
   questionsToCsv,
   questionsToJson,
   triggerDownload,
@@ -53,21 +55,22 @@ export const QuestionBank: React.FC = () => {
   const [bulkDeleteOpen, setBulkDeleteOpen] = useState(false);
   const [resetSampleOpen, setResetSampleOpen] = useState(false);
 
-  const allCategoryOptions = useMemo(() => {
-    const set = new Set<string>();
-    questions.forEach((q) => set.add(getCategoryLabel(q.category)));
-    return Array.from(set).sort(compareCategories);
-  }, [questions]);
+  const categoryGroups = useMemo(() => getCategoryHierarchy(questions), [questions]);
 
   const filteredQuestions = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
     return questions.filter((q) => {
       const catLabel = getCategoryLabel(q.category);
-      if (categoryFilter !== 'ALL' && catLabel !== categoryFilter) return false;
+      if (
+        categoryFilter !== 'ALL' &&
+        !questionMatchesCategorySelections(q, [categoryFilter])
+      ) return false;
       if (!query) return true;
       return (
         q.text.toLowerCase().includes(query) ||
         catLabel.toLowerCase().includes(query) ||
+        (q.subcategory?.toLowerCase().includes(query) ?? false) ||
+        (q.subtopic?.toLowerCase().includes(query) ?? false) ||
         OPTION_KEYS.some((k) => q.options[k].toLowerCase().includes(query)) ||
         (q.explanation?.toLowerCase().includes(query) ?? false)
       );
@@ -208,10 +211,18 @@ export const QuestionBank: React.FC = () => {
             className="rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-sm font-medium text-slate-700 focus:border-indigo-500"
           >
             <option value="ALL">All Topics ({questions.length})</option>
-            {allCategoryOptions.map((cat) => (
-              <option key={cat} value={cat}>
-                {cat}
-              </option>
+            {categoryGroups.map((cat) => (
+              <optgroup key={cat.name} label={cat.name}>
+                <option value={cat.name}>{cat.name} — all ({cat.count})</option>
+                {cat.subcategories.map((subcategory) => (
+                  <option
+                    key={subcategory.name}
+                    value={getSubcategorySelectionKey(cat.name, subcategory.name)}
+                  >
+                    {subcategory.name} ({subcategory.count})
+                  </option>
+                ))}
+              </optgroup>
             ))}
           </select>
         </div>

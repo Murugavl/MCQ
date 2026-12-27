@@ -12,7 +12,12 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { OPTION_KEYS } from '../types';
-import { compareCategories, getCategoryLabel } from '../utils/quizHelpers';
+import {
+  getCategoryHierarchy,
+  getCategoryLabel,
+  getSubcategorySelectionKey,
+  questionMatchesCategorySelections,
+} from '../utils/quizHelpers';
 
 const PAGE_SIZE = 40;
 
@@ -26,26 +31,22 @@ export const StudyQA: React.FC = () => {
   const [page, setPage] = useState(1);
   const [showAll, setShowAll] = useState(false);
 
-  const categoryCounts = useMemo(() => {
-    const map = new Map<string, number>();
-    questions.forEach((q) => {
-      const cat = getCategoryLabel(q.category);
-      map.set(cat, (map.get(cat) ?? 0) + 1);
-    });
-    return Array.from(map.entries())
-      .map(([name, count]) => ({ name, count }))
-      .sort((a, b) => compareCategories(a.name, b.name));
-  }, [questions]);
+  const categoryGroups = useMemo(() => getCategoryHierarchy(questions), [questions]);
 
   const filteredQuestions = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
     return questions.filter((q) => {
       const cat = getCategoryLabel(q.category);
-      if (selectedCategory !== 'ALL' && cat !== selectedCategory) return false;
+      if (
+        selectedCategory !== 'ALL' &&
+        !questionMatchesCategorySelections(q, [selectedCategory])
+      ) return false;
       if (!query) return true;
       return (
         q.text.toLowerCase().includes(query) ||
         cat.toLowerCase().includes(query) ||
+        (q.subcategory?.toLowerCase().includes(query) ?? false) ||
+        (q.subtopic?.toLowerCase().includes(query) ?? false) ||
         OPTION_KEYS.some((k) => q.options[k].toLowerCase().includes(query)) ||
         (q.explanation?.toLowerCase().includes(query) ?? false)
       );
@@ -104,22 +105,45 @@ export const StudyQA: React.FC = () => {
         >
           All Topics ({questions.length})
         </button>
-        {categoryCounts.map((cat) => {
+        {categoryGroups.map((cat) => {
           const active = selectedCategory === cat.name;
           return (
-            <button
-              key={cat.name}
-              type="button"
-              onClick={() => handleCategoryChange(cat.name)}
-              className={`rounded-xl border px-3.5 py-2 text-xs font-semibold transition-all ${
-                active
-                  ? 'border-indigo-600 bg-indigo-50 text-indigo-700'
-                  : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
-              }`}
-            >
-              {cat.name}{' '}
-              <span className={active ? 'text-indigo-500' : 'text-slate-400'}>({cat.count})</span>
-            </button>
+            <div key={cat.name} className="rounded-xl border border-slate-100 bg-slate-50/70 p-2">
+              <button
+                type="button"
+                onClick={() => handleCategoryChange(cat.name)}
+                className={`rounded-xl border px-3.5 py-2 text-xs font-semibold transition-all ${
+                  active
+                    ? 'border-indigo-600 bg-indigo-50 text-indigo-700'
+                    : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                }`}
+              >
+                {cat.name}{' '}
+                <span className={active ? 'text-indigo-500' : 'text-slate-400'}>({cat.count})</span>
+              </button>
+              {cat.subcategories.length > 0 && (
+                <div className="mt-2 flex flex-wrap gap-1.5 border-l-2 border-violet-200 pl-2">
+                  {cat.subcategories.map((subcategory) => {
+                    const key = getSubcategorySelectionKey(cat.name, subcategory.name);
+                    const subcategoryActive = selectedCategory === key;
+                    return (
+                      <button
+                        key={key}
+                        type="button"
+                        onClick={() => handleCategoryChange(key)}
+                        className={`rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-all ${
+                          subcategoryActive
+                            ? 'border-violet-500 bg-violet-50 text-violet-700'
+                            : 'border-slate-200 bg-white text-slate-700 hover:bg-violet-50'
+                        }`}
+                      >
+                        {subcategory.name} ({subcategory.count})
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
           );
         })}
       </div>
@@ -221,6 +245,11 @@ export const StudyQA: React.FC = () => {
                   <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-medium text-indigo-700">
                     {catLabel}
                   </span>
+                  {question.subcategory && (
+                    <span className="rounded-full bg-violet-50 px-2.5 py-0.5 text-xs font-medium text-violet-700">
+                      {question.subcategory}
+                    </span>
+                  )}
                 </div>
 
                 <h2 className="mt-2.5 text-sm font-semibold leading-relaxed text-slate-900 sm:text-base">

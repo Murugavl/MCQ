@@ -13,16 +13,16 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import {
-  compareCategories,
   formatDuration,
   formatRelativeDate,
-  getCategoryLabel,
+  getCategoryHierarchy,
+  getCategorySelectionLabel,
+  getSubcategorySelectionKey,
 } from '../utils/quizHelpers';
 
 export const Dashboard: React.FC = () => {
   const {
     questions,
-    categories,
     quizHistory,
     activeSession,
     seenQuestionIds,
@@ -59,16 +59,11 @@ export const Dashboard: React.FC = () => {
     return { totalQuizzes, totalAnswered, averageAccuracy, bestScore };
   }, [quizHistory]);
 
-  const categoryCounts = useMemo(() => {
-    const map = new Map<string, number>();
-    questions.forEach((q) => {
-      const cat = getCategoryLabel(q.category);
-      map.set(cat, (map.get(cat) ?? 0) + 1);
-    });
-    return Array.from(map.entries())
-      .map(([name, count]) => ({ name, count }))
-      .sort((a, b) => compareCategories(a.name, b.name));
-  }, [questions]);
+  const categoryGroups = useMemo(() => getCategoryHierarchy(questions), [questions]);
+  const subcategoryCount = categoryGroups.reduce(
+    (sum, category) => sum + category.subcategories.length,
+    0
+  );
 
   const handleQuickPracticeCategory = (categoryName: string) => {
     startQuiz({
@@ -166,8 +161,9 @@ export const Dashboard: React.FC = () => {
             {questions.length}
           </p>
           <p className="mt-1 text-xs text-slate-500">
-            Ready to practice across {Math.max(categories.length, questions.length > 0 ? 1 : 0)}{' '}
-            {categories.length === 1 ? 'topic' : 'topics'}
+            Ready to practice across {categoryGroups.length} categor
+            {categoryGroups.length === 1 ? 'y' : 'ies'} and {subcategoryCount} subcategor
+            {subcategoryCount === 1 ? 'y' : 'ies'}
           </p>
         </div>
 
@@ -179,11 +175,11 @@ export const Dashboard: React.FC = () => {
             </div>
           </div>
           <p className="mt-3 text-3xl font-bold tracking-tight text-slate-900 tabular-nums">
-            {categoryCounts.length}
+            {categoryGroups.length}
           </p>
           <p className="mt-1 truncate text-xs text-slate-500">
-            {categoryCounts.length > 0
-              ? categoryCounts.slice(0, 3).map((c) => c.name).join(', ')
+            {categoryGroups.length > 0
+              ? `${subcategoryCount} subcategories · ${categoryGroups.slice(0, 2).map((c) => c.name).join(', ')}`
               : 'No topics yet'}
           </p>
         </div>
@@ -256,12 +252,12 @@ export const Dashboard: React.FC = () => {
         <section className="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm lg:col-span-2">
           <div className="flex items-center justify-between">
             <div>
-              <h2 className="text-base font-semibold text-slate-900">Topics in Question Bank</h2>
-              <p className="text-xs text-slate-500">Click any topic to launch a quick practice set</p>
+              <h2 className="text-base font-semibold text-slate-900">Categories &amp; Subcategories</h2>
+                <p className="text-xs text-slate-500">Choose a category or a specific subcategory to practice</p>
             </div>
           </div>
 
-          {categoryCounts.length === 0 ? (
+          {categoryGroups.length === 0 ? (
             <div className="mt-6 rounded-xl border border-dashed border-slate-200 p-6 text-center">
               <p className="text-sm font-medium text-slate-700">Your question bank is empty</p>
               <p className="mt-1 text-xs text-slate-500">
@@ -278,32 +274,56 @@ export const Dashboard: React.FC = () => {
             </div>
           ) : (
             <div className="mt-5 space-y-3">
-              {categoryCounts.map((cat) => {
+              {categoryGroups.map((cat) => {
                 const percent =
                   questions.length > 0 ? Math.round((cat.count / questions.length) * 100) : 0;
                 return (
-                  <button
-                    key={cat.name}
-                    type="button"
-                    onClick={() => handleQuickPracticeCategory(cat.name)}
-                    className="group w-full rounded-xl border border-slate-100 bg-slate-50/70 p-3.5 text-left transition-all hover:border-indigo-200 hover:bg-indigo-50/40"
-                  >
-                    <div className="flex items-center justify-between">
-                      <span className="text-sm font-semibold text-slate-900 group-hover:text-indigo-700">
-                        {cat.name}
-                      </span>
-                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 tabular-nums">
-                        {cat.count} Q{cat.count === 1 ? '' : 's'}
-                        <ArrowRight className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-100 text-indigo-600" />
-                      </span>
-                    </div>
-                    <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200/80">
-                      <div
-                        className="h-full rounded-full bg-indigo-500 transition-all duration-300"
-                        style={{ width: `${Math.max(percent, 6)}%` }}
-                      />
-                    </div>
-                  </button>
+                  <div key={cat.name} className="rounded-xl border border-slate-100 bg-slate-50/70 p-3.5">
+                    <button
+                      type="button"
+                      onClick={() => handleQuickPracticeCategory(cat.name)}
+                      className="group w-full text-left"
+                    >
+                      <div className="flex items-center justify-between">
+                        <span className="text-sm font-semibold text-slate-900 group-hover:text-indigo-700">
+                          {cat.name}
+                        </span>
+                        <span className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 tabular-nums">
+                          {cat.count} Q{cat.count === 1 ? '' : 's'}
+                          <ArrowRight className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-100 text-indigo-600" />
+                        </span>
+                      </div>
+                      <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200/80">
+                        <div
+                          className="h-full rounded-full bg-indigo-500 transition-all duration-300"
+                          style={{ width: `${Math.max(percent, 6)}%` }}
+                        />
+                      </div>
+                    </button>
+                    {cat.subcategories.length > 0 && (
+                      <div className="mt-3 space-y-1.5 border-l-2 border-violet-200 pl-3">
+                        {cat.subcategories.map((subcategory) => (
+                          <button
+                            key={subcategory.name}
+                            type="button"
+                            onClick={() =>
+                              handleQuickPracticeCategory(
+                                getSubcategorySelectionKey(cat.name, subcategory.name)
+                              )
+                            }
+                            className="group flex w-full items-center justify-between rounded-lg px-2 py-1.5 text-left transition-colors hover:bg-white"
+                          >
+                            <span className="text-xs font-medium text-slate-700 group-hover:text-violet-700">
+                              {subcategory.name}
+                            </span>
+                            <span className="text-xs text-slate-500 tabular-nums">
+                              {subcategory.count} Q
+                            </span>
+                          </button>
+                        ))}
+                      </div>
+                    )}
+                  </div>
                 );
               })}
             </div>
@@ -359,7 +379,7 @@ export const Dashboard: React.FC = () => {
                       item.config.categories.length === 0
                         ? 'All Topics'
                         : item.config.categories.length === 1
-                        ? item.config.categories[0]
+                        ? getCategorySelectionLabel(item.config.categories[0])
                         : `${item.config.categories.length} topics`;
 
                     const badgeColor =

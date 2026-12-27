@@ -97,9 +97,69 @@ export function getUniqueCategories(questions: Question[]): string[] {
   return Array.from(set).sort(compareCategories);
 }
 
+export interface CategoryGroup {
+  name: string;
+  count: number;
+  subcategories: { name: string; count: number }[];
+}
+
+const SUBCATEGORY_SELECTION_PREFIX = 'subcategory:';
+
+export function getSubcategorySelectionKey(category: string, subcategory: string): string {
+  return `${SUBCATEGORY_SELECTION_PREFIX}${encodeURIComponent(category)}:${encodeURIComponent(subcategory)}`;
+}
+
+export function getCategorySelectionLabel(selection: string): string {
+  if (!selection.startsWith(SUBCATEGORY_SELECTION_PREFIX)) return selection;
+  const parts = selection.slice(SUBCATEGORY_SELECTION_PREFIX.length).split(':');
+  if (parts.length !== 2) return selection;
+  try {
+    return `${decodeURIComponent(parts[0])} › ${decodeURIComponent(parts[1])}`;
+  } catch {
+    return selection;
+  }
+}
+
+export function getCategoryHierarchy(questions: Question[]): CategoryGroup[] {
+  const groups = new Map<string, { count: number; subcategories: Map<string, number> }>();
+  questions.forEach((question) => {
+    const category = getCategoryLabel(question.category);
+    const group = groups.get(category) ?? { count: 0, subcategories: new Map<string, number>() };
+    group.count += 1;
+    const subcategory = question.subcategory?.trim();
+    if (subcategory) {
+      group.subcategories.set(subcategory, (group.subcategories.get(subcategory) ?? 0) + 1);
+    }
+    groups.set(category, group);
+  });
+
+  return Array.from(groups.entries())
+    .map(([name, group]) => ({
+      name,
+      count: group.count,
+      subcategories: Array.from(group.subcategories.entries())
+        .map(([subcategoryName, count]) => ({ name: subcategoryName, count }))
+        .sort((a, b) => compareCategories(a.name, b.name)),
+    }))
+    .sort((a, b) => compareCategories(a.name, b.name));
+}
+
 export function getCategoryLabel(category?: string): string {
   const trimmed = category?.trim();
   return trimmed ? trimmed : 'Uncategorized';
+}
+
+export function questionMatchesCategorySelections(
+  question: Question,
+  selections: string[]
+): boolean {
+  const category = getCategoryLabel(question.category);
+  if (selections.includes(category)) return true;
+  const subcategory = question.subcategory?.trim();
+  return Boolean(
+    subcategory &&
+      selections.includes(getSubcategorySelectionKey(category, subcategory))
+  );
 }
 
 export function shuffleQuestionOptions(question: Question): Question {
@@ -134,7 +194,7 @@ export function filterQuestionsForQuiz(questions: Question[], config: QuizConfig
   const filtered =
     config.categories.length === 0
       ? [...questions]
-      : questions.filter((q) => config.categories.includes(getCategoryLabel(q.category)));
+      : questions.filter((q) => questionMatchesCategorySelections(q, config.categories));
 
   // Always shuffle question order and options on every quiz attempt
   const ordered = shuffleQuestionsAndOptions(filtered);

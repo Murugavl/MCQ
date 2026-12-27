@@ -31,3 +31,6 @@ dist-ssr/
 Thumbs.db
 .vscode/
 .idea/
+
+.vercel
+.env*

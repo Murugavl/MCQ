@@ -350,6 +350,11 @@ export const Results: React.FC = () => {
                       <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-medium text-indigo-700">
                         {getCategoryLabel(question.category)}
                       </span>
+                      {question.subcategory && (
+                        <span className="rounded-full bg-violet-50 px-2.5 py-0.5 text-xs font-medium text-violet-700">
+                          {question.subcategory}
+                        </span>
+                      )}
                       {isMarked && (
                         <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-700">
                           <Flag className="h-3 w-3 fill-current" /> Marked

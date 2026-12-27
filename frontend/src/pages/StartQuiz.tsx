@@ -11,7 +11,12 @@ import {
   Timer,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import { compareCategories, getCategoryLabel } from '../utils/quizHelpers';
+import {
+  getCategoryHierarchy,
+  getCategorySelectionLabel,
+  getSubcategorySelectionKey,
+  questionMatchesCategorySelections,
+} from '../utils/quizHelpers';
 
 const DURATION_PRESETS = [5, 10, 15, 30, 60];
 const QUESTION_COUNT_PRESETS = [10, 20, 40, 50, 100];
@@ -42,19 +47,14 @@ export const StartQuiz: React.FC = () => {
   );
 
   const categoryStats = useMemo(() => {
-    const map = new Map<string, number>();
-    questions.forEach((q) => {
-      const cat = getCategoryLabel(q.category);
-      map.set(cat, (map.get(cat) ?? 0) + 1);
-    });
-    return Array.from(map.entries())
-      .map(([name, count]) => ({ name, count }))
-      .sort((a, b) => compareCategories(a.name, b.name));
+    return getCategoryHierarchy(questions);
   }, [questions]);
 
   const matchingQuestions = useMemo(() => {
     if (selectedCategories.length === 0) return questions;
-    return questions.filter((q) => selectedCategories.includes(getCategoryLabel(q.category)));
+    return questions.filter((q) =>
+      questionMatchesCategorySelections(q, selectedCategories)
+    );
   }, [questions, selectedCategories]);
 
   const availableCount = matchingQuestions.length;
@@ -148,9 +148,9 @@ export const StartQuiz: React.FC = () => {
                 <Layers className="h-4 w-4" />
               </div>
               <div>
-                <h2 className="text-sm font-semibold text-slate-900">Category / Topic</h2>
+                <h2 className="text-sm font-semibold text-slate-900">Categories &amp; Subcategories</h2>
                 <p className="text-xs text-slate-500">
-                  Leave empty to include all topics, or pick one or more specific categories.
+                  Leave empty for all questions, or select categories and subcategories.
                 </p>
               </div>
             </div>
@@ -171,21 +171,47 @@ export const StartQuiz: React.FC = () => {
               {categoryStats.map((cat) => {
                 const active = selectedCategories.includes(cat.name);
                 return (
-                  <button
-                    key={cat.name}
-                    type="button"
-                    onClick={() => toggleCategory(cat.name)}
-                    className={`rounded-xl border px-3.5 py-2 text-xs font-semibold transition-all ${
-                      active
-                        ? 'border-indigo-600 bg-indigo-50 text-indigo-700'
-                        : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
-                    }`}
-                  >
-                    {cat.name}{' '}
-                    <span className={active ? 'text-indigo-500' : 'text-slate-400'}>
-                      ({cat.count})
-                    </span>
-                  </button>
+                  <div key={cat.name} className="w-full rounded-xl border border-slate-100 bg-slate-50/70 p-3">
+                    <button
+                      type="button"
+                      onClick={() => toggleCategory(cat.name)}
+                      className={`rounded-xl border px-3.5 py-2 text-xs font-semibold transition-all ${
+                        active
+                          ? 'border-indigo-600 bg-indigo-50 text-indigo-700'
+                          : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                      }`}
+                    >
+                      {cat.name}{' '}
+                      <span className={active ? 'text-indigo-500' : 'text-slate-400'}>
+                        ({cat.count})
+                      </span>
+                    </button>
+                    {cat.subcategories.length > 0 && (
+                      <div className="mt-2 flex flex-wrap gap-2 border-l-2 border-violet-200 pl-3">
+                        {cat.subcategories.map((subcategory) => {
+                          const key = getSubcategorySelectionKey(cat.name, subcategory.name);
+                          const subcategoryActive = selectedCategories.includes(key);
+                          return (
+                            <button
+                              key={key}
+                              type="button"
+                              onClick={() => toggleCategory(key)}
+                              className={`rounded-xl border px-3 py-1.5 text-xs font-medium transition-all ${
+                                subcategoryActive
+                                  ? 'border-violet-500 bg-violet-50 text-violet-700'
+                                  : 'border-slate-200 bg-white text-slate-700 hover:bg-violet-50'
+                              }`}
+                            >
+                              {subcategory.name}{' '}
+                              <span className={subcategoryActive ? 'text-violet-500' : 'text-slate-400'}>
+                                ({subcategory.count})
+                              </span>
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )}
+                  </div>
                 );
               })}
             </div>
@@ -399,7 +425,7 @@ export const StartQuiz: React.FC = () => {
                   {selectedCategories.length === 0
                     ? 'All Topics'
                     : selectedCategories.length === 1
-                    ? selectedCategories[0]
+                    ? getCategorySelectionLabel(selectedCategories[0])
                     : `${selectedCategories.length} selected`}
                 </dd>
               </div>

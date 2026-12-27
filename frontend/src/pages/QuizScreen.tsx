@@ -453,6 +453,11 @@ export const QuizScreen: React.FC = () => {
                 <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600">
                   {getCategoryLabel(currentQuestion.category)}
                 </span>
+                {currentQuestion.subcategory && (
+                  <span className="rounded-full bg-violet-50 px-2.5 py-0.5 text-xs font-medium text-violet-700">
+                    {currentQuestion.subcategory}
+                  </span>
+                )}
                 {isMarked && (
                   <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-700 border border-amber-200">
                     <Flag className="h-3 w-3 fill-current" />
