@@ -451,6 +451,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         correctAnswer: draft.correctAnswer,
         explanation: draft.explanation?.trim() || undefined,
         category: draft.category?.trim() || undefined,
+        subcategory: draft.subcategory?.trim() || undefined,
+        subtopic: draft.subtopic?.trim() || undefined,
         createdAt: now,
         updatedAt: now,
       };
@@ -534,6 +536,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
             correctAnswer: draft.correctAnswer,
             explanation: draft.explanation?.trim() || undefined,
             category: draft.category?.trim() || undefined,
+            subcategory: draft.subcategory?.trim() || undefined,
+            subtopic: draft.subtopic?.trim() || undefined,
             createdAt: now,
             updatedAt: now,
           });
@@ -582,6 +586,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
                 correctAnswer: draft.correctAnswer,
                 explanation: draft.explanation?.trim() || undefined,
                 category: draft.category?.trim() || undefined,
+                subcategory: draft.subcategory?.trim() || undefined,
+                subtopic: draft.subtopic?.trim() || undefined,
                 updatedAt: now,
               }
             : q

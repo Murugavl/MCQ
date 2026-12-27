@@ -116,6 +116,14 @@ function validateRecord(
     'tag',
     'section',
   ]);
+  const subcategory = getStringValue(record, [
+    'subcategory',
+    'sub_category',
+  ]);
+  const subtopic = getStringValue(record, [
+    'subtopic',
+    'sub_topic',
+  ]);
 
   const missing: string[] = [];
   if (!text) missing.push('question');
@@ -156,6 +164,8 @@ function validateRecord(
       correctAnswer,
       explanation: explanation || undefined,
       category: category || undefined,
+      subcategory: subcategory || undefined,
+      subtopic: subtopic || undefined,
     },
   };
 }

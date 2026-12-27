@@ -17,6 +17,8 @@ class QuestionDraft(BaseModel):
     correctAnswer: OptionKey
     explanation: str | None = None
     category: str | None = None
+    subcategory: str | None = None
+    subtopic: str | None = None
 
 
 class QuestionModel(QuestionDraft):

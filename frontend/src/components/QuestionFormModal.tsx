@@ -17,6 +17,8 @@ const EMPTY_FORM: QuestionDraft = {
   correctAnswer: 'A',
   explanation: '',
   category: '',
+  subcategory: '',
+  subtopic: '',
 };
 
 export const QuestionFormModal: React.FC<QuestionFormModalProps> = (props) => {
@@ -46,6 +48,8 @@ const QuestionFormModalInner: React.FC<Omit<QuestionFormModalProps, 'open'>> = (
           correctAnswer: editingQuestion.correctAnswer,
           explanation: editingQuestion.explanation ?? '',
           category: editingQuestion.category ?? '',
+          subcategory: editingQuestion.subcategory ?? '',
+          subtopic: editingQuestion.subtopic ?? '',
         }
       : { ...EMPTY_FORM, options: { A: '', B: '', C: '', D: '' } }
   );
@@ -88,6 +92,8 @@ const QuestionFormModalInner: React.FC<Omit<QuestionFormModalProps, 'open'>> = (
         correctAnswer: form.correctAnswer,
         explanation: form.explanation?.trim() || undefined,
         category: form.category?.trim() || undefined,
+        subcategory: form.subcategory?.trim() || undefined,
+        subtopic: form.subtopic?.trim() || undefined,
       },
       keepOpen
     );
@@ -99,6 +105,8 @@ const QuestionFormModalInner: React.FC<Omit<QuestionFormModalProps, 'open'>> = (
         correctAnswer: 'A',
         explanation: '',
         category: prev.category, // preserve topic for rapid entry
+        subcategory: prev.subcategory,
+        subtopic: prev.subtopic,
       }));
       setErrors({});
     }
@@ -273,6 +281,34 @@ const QuestionFormModalInner: React.FC<Omit<QuestionFormModalProps, 'open'>> = (
                   <option key={cat} value={cat} />
                 ))}
               </datalist>
+            </div>
+
+            <div>
+              <label htmlFor="q-subcategory" className="mb-1.5 block text-sm font-medium text-slate-700">
+                Subcategory <span className="text-xs font-normal text-slate-400">(optional)</span>
+              </label>
+              <input
+                id="q-subcategory"
+                type="text"
+                value={form.subcategory ?? ''}
+                onChange={(e) => setForm((prev) => ({ ...prev, subcategory: e.target.value }))}
+                placeholder="e.g., Number System"
+                className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500"
+              />
+            </div>
+
+            <div>
+              <label htmlFor="q-subtopic" className="mb-1.5 block text-sm font-medium text-slate-700">
+                Subtopic <span className="text-xs font-normal text-slate-400">(optional)</span>
+              </label>
+              <input
+                id="q-subtopic"
+                type="text"
+                value={form.subtopic ?? ''}
+                onChange={(e) => setForm((prev) => ({ ...prev, subtopic: e.target.value }))}
+                placeholder="e.g., Natural numbers"
+                className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500"
+              />
             </div>
           </div>
 

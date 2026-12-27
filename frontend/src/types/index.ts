@@ -16,6 +16,8 @@ export interface Question {
   correctAnswer: OptionKey;
   explanation?: string;
   category?: string;
+  subcategory?: string;
+  subtopic?: string;
   createdAt: string;
   updatedAt: string;
 }
@@ -26,6 +28,8 @@ export interface QuestionDraft {
   correctAnswer: OptionKey;
   explanation?: string;
   category?: string;
+  subcategory?: string;
+  subtopic?: string;
 }
 
 export type QuizOrder = 'random' | 'sequential';

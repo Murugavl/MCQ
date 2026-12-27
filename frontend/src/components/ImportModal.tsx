@@ -302,8 +302,8 @@ const ImportModalInner: React.FC<Omit<ImportModalProps, 'open'>> = ({
                 }}
                 placeholder={
                   format === 'json'
-                    ? '[{"question": "...", "optionA": "...", "optionB": "...", "optionC": "...", "optionD": "...", "correctAnswer": "B", "explanation": "...", "category": "Python"}]'
-                    : 'question,optionA,optionB,optionC,optionD,correctAnswer,explanation,category'
+                    ? '[{"question": "...", "optionA": "...", "optionB": "...", "optionC": "...", "optionD": "...", "correctAnswer": "B", "explanation": "...", "category": "Basic Science and Mathematics", "subcategory": "Number System", "subtopic": "Natural numbers"}]'
+                    : 'question,optionA,optionB,optionC,optionD,correctAnswer,explanation,category,subcategory,subtopic'
                 }
                 className="w-full rounded-xl border border-slate-200 bg-slate-50/40 px-3.5 py-2.5 font-mono text-xs text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white"
               />

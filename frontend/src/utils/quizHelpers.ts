@@ -254,7 +254,7 @@ function escapeCsvCell(value: string): string {
 }
 
 export function questionsToCsv(questions: Question[]): string {
-  const header = 'question,optionA,optionB,optionC,optionD,correctAnswer,explanation,category';
+  const header = 'question,optionA,optionB,optionC,optionD,correctAnswer,explanation,category,subcategory,subtopic';
   const rows = questions.map((q) =>
     [
       q.text,
@@ -265,6 +265,8 @@ export function questionsToCsv(questions: Question[]): string {
       q.correctAnswer,
       q.explanation ?? '',
       q.category ?? '',
+      q.subcategory ?? '',
+      q.subtopic ?? '',
     ]
       .map(escapeCsvCell)
       .join(',')
@@ -282,6 +284,8 @@ export function questionsToJson(questions: Question[]): string {
     correctAnswer: q.correctAnswer,
     explanation: q.explanation ?? '',
     category: q.category ?? '',
+    subcategory: q.subcategory ?? '',
+    subtopic: q.subtopic ?? '',
   }));
   return JSON.stringify(clean, null, 2);
 }

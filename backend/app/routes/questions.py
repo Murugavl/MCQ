@@ -53,6 +53,8 @@ def create_question(
         "correctAnswer": draft.correctAnswer,
         "explanation": draft.explanation.strip() if draft.explanation and draft.explanation.strip() else None,
         "category": draft.category.strip() if draft.category and draft.category.strip() else None,
+        "subcategory": draft.subcategory.strip() if draft.subcategory and draft.subcategory.strip() else None,
+        "subtopic": draft.subtopic.strip() if draft.subtopic and draft.subtopic.strip() else None,
         "createdAt": now,
         "updatedAt": now,
     }
@@ -60,6 +62,10 @@ def create_question(
         doc.pop("explanation")
     if doc["category"] is None:
         doc.pop("category")
+    if doc["subcategory"] is None:
+        doc.pop("subcategory")
+    if doc["subtopic"] is None:
+        doc.pop("subtopic")
     db.questions.insert_one(dict(doc))
     return doc
 
@@ -101,6 +107,10 @@ def bulk_import_questions(
             doc["explanation"] = draft.explanation.strip()
         if draft.category and draft.category.strip():
             doc["category"] = draft.category.strip()
+        if draft.subcategory and draft.subcategory.strip():
+            doc["subcategory"] = draft.subcategory.strip()
+        if draft.subtopic and draft.subtopic.strip():
+            doc["subtopic"] = draft.subtopic.strip()
         to_insert.append(doc)
 
     if to_insert:
@@ -145,6 +155,14 @@ def update_question(
         updates["category"] = draft.category.strip()
     else:
         unsets["category"] = ""
+    if draft.subcategory and draft.subcategory.strip():
+        updates["subcategory"] = draft.subcategory.strip()
+    else:
+        unsets["subcategory"] = ""
+    if draft.subtopic and draft.subtopic.strip():
+        updates["subtopic"] = draft.subtopic.strip()
+    else:
+        unsets["subtopic"] = ""
 
     mongo_update: dict[str, Any] = {"$set": updates}
     if unsets:

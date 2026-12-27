@@ -362,6 +362,16 @@ export const QuestionBank: React.FC = () => {
                         <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-medium text-indigo-700">
                           {catLabel}
                         </span>
+                        {question.subcategory && (
+                          <span className="rounded-full bg-violet-50 px-2.5 py-0.5 text-xs font-medium text-violet-700">
+                            {question.subcategory}
+                          </span>
+                        )}
+                        {question.subtopic && (
+                          <span className="rounded-full bg-slate-50 px-2.5 py-0.5 text-xs text-slate-600">
+                            {question.subtopic}
+                          </span>
+                        )}
                       </div>
                       <div className="flex items-center gap-1">
                         <button
