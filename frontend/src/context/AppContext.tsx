@@ -10,6 +10,7 @@ import React, {
 import type {
   ActiveQuizSession,
   AppSettings,
+  DailyQuizProgress,
   OptionKey,
   PageRoute,
   Question,
@@ -26,17 +27,27 @@ import {
   DEFAULT_SETTINGS,
   loadActiveSession,
   loadAdminAuth,
+  loadDailyQuizProgress,
   loadQuestions,
   loadQuizHistory,
   loadSeenQuestionIds,
   loadSettings,
   saveActiveSession,
   saveAdminAuth,
+  saveDailyQuizProgress,
   saveQuestions,
   saveQuizHistory,
   saveSeenQuestionIds,
   saveSettings,
 } from '../utils/storage';
+import {
+  advanceDailyQuizProgress,
+  completeDailyQuiz,
+  DAILY_QUESTIONS_PER_DAY,
+  getLocalDateKey,
+  MAX_STREAK_FREEZES,
+  restoreStreakFreeze,
+} from '../utils/dailyQuiz';
 import {
   buildQuizResult,
   createActiveSession,
@@ -51,6 +62,7 @@ import {
 const VALID_ROUTES: PageRoute[] = [
   'home',
   'dashboard',
+  'daily-quiz',
   'study',
   'start-quiz',
   'quiz',
@@ -125,6 +137,12 @@ interface AppContextValue {
   seenQuestionIds: string[];
   resetSeenQuestions: (categories?: string[]) => void;
 
+  // Daily quiz and streak
+  dailyQuizProgress: DailyQuizProgress | null;
+  refreshDailyQuiz: () => DailyQuizProgress | null;
+  startDailyQuiz: () => boolean;
+  startStreakRecoveryQuiz: () => boolean;
+
   // Quiz Session
   activeSession: ActiveQuizSession | null;
   startQuiz: (config: QuizConfig) => boolean;
@@ -178,6 +196,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [quizHistory, setQuizHistory] = useState<QuizResult[]>(() => loadQuizHistory());
   const [settings, setSettings] = useState<AppSettings>(() => loadSettings());
   const [seenQuestionIds, setSeenQuestionIds] = useState<string[]>(() => loadSeenQuestionIds());
+  const [dailyQuizProgress, setDailyQuizProgress] = useState<DailyQuizProgress | null>(() =>
+    loadDailyQuizProgress()
+  );
   const [isAdminAuthenticated, setIsAdminAuthenticated] = useState<boolean>(() => loadAdminAuth());
   const [viewedResult, setViewedResult] = useState<QuizResult | null>(() => {
     const initialHistory = loadQuizHistory();
@@ -190,6 +211,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const toastTimersRef = useRef<Map<string, number>>(new Map());
   const activeSessionRef = useRef<ActiveQuizSession | null>(activeSession);
+  const dailyQuizProgressRef = useRef<DailyQuizProgress | null>(dailyQuizProgress);
   const isDbConnected = backendStatus === 'connected';
   const isDbConnectedRef = useRef<boolean>(isDbConnected);
 
@@ -221,6 +243,32 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     },
     [dismissToast]
   );
+
+  const commitDailyQuizProgress = useCallback((progress: DailyQuizProgress | null): boolean => {
+    if (!saveDailyQuizProgress(progress)) {
+      showToast(
+        'error',
+        'Daily progress could not be saved',
+        'Check browser storage availability before continuing your streak.'
+      );
+      return false;
+    }
+    dailyQuizProgressRef.current = progress;
+    setDailyQuizProgress(progress);
+    return true;
+  }, [showToast]);
+
+  const refreshDailyQuiz = useCallback(() => {
+    const progress = advanceDailyQuizProgress(
+      dailyQuizProgressRef.current,
+      questions,
+      getLocalDateKey()
+    );
+    if (progress !== dailyQuizProgressRef.current) {
+      if (!commitDailyQuizProgress(progress)) return dailyQuizProgressRef.current;
+    }
+    return progress;
+  }, [commitDailyQuizProgress, questions]);
 
   // Check FastAPI + MongoDB Atlas health and hydrate data when connected
   const refreshBackendConnection = useCallback(async () => {
@@ -328,6 +376,45 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       const session = activeSessionRef.current;
       if (!session) return null;
 
+      const isSpecialQuiz = Boolean(session.config.mode);
+      const allQuestionsSubmitted = session.questions.every(
+        (question) => session.attempts[question.id]?.submitted
+      );
+      if (isSpecialQuiz && !allQuestionsSubmitted) {
+        showToast(
+          'warning',
+          'Answer every question first',
+          'Daily quizzes and streak recovery challenges count only when all questions are submitted.'
+        );
+        return null;
+      }
+
+      let completedDailyQuiz: DailyQuizProgress | null = null;
+      let updatedFreezeProgress: DailyQuizProgress | null = null;
+      let dailyQuizIsCurrent = true;
+      const progress = isSpecialQuiz ? refreshDailyQuiz() : null;
+
+      if (session.config.mode === 'daily' && progress) {
+        const expectedIds = progress.batches
+          .flatMap((batch) => batch.questions.map((question) => question.id))
+          .sort();
+        const sessionIds = session.questions.map((question) => question.id).sort();
+        dailyQuizIsCurrent =
+          expectedIds.length === sessionIds.length &&
+          expectedIds.every((id, index) => id === sessionIds[index]);
+        if (dailyQuizIsCurrent) {
+          const nextProgress = completeDailyQuiz(progress, getLocalDateKey());
+          if (commitDailyQuizProgress(nextProgress)) {
+            completedDailyQuiz = nextProgress;
+          }
+        }
+      } else if (session.config.mode === 'streak-recovery' && progress) {
+        const recovery = restoreStreakFreeze(progress, session.id);
+        if (recovery.restored && commitDailyQuizProgress(recovery.progress)) {
+          updatedFreezeProgress = recovery.progress;
+        }
+      }
+
       const result = buildQuizResult(session, timedOut);
       setQuizHistory((prev) => [result, ...prev].slice(0, 50));
       setViewedResult(result);
@@ -349,9 +436,28 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           `You scored ${result.score} out of ${result.totalQuestions} (${result.accuracy}%).`
         );
       }
+      if (completedDailyQuiz) {
+        showToast(
+          'success',
+          'Daily streak updated!',
+          `You are on a ${completedDailyQuiz.currentStreak}-day streak.`
+        );
+      } else if (session.config.mode === 'daily' && !dailyQuizIsCurrent) {
+        showToast(
+          'warning',
+          'Daily quiz updated',
+          'This session is from an earlier day. Start the current daily quiz to update your streak.'
+        );
+      } else if (updatedFreezeProgress) {
+        showToast(
+          'success',
+          'Streak freeze restored!',
+          `You now have ${updatedFreezeProgress.freezesAvailable} of ${MAX_STREAK_FREEZES} freezes.`
+        );
+      }
       return result;
     },
-    [navigate, showToast]
+    [commitDailyQuizProgress, navigate, refreshDailyQuiz, showToast]
   );
 
   // Timer tick when actively on the quiz screen
@@ -727,6 +833,95 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     [navigate, showToast]
   );
 
+  const startDailyQuiz = useCallback((): boolean => {
+    if (activeSessionRef.current) {
+      showToast('warning', 'Finish or discard your current quiz first');
+      return false;
+    }
+
+    const progress = refreshDailyQuiz();
+    if (!progress) {
+      if (questions.length < DAILY_QUESTIONS_PER_DAY) {
+        showToast(
+          'error',
+          'Not enough questions',
+          `Add at least ${DAILY_QUESTIONS_PER_DAY} questions to start a daily quiz.`
+        );
+      }
+      return false;
+    }
+
+    if (progress.lastCompletedDate === getLocalDateKey()) {
+      showToast('info', 'Daily quiz already completed', 'Come back tomorrow for the next 10 questions.');
+      return false;
+    }
+
+    const questionsById = new Map(questions.map((question) => [question.id, question]));
+    const dailyQuestions = progress.batches.flatMap((batch) =>
+      batch.questions.flatMap((assignment) => {
+        const question = questionsById.get(assignment.questionId);
+        return question ? [{ ...question, id: assignment.id }] : [];
+      })
+    );
+    if (dailyQuestions.length === 0) {
+      showToast('error', 'No daily questions available', 'The assigned questions are no longer in the question bank.');
+      return false;
+    }
+
+    return startCustomQuiz(dailyQuestions, {
+      categories: [],
+      questionCount: dailyQuestions.length,
+      order: 'random',
+      timerEnabled: false,
+      durationMinutes: 15,
+      showExplanations: true,
+      mode: 'daily',
+    });
+  }, [questions, refreshDailyQuiz, showToast, startCustomQuiz]);
+
+  const startStreakRecoveryQuiz = useCallback((): boolean => {
+    if (activeSessionRef.current) {
+      showToast('warning', 'Finish or discard your current quiz first');
+      return false;
+    }
+
+    const progress = refreshDailyQuiz();
+    if (!progress) {
+      if (questions.length < DAILY_QUESTIONS_PER_DAY) {
+        showToast(
+          'error',
+          'Not enough questions',
+          `A streak recovery challenge requires ${DAILY_QUESTIONS_PER_DAY} questions.`
+        );
+      }
+      return false;
+    }
+    if (progress.freezesAvailable >= MAX_STREAK_FREEZES) {
+      showToast('info', 'You have all your streak freezes already');
+      return false;
+    }
+
+    const recoveryQuestions = shuffleArray(questions).slice(0, DAILY_QUESTIONS_PER_DAY);
+    if (recoveryQuestions.length < DAILY_QUESTIONS_PER_DAY) {
+      showToast(
+        'error',
+        'Not enough questions',
+        `A streak recovery challenge requires ${DAILY_QUESTIONS_PER_DAY} questions.`
+      );
+      return false;
+    }
+
+    return startCustomQuiz(recoveryQuestions, {
+      categories: [],
+      questionCount: DAILY_QUESTIONS_PER_DAY,
+      order: 'random',
+      timerEnabled: false,
+      durationMinutes: 15,
+      showExplanations: true,
+      mode: 'streak-recovery',
+    });
+  }, [questions, refreshDailyQuiz, showToast, startCustomQuiz]);
+
   const startQuiz = useCallback(
     (config: QuizConfig): boolean => {
       const matching =
@@ -940,6 +1135,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         ...result.config,
         questionCount: incorrectQuestions.length,
         order: 'random',
+        mode: undefined,
       };
       showToast(
         'info',
@@ -952,7 +1148,11 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const restartQuiz = useCallback(
     (result: QuizResult): boolean => {
-      return startCustomQuiz(result.questions, { ...result.config, order: 'random' });
+      return startCustomQuiz(result.questions, {
+        ...result.config,
+        order: 'random',
+        mode: undefined,
+      });
     },
     [startCustomQuiz]
   );
@@ -1021,6 +1221,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     setQuizHistory([]);
     setViewedResult(null);
     setSeenQuestionIds([]);
+    commitDailyQuizProgress(null);
     setIsAdminAuthenticated(false);
     setSettings(DEFAULT_SETTINGS);
     if (isDbConnectedRef.current) {
@@ -1028,7 +1229,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }
     navigate('dashboard');
     showToast('info', 'All data reset to defaults');
-  }, [navigate, showToast]);
+  }, [commitDailyQuizProgress, navigate, showToast]);
 
   useEffect(() => {
     const timers = toastTimersRef.current;
@@ -1057,6 +1258,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     logoutAdmin,
     seenQuestionIds,
     resetSeenQuestions,
+    dailyQuizProgress,
+    refreshDailyQuiz,
+    startDailyQuiz,
+    startStreakRecoveryQuiz,
     activeSession,
     startQuiz,
     startCustomQuiz,

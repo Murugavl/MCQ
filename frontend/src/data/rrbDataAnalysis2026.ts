@@ -11,7 +11,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Plant C"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -28,7 +28,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Plant C"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -45,7 +45,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "844"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -62,7 +62,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "126"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -79,7 +79,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Plant C"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -96,7 +96,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Shop 5"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -113,7 +113,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "40"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -130,7 +130,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Shop 2"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -147,7 +147,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "29220"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -164,7 +164,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "55:42"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -181,7 +181,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -198,7 +198,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "School R"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -215,7 +215,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "School R"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -232,7 +232,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1096"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -249,7 +249,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "55"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -266,7 +266,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "87"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -283,7 +283,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Plant A"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -300,7 +300,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "220"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -317,7 +317,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Plant E"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -334,7 +334,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "374"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -351,7 +351,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "7:13"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -368,7 +368,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "4"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -385,7 +385,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Shop 6"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -402,7 +402,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Shop 6"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -419,7 +419,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "46750"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -436,7 +436,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "61"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -453,7 +453,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "School U"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -470,7 +470,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "130"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -487,7 +487,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "School U"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -504,7 +504,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "458"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -521,7 +521,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "508"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -538,7 +538,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3:10"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -555,7 +555,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -572,7 +572,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Plant A"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -589,7 +589,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Plant E"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -606,7 +606,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "44220"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -623,7 +623,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "895"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -640,7 +640,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Shop 4"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -657,7 +657,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "10"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -674,7 +674,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Shop 6"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "01. Multi-source Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -691,7 +691,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "₹155 lakh"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -708,7 +708,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "₹720 lakh"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -725,7 +725,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Indore"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -742,7 +742,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Indore"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -759,7 +759,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "₹120 lakh"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -776,7 +776,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "325 thousand"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -793,7 +793,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "65 thousand"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -810,7 +810,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "900 thousand"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -827,7 +827,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Raipur"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -844,7 +844,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Bhopal"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -861,7 +861,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "115"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -878,7 +878,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "130"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -895,7 +895,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "255"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -912,7 +912,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Bhusawal"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -929,7 +929,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "295"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -946,7 +946,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -963,7 +963,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "55"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -980,7 +980,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "85"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -997,7 +997,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "160"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1014,7 +1014,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Vidya"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1031,7 +1031,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "410%"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1048,7 +1048,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "33.33%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1065,7 +1065,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "4"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1082,7 +1082,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "36.67%"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1099,7 +1099,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "125 million tonnes"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1116,7 +1116,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1:8"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1133,7 +1133,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "700%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1150,7 +1150,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "11%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1167,7 +1167,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1184,7 +1184,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "34%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1201,7 +1201,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The gap between highest and lowest is 260 thousand"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1218,7 +1218,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Alpha"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1235,7 +1235,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1252,7 +1252,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "16.88%"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1269,7 +1269,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Alpha"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1286,7 +1286,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Pune"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1303,7 +1303,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Exactly 3 branches are above the average"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1320,7 +1320,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Kochi"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1337,7 +1337,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "4"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1354,7 +1354,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "₹40 lakh"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "02. Text-based Data Analysis",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1371,7 +1371,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "294"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1388,7 +1388,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2160"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1405,7 +1405,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2429"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1422,7 +1422,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Ajni"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1439,7 +1439,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Bhusawal"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1456,7 +1456,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2416"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1473,7 +1473,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "St. Paul"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1490,7 +1490,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "St. Paul"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1507,7 +1507,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "42"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1524,7 +1524,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "160"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1541,7 +1541,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1558,7 +1558,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "81:40"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1575,7 +1575,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "844 million tonnes"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1592,7 +1592,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Northeast"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1609,7 +1609,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Northeast"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1626,7 +1626,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1402 tonnes"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1643,7 +1643,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Dhanora"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1660,7 +1660,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Kheri"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1677,7 +1677,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Rampur"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1694,7 +1694,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "0"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1711,7 +1711,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "30%"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1728,7 +1728,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "64 thousand"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1745,7 +1745,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "758 thousand"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1762,7 +1762,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1530 thousand"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1779,7 +1779,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "30%"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1796,7 +1796,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "₹24 lakh"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1813,7 +1813,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "₹1090 lakh"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1830,7 +1830,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "₹1480 lakh"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1847,7 +1847,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "25%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1864,7 +1864,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "₹65 lakh"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1881,7 +1881,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Gaya"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1898,7 +1898,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Howrah"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1915,7 +1915,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Bhopal"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1932,7 +1932,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Ajmer"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1949,7 +1949,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1748 thousand"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1966,7 +1966,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Sabarmati"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -1983,7 +1983,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Kalyan"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2000,7 +2000,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1321"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2017,7 +2017,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2034,7 +2034,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Bhusawal"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "03. Tabular Data Interpretation",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2051,7 +2051,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "40 thousand"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2069,7 +2069,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Gaya"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2087,7 +2087,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Gaya"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2105,7 +2105,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "600 thousand"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2123,7 +2123,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "110 thousand"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2141,7 +2141,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Design"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2159,7 +2159,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2177,7 +2177,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "70%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2195,7 +2195,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "600"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2213,7 +2213,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Arts"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2231,7 +2231,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2249,7 +2249,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Dhanora"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2267,7 +2267,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "44 tonnes"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2285,7 +2285,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1056 tonnes"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2303,7 +2303,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "5:2"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2321,7 +2321,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "16:19"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2339,7 +2339,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "11%"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2357,7 +2357,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2375,7 +2375,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "18%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2393,7 +2393,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "255 million tonnes"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2411,7 +2411,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "0"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2429,7 +2429,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "110%"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2447,7 +2447,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2018"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2465,7 +2465,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "110 ₹ crore"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2483,7 +2483,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2021 to 2022"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2501,7 +2501,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2519,7 +2519,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "120%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2537,7 +2537,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Mar"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2555,7 +2555,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "90 thousand"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2573,7 +2573,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Jan to Feb"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2591,7 +2591,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Coaches maintained fell in every depot"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2609,7 +2609,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Gonda"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2627,7 +2627,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "0"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2645,7 +2645,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Kalyan"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2663,7 +2663,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "15%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2681,7 +2681,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Q5"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2699,7 +2699,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "30%"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2717,7 +2717,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2735,7 +2735,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Q3 to Q4"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2753,7 +2753,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Q3 to Q4"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "04. Charts and Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2771,7 +2771,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "50 million tonnes"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2789,7 +2789,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Eastern"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2807,7 +2807,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Central"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2825,7 +2825,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "440 million tonnes"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2843,7 +2843,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "80 million tonnes"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2861,7 +2861,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "218 thousand"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2879,7 +2879,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Zeta"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2897,7 +2897,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "990 thousand"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2915,7 +2915,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Gamma"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2933,7 +2933,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1138 thousand"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2951,7 +2951,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "140 thousand"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2969,7 +2969,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "150 thousand"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -2987,7 +2987,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "190 thousand"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3005,7 +3005,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Sigma"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3023,7 +3023,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Kappa"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3041,7 +3041,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "106 thousand"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3059,7 +3059,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Howrah"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3077,7 +3077,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1240 thousand"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3095,7 +3095,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Raipur"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3113,7 +3113,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1260 thousand"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3131,7 +3131,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "570%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3149,7 +3149,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "23.33%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3167,7 +3167,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "24.17%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3185,7 +3185,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Gaya"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3203,7 +3203,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "20 thousand"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3221,7 +3221,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "50"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3239,7 +3239,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Gandhi"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3257,7 +3257,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3:5"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3275,7 +3275,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "871"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3293,7 +3293,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Tagore"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3311,7 +3311,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "225"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3329,7 +3329,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "35:4"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3347,7 +3347,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "395%"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3365,7 +3365,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "12%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3383,7 +3383,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "36.5%"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3401,7 +3401,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "30 tonnes"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3419,7 +3419,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Mehsana"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3437,7 +3437,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "7:6"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3455,7 +3455,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "706 tonnes"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3473,7 +3473,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Nandgaon"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "05. Bar Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3491,7 +3491,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2021"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3509,7 +3509,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "650 ₹ crore"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3527,7 +3527,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "280 ₹ crore"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3545,7 +3545,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "4"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3563,7 +3563,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "310 ₹ crore"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3581,7 +3581,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Aug"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3599,7 +3599,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "220 thousand"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3617,7 +3617,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3635,7 +3635,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2320 thousand"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3653,7 +3653,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Mar"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3671,7 +3671,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "240 million tonnes"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3689,7 +3689,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "180 million tonnes"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3707,7 +3707,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2016"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3725,7 +3725,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "430 million tonnes"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3743,7 +3743,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "295 million tonnes"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3761,7 +3761,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Q1"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3779,7 +3779,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "₹80 lakh"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3797,7 +3797,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "0"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3815,7 +3815,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "₹1295 lakh"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3833,7 +3833,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "₹310 lakh"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3851,7 +3851,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "100%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3869,7 +3869,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2019 to 2020"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3887,7 +3887,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "90 ₹ crore"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3905,7 +3905,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2019 to 2020"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3923,7 +3923,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3941,7 +3941,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both equal"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3959,7 +3959,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Jun"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3977,7 +3977,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Apr"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -3995,7 +3995,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4013,7 +4013,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "120%"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4031,7 +4031,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2016 to 2017"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4049,7 +4049,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4067,7 +4067,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "87.5%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4085,7 +4085,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2015 to 2016"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4103,7 +4103,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "130 million tonnes"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4121,7 +4121,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both equal"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4139,7 +4139,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Q5"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4157,7 +4157,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Q5"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4175,7 +4175,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "0"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4193,7 +4193,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "300%"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "06. Line Graphs",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4211,7 +4211,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Rent"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4229,7 +4229,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Medical"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4247,7 +4247,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "180"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4265,7 +4265,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "0"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4283,7 +4283,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "90%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4301,7 +4301,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "480"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4319,7 +4319,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4337,7 +4337,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "90%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4355,7 +4355,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2160"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4373,7 +4373,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Design"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4391,7 +4391,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "25%"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4409,7 +4409,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "15%"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4427,7 +4427,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "65%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4445,7 +4445,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "490%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4463,7 +4463,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "126"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4481,7 +4481,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "70%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4499,7 +4499,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "25%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4517,7 +4517,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "360"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4535,7 +4535,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2700"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4553,7 +4553,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "40%"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4571,7 +4571,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "72°"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4589,7 +4589,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Design"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4607,7 +4607,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "162°"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4625,7 +4625,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "35%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4643,7 +4643,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "36°"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4661,7 +4661,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "54°"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4679,7 +4679,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "25%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4697,7 +4697,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "144°"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4715,7 +4715,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "450"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4733,7 +4733,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "180°"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4751,7 +4751,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1:2"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4769,7 +4769,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "450"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4787,7 +4787,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "20%"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4805,7 +4805,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "120%"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4823,7 +4823,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "270"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4841,7 +4841,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "10%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4859,7 +4859,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "100%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4877,7 +4877,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "200"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4895,7 +4895,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "25%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4913,7 +4913,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3:2"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "07. Pie Charts",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4931,7 +4931,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "(5, 6)"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4949,7 +4949,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "E"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4967,7 +4967,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "H"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -4985,7 +4985,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "0"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5003,7 +5003,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "12"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5021,7 +5021,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "D"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5039,7 +5039,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5057,7 +5057,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "10"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5075,7 +5075,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "0"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5093,7 +5093,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "10"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5111,7 +5111,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "12"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5129,7 +5129,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5147,7 +5147,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "10"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5165,7 +5165,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "(2, 11)"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5183,7 +5183,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "A"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5201,7 +5201,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "A perfect linear relationship"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5219,7 +5219,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5237,7 +5237,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "6.5"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5255,7 +5255,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "(5, 5)"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5273,7 +5273,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "y shows no consistent pattern with x"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5291,7 +5291,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "5"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5309,7 +5309,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "(10, 3)"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5327,7 +5327,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "y generally increases as x increases"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5345,7 +5345,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "A strong negative relationship"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5363,7 +5363,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5381,7 +5381,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "(7, 9)"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5399,7 +5399,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "y generally increases as x increases"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5417,7 +5417,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "A strong negative relationship"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5435,7 +5435,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "-8"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5453,7 +5453,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "6.5"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5471,7 +5471,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "y shows no consistent pattern with x"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5489,7 +5489,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Cannot be said"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5507,7 +5507,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "A strong negative relationship"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5525,7 +5525,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5543,7 +5543,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "F"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5561,7 +5561,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "A perfect linear relationship"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5579,7 +5579,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5597,7 +5597,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "E"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5615,7 +5615,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5633,7 +5633,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "y generally decreases as x increases"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "08. Scatter Plots",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5651,7 +5651,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "90"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5669,7 +5669,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "340"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5687,7 +5687,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "5%"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5705,7 +5705,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "90"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5723,7 +5723,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Uniform"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5741,7 +5741,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "68%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5759,7 +5759,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "50%"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5777,7 +5777,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "75"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5795,7 +5795,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2.5%"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5813,7 +5813,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "75%"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5831,7 +5831,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Right tail"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5849,7 +5849,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Mode > Median > Mean"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5867,7 +5867,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "None of these"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5885,7 +5885,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "None of these"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5903,7 +5903,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Skewed to the left"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5921,7 +5921,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "None of these"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5939,7 +5939,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Left tail"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5957,7 +5957,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Q"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5975,7 +5975,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Skewed to the right"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -5993,7 +5993,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "P"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6011,7 +6011,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "30 and 50"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6029,7 +6029,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Cannot be determined"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6047,7 +6047,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "40"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6065,7 +6065,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Median"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6083,7 +6083,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "25"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6101,7 +6101,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "50"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6119,7 +6119,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "15"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6137,7 +6137,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Mean"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6155,7 +6155,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Cannot be determined"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6173,7 +6173,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "35 and 45"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6191,7 +6191,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "45"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6209,7 +6209,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Median is smaller"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6227,7 +6227,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6245,7 +6245,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Cannot be compared"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6263,7 +6263,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both equal"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6281,7 +6281,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Cannot be determined"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6299,7 +6299,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Cannot be compared"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6317,7 +6317,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Standard deviation is larger"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6335,7 +6335,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both equally"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6353,7 +6353,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Cannot be said"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "09. Statistical Curve Distributions",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6371,7 +6371,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "65"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6389,7 +6389,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "45"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6407,7 +6407,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "110"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6425,7 +6425,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "80"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6443,7 +6443,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "55"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6461,7 +6461,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "60"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6479,7 +6479,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "85"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6497,7 +6497,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "10"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6515,7 +6515,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "30"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6533,7 +6533,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "55"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6551,7 +6551,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "125"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6569,7 +6569,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "105"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6587,7 +6587,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "35"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6605,7 +6605,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "35"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6623,7 +6623,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "15"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6641,7 +6641,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "65"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6659,7 +6659,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "20"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6677,7 +6677,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "25"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6695,7 +6695,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "50"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6713,7 +6713,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "45%"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6731,7 +6731,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "30"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6749,7 +6749,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "55"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6767,7 +6767,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "15"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6785,7 +6785,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "85"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6803,7 +6803,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "60"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6821,7 +6821,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "25"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6839,7 +6839,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "75"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6857,7 +6857,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "65"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6875,7 +6875,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "80"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6893,7 +6893,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "115"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6911,7 +6911,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "75 people belong to exactly two groups"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6929,7 +6929,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "140"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6947,7 +6947,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "65"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6965,7 +6965,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "5"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -6983,7 +6983,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The number in all three groups is 15"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7001,7 +7001,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The number in all three groups is 15"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7019,7 +7019,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "15"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7037,7 +7037,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "5"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7055,7 +7055,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "75"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7073,7 +7073,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The number belonging to only Train is more than those in only Bus"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "10. Venn Diagrams",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7091,7 +7091,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7107,7 +7107,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7123,7 +7123,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7139,7 +7139,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7155,7 +7155,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7171,7 +7171,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7187,7 +7187,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7203,7 +7203,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7219,7 +7219,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7235,7 +7235,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7251,7 +7251,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7267,7 +7267,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7283,7 +7283,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7299,7 +7299,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7315,7 +7315,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7331,7 +7331,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7347,7 +7347,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7363,7 +7363,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7379,7 +7379,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7395,7 +7395,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7411,7 +7411,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7427,7 +7427,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7443,7 +7443,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7459,7 +7459,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7475,7 +7475,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7491,7 +7491,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7507,7 +7507,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7523,7 +7523,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7539,7 +7539,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7555,7 +7555,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7571,7 +7571,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7587,7 +7587,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7603,7 +7603,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7619,7 +7619,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7635,7 +7635,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7651,7 +7651,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7667,7 +7667,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7683,7 +7683,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7699,7 +7699,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7715,7 +7715,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Both statements together are not sufficient to answer the question"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "11. Data Sufficiency",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7731,7 +7731,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Esha"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7748,7 +7748,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "3"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7765,7 +7765,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Jaya"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7782,7 +7782,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Bhavna"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7799,7 +7799,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Farhan"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7816,7 +7816,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Esha"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7833,7 +7833,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "1"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7850,7 +7850,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Imran"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7867,7 +7867,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Imran"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7884,7 +7884,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7901,7 +7901,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Imran"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7918,7 +7918,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Friday"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7935,7 +7935,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Imran"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7952,7 +7952,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Divya"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7969,7 +7969,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Jaya"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -7986,7 +7986,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "4"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8003,7 +8003,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Imran"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8020,7 +8020,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Chetan"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8037,7 +8037,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Imran"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8054,7 +8054,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Farhan"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8071,7 +8071,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Imran"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8088,7 +8088,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Harish"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8105,7 +8105,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Chetan"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8122,7 +8122,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "2"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8139,7 +8139,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Imran"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8156,7 +8156,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Anil"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8173,7 +8173,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Anil"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8190,7 +8190,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Bhavna"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8207,7 +8207,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Esha"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8224,7 +8224,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Divya"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8241,7 +8241,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "66"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8258,7 +8258,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "114"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8275,7 +8275,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "4"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8292,7 +8292,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "36"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8309,7 +8309,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "75"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8326,7 +8326,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "100"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8343,7 +8343,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "53"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8360,7 +8360,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "52"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8377,7 +8377,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "87"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8394,7 +8394,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "59"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "12. Data Arrangement",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8411,7 +8411,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Mysuru contributed more than 25% of the total passengers handled in 2025"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8428,7 +8428,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "All stations showed an increase in passengers handled from 2024 to 2025"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8445,7 +8445,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "All stations showed an increase in passengers handled from 2024 to 2025"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8462,7 +8462,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Gaya had a larger absolute increase than Vadodara"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8479,7 +8479,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The station with the highest passengers handled in 2024 also had the highest in 2025"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8496,7 +8496,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The combined coaches maintained of Bhusawal and Ajni in 2024 was more than half of the total in 2024"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8513,7 +8513,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Exactly 2 depots recorded a decline in coaches maintained"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8530,7 +8530,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The coaches maintained of Erode was lower in 2024 than in 2023"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8547,7 +8547,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The average coaches maintained of the depots in 2024 exceeded 280"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8564,7 +8564,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The total coaches maintained in 2024 was greater than in 2023"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8581,7 +8581,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The students enrolled of Vidya was lower in 2022 than in 2021"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8598,7 +8598,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The students enrolled of Sunrise was lower in 2022 than in 2021"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8615,7 +8615,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Gandhi had the highest students enrolled in 2022"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8632,7 +8632,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "St. Paul had the highest students enrolled in 2022"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8649,7 +8649,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "All schools showed an increase in students enrolled from 2021 to 2022"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8666,7 +8666,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The freight loaded of Southwest was lower in 2023 than in 2022"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8683,7 +8683,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The combined freight loaded of Central and Southern in 2023 was more than half of the total in 2023"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8700,7 +8700,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The freight loaded of Northeast was lower in 2023 than in 2022"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8717,7 +8717,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Central recorded the lowest freight loaded in 2022"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8734,7 +8734,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The freight loaded of Northern was lower in 2023 than in 2022"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8751,7 +8751,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "In 2018, crop yield (quintals) was more than double rainfall (cm)"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8768,7 +8768,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The overall increase in crop yield (quintals) over the period was larger than the overall increase in rainfall (cm)"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8785,7 +8785,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "In 2020, crop yield (quintals) was more than double rainfall (cm)"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8802,7 +8802,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "In 2023, crop yield (quintals) was more than double rainfall (cm)"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8819,7 +8819,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "In 2018, crop yield (quintals) was more than double rainfall (cm)"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8836,7 +8836,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The year with the highest hours of training also had the highest units produced"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8853,7 +8853,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The ratio of units produced to hours of training exceeded 1.5 in at least 5 years"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8870,7 +8870,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The year with the lowest hours of training also had the lowest units produced"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8887,7 +8887,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The year with the lowest hours of training also had the lowest units produced"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8904,7 +8904,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "In 2022, units produced was more than double hours of training"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8921,7 +8921,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Exactly 2 branches recorded a decline in sales"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8938,7 +8938,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Exactly 0 branches recorded a decline in sales"
     },
     "correctAnswer": "C",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8955,7 +8955,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The average sales of the branches in 2022 exceeded 320"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8972,7 +8972,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The average sales of the branches in 2022 exceeded 140"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -8989,7 +8989,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Surat contributed more than 25% of the total sales in 2022"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -9006,7 +9006,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "Ajmer had the highest passengers handled in 2022"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -9023,7 +9023,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The passengers handled of Raipur in 2021 was more than twice that of Vadodara"
     },
     "correctAnswer": "A",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -9040,7 +9040,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The average passengers handled of the stations in 2022 exceeded 200"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -9057,7 +9057,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The average passengers handled of the stations in 2022 exceeded 360"
     },
     "correctAnswer": "B",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",
@@ -9074,7 +9074,7 @@ export const RRB_DATA_ANALYSIS_2026: Question[] = [
       "D": "The passengers handled of Ajmer was lower in 2022 than in 2021"
     },
     "correctAnswer": "D",
-    "category": "RRB Station Master",
+    "category": "Data Analysis and Interpretation",
     "subcategory": "13. Drawing Inferences from Data",
     "createdAt": "2026-12-28T00:00:00Z",
     "updatedAt": "2026-12-28T00:00:00Z",

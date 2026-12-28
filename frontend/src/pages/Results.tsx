@@ -273,7 +273,9 @@ export const Results: React.FC = () => {
             {result.categoryBreakdown.map((cat) => (
               <div key={cat.category} className="rounded-xl border border-slate-100 bg-slate-50/70 p-4">
                 <div className="flex items-center justify-between">
-                  <span className="text-sm font-semibold text-slate-900">{cat.category}</span>
+                  <span className="text-sm font-semibold text-slate-900">
+                    {getCategoryLabel(cat.category)}
+                  </span>
                   <span className="text-xs font-bold text-indigo-600 tabular-nums">
                     {cat.accuracy}%
                   </span>

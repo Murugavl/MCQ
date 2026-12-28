@@ -92,7 +92,7 @@ export function getUniqueCategories(questions: Question[]): string[] {
   const set = new Set<string>();
   questions.forEach((q) => {
     const trimmed = q.category?.trim();
-    if (trimmed) set.add(trimmed);
+    if (trimmed) set.add(getCategoryLabel(trimmed));
   });
   return Array.from(set).sort(compareCategories);
 }
@@ -106,15 +106,15 @@ export interface CategoryGroup {
 const SUBCATEGORY_SELECTION_PREFIX = 'subcategory:';
 
 export function getSubcategorySelectionKey(category: string, subcategory: string): string {
-  return `${SUBCATEGORY_SELECTION_PREFIX}${encodeURIComponent(category)}:${encodeURIComponent(subcategory)}`;
+  return `${SUBCATEGORY_SELECTION_PREFIX}${encodeURIComponent(getCategoryLabel(category))}:${encodeURIComponent(subcategory)}`;
 }
 
 export function getCategorySelectionLabel(selection: string): string {
-  if (!selection.startsWith(SUBCATEGORY_SELECTION_PREFIX)) return selection;
+  if (!selection.startsWith(SUBCATEGORY_SELECTION_PREFIX)) return getCategoryLabel(selection);
   const parts = selection.slice(SUBCATEGORY_SELECTION_PREFIX.length).split(':');
   if (parts.length !== 2) return selection;
   try {
-    return `${decodeURIComponent(parts[0])} › ${decodeURIComponent(parts[1])}`;
+    return `${getCategoryLabel(decodeURIComponent(parts[0]))} › ${decodeURIComponent(parts[1])}`;
   } catch {
     return selection;
   }
@@ -146,7 +146,8 @@ export function getCategoryHierarchy(questions: Question[]): CategoryGroup[] {
 
 export function getCategoryLabel(category?: string): string {
   const trimmed = category?.trim();
-  return trimmed ? trimmed : 'Uncategorized';
+  if (!trimmed) return 'Uncategorized';
+  return trimmed === 'RRB Station Master' ? 'Data Analysis and Interpretation' : trimmed;
 }
 
 export function questionMatchesCategorySelections(

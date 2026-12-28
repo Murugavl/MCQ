@@ -50,7 +50,23 @@ def main() -> None:
     )
     print(f"Admin account ready: username='{settings.ADMIN_USERNAME}'")
 
-    # 2. Insert only questions with new IDs and content.
+    # 2. Apply the requested category rename without changing question content.
+    category_migration = db.questions.update_many(
+        {"category": "RRB Station Master"},
+        {
+            "$set": {
+                "category": "Data Analysis and Interpretation",
+                "updatedAt": datetime.now(timezone.utc).isoformat(),
+            }
+        },
+    )
+    if category_migration.modified_count:
+        print(
+            "Renamed the category on "
+            f"{category_migration.modified_count} existing question(s)."
+        )
+
+    # 3. Insert only questions with new IDs and content.
     if not SEED_PATH.exists():
         print(f"ERROR: Seed file not found at {SEED_PATH}")
         close_mongo()

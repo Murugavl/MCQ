@@ -40,6 +40,8 @@ export interface QuestionDraft {
 
 export type QuizOrder = 'random' | 'sequential';
 
+export type QuizMode = 'daily' | 'streak-recovery';
+
 export interface QuizConfig {
   categories: string[]; // empty array = all categories
   questionCount: number; // 0 or >= total = all matching
@@ -47,6 +49,23 @@ export interface QuizConfig {
   timerEnabled: boolean;
   durationMinutes: number;
   showExplanations: boolean;
+  mode?: QuizMode;
+}
+
+export interface DailyQuizBatch {
+  date: string;
+  questions: { id: string; questionId: string }[];
+}
+
+export interface DailyQuizProgress {
+  batches: DailyQuizBatch[];
+  lastAssignedDate: string;
+  lastCompletedDate: string | null;
+  lastFreezeUsedDate: string | null;
+  currentStreak: number;
+  bestStreak: number;
+  freezesAvailable: number;
+  rewardedRecoverySessionIds: string[];
 }
 
 export interface QuestionAttempt {
@@ -109,6 +128,7 @@ export interface AppSettings {
 export type PageRoute =
   | 'home'
   | 'dashboard'
+  | 'daily-quiz'
   | 'study'
   | 'start-quiz'
   | 'quiz'

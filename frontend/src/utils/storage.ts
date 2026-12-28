@@ -1,4 +1,10 @@
-import type { ActiveQuizSession, AppSettings, Question, QuizResult } from '../types';
+import type {
+  ActiveQuizSession,
+  AppSettings,
+  DailyQuizProgress,
+  Question,
+  QuizResult,
+} from '../types';
 import {
   DATASET_VERSION,
   LEGACY_SAMPLE_IDS,
@@ -14,6 +20,7 @@ const KEYS = {
   initialized: 'prepdesk_initialized_v1',
   datasetVersion: 'prepdesk_dataset_version_v1',
   seenQuestionIds: 'prepdesk_seen_question_ids_v1',
+  dailyQuizProgress: 'prepdesk_daily_quiz_progress_v1',
   adminAuth: 'prepdesk_admin_auth_v1',
 } as const;
 
@@ -46,6 +53,17 @@ function safeWrite<T>(key: string, value: T): boolean {
   }
 }
 
+function isDateKey(value: unknown): value is string {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const [year, month, day] = value.split('-').map(Number);
+  const date = new Date(year, month - 1, day, 12);
+  return (
+    date.getFullYear() === year &&
+    date.getMonth() === month - 1 &&
+    date.getDate() === day
+  );
+}
+
 export function loadQuestions(): Question[] {
   const isInitialized = window.localStorage.getItem(KEYS.initialized);
   const storedVersion = window.localStorage.getItem(KEYS.datasetVersion);
@@ -72,13 +90,18 @@ export function loadQuestions(): Question[] {
           Boolean((q as Question).options)
       )
     : [];
+  const migratedExisting = existing.map((question) =>
+    question.category === 'RRB Station Master'
+      ? { ...question, category: 'Data Analysis and Interpretation' }
+      : question
+  );
 
   // Upgrade users coming from an earlier bundled dataset version
   // while preserving any custom non-duplicate questions they added manually.
   if (storedVersion !== DATASET_VERSION) {
     const sampleIds = new Set(SAMPLE_QUESTIONS.map((q) => q.id));
     const sampleQuestionKeys = new Set(SAMPLE_QUESTIONS.map(getQuestionDuplicateKey));
-    const customQuestions = existing.filter(
+    const customQuestions = migratedExisting.filter(
       (q) =>
         !LEGACY_SAMPLE_IDS.has(q.id) &&
         !sampleIds.has(q.id) &&
@@ -99,7 +122,10 @@ export function loadQuestions(): Question[] {
     return merged;
   }
 
-  return existing;
+  if (migratedExisting.some((question, index) => question !== existing[index])) {
+    saveQuestions(migratedExisting);
+  }
+  return migratedExisting;
 }
 
 export function saveQuestions(questions: Question[]): boolean {
@@ -160,6 +186,59 @@ export function loadSeenQuestionIds(): string[] {
 
 export function saveSeenQuestionIds(ids: string[]): boolean {
   return safeWrite(KEYS.seenQuestionIds, ids);
+}
+
+export function loadDailyQuizProgress(): DailyQuizProgress | null {
+  const value = safeRead<unknown>(KEYS.dailyQuizProgress, null);
+  if (!value || typeof value !== 'object') return null;
+
+  const progress = value as Partial<DailyQuizProgress>;
+  if (
+    !isDateKey(progress.lastAssignedDate) ||
+    !Array.isArray(progress.batches) ||
+    !Array.isArray(progress.rewardedRecoverySessionIds) ||
+    typeof progress.currentStreak !== 'number' ||
+    !Number.isFinite(progress.currentStreak) ||
+    typeof progress.bestStreak !== 'number' ||
+    !Number.isFinite(progress.bestStreak) ||
+    typeof progress.freezesAvailable !== 'number' ||
+    !Number.isFinite(progress.freezesAvailable)
+  ) {
+    return null;
+  }
+
+  const batches = progress.batches.filter(
+    (batch): batch is DailyQuizProgress['batches'][number] =>
+      Boolean(batch) &&
+      isDateKey(batch.date) &&
+      Array.isArray(batch.questions) &&
+      batch.questions.every(
+        (question) =>
+          Boolean(question) &&
+          typeof question.id === 'string' &&
+          typeof question.questionId === 'string'
+      )
+  );
+  if (batches.length === 0) return null;
+
+  return {
+    batches,
+    lastAssignedDate: progress.lastAssignedDate,
+    lastCompletedDate:
+      isDateKey(progress.lastCompletedDate) ? progress.lastCompletedDate : null,
+    lastFreezeUsedDate:
+      isDateKey(progress.lastFreezeUsedDate) ? progress.lastFreezeUsedDate : null,
+    currentStreak: Math.max(0, progress.currentStreak),
+    bestStreak: Math.max(0, progress.bestStreak),
+    freezesAvailable: Math.min(2, Math.max(0, progress.freezesAvailable)),
+    rewardedRecoverySessionIds: progress.rewardedRecoverySessionIds.filter(
+      (id): id is string => typeof id === 'string'
+    ),
+  };
+}
+
+export function saveDailyQuizProgress(progress: DailyQuizProgress | null): boolean {
+  return safeWrite(KEYS.dailyQuizProgress, progress);
 }
 
 export function loadAdminAuth(): boolean {

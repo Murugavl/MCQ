@@ -454,6 +454,11 @@ export const QuizScreen: React.FC = () => {
                 <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600">
                   {getCategoryLabel(currentQuestion.category)}
                 </span>
+                {session.config.mode && (
+                  <span className="rounded-full bg-orange-50 px-2.5 py-0.5 text-xs font-semibold text-orange-700">
+                    {session.config.mode === 'daily' ? 'Daily Quiz' : 'Streak Recovery'}
+                  </span>
+                )}
                 {currentQuestion.subcategory && (
                   <span className="rounded-full bg-violet-50 px-2.5 py-0.5 text-xs font-medium text-violet-700">
                     {currentQuestion.subcategory}
@@ -678,7 +683,11 @@ export const QuizScreen: React.FC = () => {
       <ConfirmModal
         open={finishModalOpen}
         title="Finish this quiz?"
-        description="Submit your quiz now to view your full score breakdown, accuracy, and question explanations."
+        description={
+          session.config.mode
+            ? 'Submit every question before finishing this challenge. Your streak or freeze is awarded after all answers are submitted.'
+            : 'Submit your quiz now to view your full score breakdown, accuracy, and question explanations.'
+        }
         confirmLabel="Submit & View Results"
         cancelLabel="Continue Quiz"
         variant={statusCounts.unanswered > 0 ? 'warning' : 'primary'}

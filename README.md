@@ -76,7 +76,7 @@ python seed.py
 uvicorn app.main:app --reload --port 8000
 ```
 
-When the bundled question bank changes, rerun `python seed.py` from `backend/`; it inserts missing questions without changing existing question records and skips matching IDs or complete question content. Chart and diagram crops for the second data-analysis set are stored in `frontend/public/rrb-data-analysis-2026-part2/`.
+When the bundled question bank changes, rerun `python seed.py` from `backend/`; it inserts missing questions without changing existing question content, skips matching IDs or complete question content, and migrates the former `RRB Station Master` category label to `Data Analysis and Interpretation`. Chart and diagram crops for the second data-analysis set are stored in `frontend/public/rrb-data-analysis-2026-part2/`.
 
 - Health check: `http://127.0.0.1:8000/api/health`
 - Interactive API docs (Swagger): `http://127.0.0.1:8000/docs`
@@ -95,6 +95,10 @@ Open `http://localhost:5173/`.
 
 - When `backend/.env` has a valid MongoDB Atlas URI and FastAPI is running, the sidebar footer shows **MongoDB Atlas connected**, and all questions, quiz history, settings, non-repeating `seenQuestionIds` pool, and JWT admin auth run through MongoDB Atlas.
 - Until MongoDB Atlas is configured, the app stays usable in **Local storage fallback** mode so your practice data still persists locally in the browser.
+
+## Daily Quiz & Streak
+
+The Daily Quiz adds 10 random questions from all topics each local calendar day. Its quiz grows cumulatively, so the complete accumulated set must be submitted to extend the streak. Users start with two streak freezes; a missed day automatically spends one when available. Completing a separate 10-question random challenge restores one spent freeze, up to the two-freeze limit. Daily quiz and streak progress is stored in the browser because the app has no user account identity for safely syncing personal streaks.
 
 ## Admin Credentials
 

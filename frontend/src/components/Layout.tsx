@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import {
   BarChart3,
   BookOpenCheck,
+  CalendarDays,
   GraduationCap,
   Home,
   LayoutDashboard,
@@ -41,6 +42,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   const navItems: NavItem[] = [
     { id: 'home', label: 'Home', icon: Home },
     { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
+    { id: 'daily-quiz', label: 'Daily Quiz', icon: CalendarDays },
     {
       id: 'study',
       label: 'Study Q&A',
