@@ -1,6 +1,6 @@
 """One-time idempotent seed script for MongoDB Atlas.
 
-Loads all 2,218 questions from backend/data/questions_seed.json
+Loads all 2,738 questions from backend/data/questions_seed.json
 and ensures the bcrypt-hashed admin user from backend/.env exists.
 
 Usage:
@@ -61,9 +61,22 @@ def main() -> None:
 
     if new_docs:
         db.questions.insert_many(new_docs)
+    refreshed_contexts = 0
+    for question in seed_questions:
+        if (
+            question["id"].startswith("rrb-da-2026-")
+            and question["id"] in existing_ids
+            and question.get("context")
+        ):
+            result = db.questions.update_one(
+                {"id": question["id"]},
+                {"$set": {"context": question["context"]}},
+            )
+            refreshed_contexts += result.modified_count
     print(
         f"Seed complete: inserted {len(new_docs)} new question(s), "
-        f"skipped {len(seed_questions) - len(new_docs)} already present. "
+        f"skipped {len(seed_questions) - len(new_docs)} already present, "
+        f"refreshed {refreshed_contexts} table context(s). "
         f"Total in DB: {db.questions.count_documents({})}"
     )
 

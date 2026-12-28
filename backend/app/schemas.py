@@ -16,6 +16,9 @@ class QuestionDraft(BaseModel):
     options: QuestionOptions
     correctAnswer: OptionKey
     explanation: str | None = None
+    context: str | None = None
+    contextImageUrl: str | None = None
+    contextImageAlt: str | None = None
     category: str | None = None
     subcategory: str | None = None
     subtopic: str | None = None

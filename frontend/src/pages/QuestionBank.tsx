@@ -15,6 +15,7 @@ import {
 import { useApp } from '../context/AppContext';
 import { OPTION_KEYS, type Question, type QuestionDraft } from '../types';
 import { QuestionFormModal } from '../components/QuestionFormModal';
+import { QuestionStimulus } from '../components/QuestionStimulus';
 import { ImportModal } from '../components/ImportModal';
 import { ConfirmModal } from '../components/ConfirmModal';
 import {
@@ -410,6 +411,12 @@ export const QuestionBank: React.FC = () => {
                     <h3 className="mt-2.5 text-sm font-semibold leading-relaxed text-slate-900 sm:text-base">
                       {question.text}
                     </h3>
+
+                    <QuestionStimulus
+                      context={question.context}
+                      imageUrl={question.contextImageUrl}
+                      imageAlt={question.contextImageAlt}
+                    />
 
                     <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
                       {OPTION_KEYS.map((key) => {

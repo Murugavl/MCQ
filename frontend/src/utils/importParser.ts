@@ -109,6 +109,14 @@ function validateRecord(
     'note',
     'notes',
   ]);
+  const context = getStringValue(record, ['context', 'sharedContext', 'stimulus', 'data']);
+  const contextImageUrl = getStringValue(record, [
+    'contextImageUrl',
+    'imageUrl',
+    'diagramUrl',
+    'chartUrl',
+  ]);
+  const contextImageAlt = getStringValue(record, ['contextImageAlt', 'imageAlt', 'diagramAlt']);
   const category = getStringValue(record, [
     'category',
     'topic',
@@ -163,6 +171,9 @@ function validateRecord(
       },
       correctAnswer,
       explanation: explanation || undefined,
+      context: context || undefined,
+      contextImageUrl: contextImageUrl || undefined,
+      contextImageAlt: contextImageAlt || undefined,
       category: category || undefined,
       subcategory: subcategory || undefined,
       subtopic: subtopic || undefined,

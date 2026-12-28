@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { OPTION_KEYS } from '../types';
+import { QuestionStimulus } from '../components/QuestionStimulus';
 import {
   getCategoryHierarchy,
   getCategoryLabel,
@@ -255,6 +256,12 @@ export const StudyQA: React.FC = () => {
                 <h2 className="mt-2.5 text-sm font-semibold leading-relaxed text-slate-900 sm:text-base">
                   {question.text}
                 </h2>
+
+                <QuestionStimulus
+                  context={question.context}
+                  imageUrl={question.contextImageUrl}
+                  imageAlt={question.contextImageAlt}
+                />
 
                 {viewMode === 'compact' ? (
                   showAnswers ? (

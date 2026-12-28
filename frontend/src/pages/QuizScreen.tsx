@@ -19,6 +19,7 @@ import {
 import { useApp } from '../context/AppContext';
 import { OPTION_KEYS, type OptionKey } from '../types';
 import { ConfirmModal } from '../components/ConfirmModal';
+import { QuestionStimulus } from '../components/QuestionStimulus';
 import { formatDuration, getCategoryLabel } from '../utils/quizHelpers';
 
 export const QuizScreen: React.FC = () => {
@@ -484,6 +485,12 @@ export const QuizScreen: React.FC = () => {
             <h1 className="mt-5 text-lg font-semibold leading-relaxed text-slate-900 sm:text-xl">
               {currentQuestion.text}
             </h1>
+
+            <QuestionStimulus
+              context={currentQuestion.context}
+              imageUrl={currentQuestion.contextImageUrl}
+              imageAlt={currentQuestion.contextImageAlt}
+            />
 
             {/* Options List */}
             <div className="mt-6 space-y-3" role="radiogroup" aria-label="Answer options">

@@ -9,6 +9,7 @@ MCQ/
 ├── frontend/                  # React + TypeScript + Vite + Tailwind CSS
 │   ├── .env                   # Local frontend environment variables (gitignored)
 │   ├── .env.example           # Example frontend env template
+│   ├── public/rrb-data-analysis/ # Bundled charts and diagrams for data questions
 │   └── src/
 │       ├── services/api.ts    # Typed API client for FastAPI backend
 │       └── ...                # Pages, components, context, utils, seed data
@@ -18,7 +19,7 @@ MCQ/
 │   ├── requirements.txt       # Python dependencies
 │   ├── seed.py                # One-time idempotent MongoDB Atlas seeder
 │   ├── data/
-│   │   └── questions_seed.json # 2,218 Current Affairs and Basic Science questions
+│   │   └── questions_seed.json # 2,738 Current Affairs, Basic Science, and Data Analysis questions
 │   └── app/
 │       ├── main.py            # FastAPI entrypoint, CORS, /api/health
 │       ├── config.py          # Loads backend/.env via pydantic-settings
@@ -28,6 +29,8 @@ MCQ/
 │       └── routes/            # auth, questions, history, progress, settings
 └── .gitignore                 # Ignores .env, venv/, node_modules/, dist/
 ```
+
+Questions can include shared table or passage context and a chart or diagram image. These fields are displayed in quizzes, Study Q&A, and answer review, and are preserved by JSON/CSV imports and the API.
 
 ## 1. Configure MongoDB Atlas & Environment Files
 
@@ -66,12 +69,14 @@ python -m venv venv
 # Install dependencies
 pip install -r requirements.txt
 
-# One-time seed: uploads all 2,218 questions + bcrypt-hashed admin account
+# One-time seed: uploads all 2,738 questions + bcrypt-hashed admin account
 python seed.py
 
 # Run FastAPI server
 uvicorn app.main:app --reload --port 8000
 ```
+
+When the bundled question bank changes, rerun `python seed.py` from `backend/`; it adds new questions without duplicating existing IDs and refreshes bundled table layouts.
 
 - Health check: `http://127.0.0.1:8000/api/health`
 - Interactive API docs (Swagger): `http://127.0.0.1:8000/docs`
@@ -109,7 +114,7 @@ Open `http://localhost:5173/`.
 | `PUT` | `/api/questions/{id}` | Admin | Updates an existing question |
 | `DELETE` | `/api/questions/{id}` | Admin | Deletes a question |
 | `POST` | `/api/questions/bulk-delete` | Admin | Deletes multiple questions |
-| `POST` | `/api/questions/reset` | Admin | Resets DB bank to all 2,218 seed questions |
+| `POST` | `/api/questions/reset` | Admin | Resets DB bank to all 2,738 seed questions |
 | `GET/POST/DELETE` | `/api/history` | Public | Reads, saves, or clears quiz history |
 | `GET/PUT/DELETE` | `/api/progress` | Public | Reads, updates, or resets `seenQuestionIds` |
 | `GET/PUT` | `/api/settings` | Public | Reads or updates default quiz settings |

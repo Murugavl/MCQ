@@ -15,6 +15,9 @@ export interface Question {
   options: QuestionOptions;
   correctAnswer: OptionKey;
   explanation?: string;
+  context?: string;
+  contextImageUrl?: string;
+  contextImageAlt?: string;
   category?: string;
   subcategory?: string;
   subtopic?: string;
@@ -27,6 +30,9 @@ export interface QuestionDraft {
   options: QuestionOptions;
   correctAnswer: OptionKey;
   explanation?: string;
+  context?: string;
+  contextImageUrl?: string;
+  contextImageAlt?: string;
   category?: string;
   subcategory?: string;
   subtopic?: string;

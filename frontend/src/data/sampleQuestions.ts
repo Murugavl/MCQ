@@ -1,8 +1,9 @@
 import type { Question } from '../types';
 import { RRB_CURRENT_AFFAIRS_2026 } from './rrbCurrentAffairs2026';
 import { BSM_BASIC_SCIENCE_2026 } from './bsmBasicScience';
+import { RRB_DATA_ANALYSIS_2026 } from './rrbDataAnalysis2026';
 
-export const DATASET_VERSION = 'rrb-bsm-2026-v11';
+export const DATASET_VERSION = 'rrb-bsm-2026-v13';
 
 export const LEGACY_SAMPLE_IDS = new Set([
   'sample-python-1',
@@ -13,6 +14,7 @@ export const LEGACY_SAMPLE_IDS = new Set([
 export const SAMPLE_QUESTIONS: Question[] = [
   ...RRB_CURRENT_AFFAIRS_2026,
   ...BSM_BASIC_SCIENCE_2026,
+  ...RRB_DATA_ANALYSIS_2026,
 ];
 
 export const SAMPLE_JSON_TEMPLATE = JSON.stringify(
@@ -24,6 +26,9 @@ export const SAMPLE_JSON_TEMPLATE = JSON.stringify(
     optionD: q.options.D,
     correctAnswer: q.correctAnswer,
     explanation: q.explanation ?? '',
+    context: q.context ?? '',
+    contextImageUrl: q.contextImageUrl ?? '',
+    contextImageAlt: q.contextImageAlt ?? '',
     category: q.category ?? '',
     subcategory: q.subcategory ?? '',
     subtopic: q.subtopic ?? '',
@@ -33,7 +38,7 @@ export const SAMPLE_JSON_TEMPLATE = JSON.stringify(
 );
 
 export const SAMPLE_CSV_TEMPLATE = [
-  'question,optionA,optionB,optionC,optionD,correctAnswer,explanation,category,subcategory,subtopic',
+  'question,optionA,optionB,optionC,optionD,correctAnswer,explanation,context,contextImageUrl,contextImageAlt,category,subcategory,subtopic',
   ...RRB_CURRENT_AFFAIRS_2026.slice(0, 3).map((q) =>
     [
       q.text,
@@ -43,6 +48,9 @@ export const SAMPLE_CSV_TEMPLATE = [
       q.options.D,
       q.correctAnswer,
       q.explanation ?? '',
+      q.context ?? '',
+      q.contextImageUrl ?? '',
+      q.contextImageAlt ?? '',
       q.category ?? '',
       q.subcategory ?? '',
       q.subtopic ?? '',

@@ -17,6 +17,7 @@ import {
 import { useApp } from '../context/AppContext';
 import { OPTION_KEYS } from '../types';
 import { formatDuration, getCategoryLabel } from '../utils/quizHelpers';
+import { QuestionStimulus } from '../components/QuestionStimulus';
 
 type ReviewFilter = 'all' | 'correct' | 'incorrect' | 'unanswered' | 'marked';
 
@@ -382,6 +383,12 @@ export const Results: React.FC = () => {
                   <h3 className="mt-3 text-base font-semibold leading-relaxed text-slate-900">
                     {question.text}
                   </h3>
+
+                  <QuestionStimulus
+                    context={question.context}
+                    imageUrl={question.contextImageUrl}
+                    imageAlt={question.contextImageAlt}
+                  />
 
                   <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                     {OPTION_KEYS.map((key) => {

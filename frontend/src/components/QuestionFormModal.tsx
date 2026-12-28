@@ -16,6 +16,9 @@ const EMPTY_FORM: QuestionDraft = {
   options: { A: '', B: '', C: '', D: '' },
   correctAnswer: 'A',
   explanation: '',
+  context: '',
+  contextImageUrl: '',
+  contextImageAlt: '',
   category: '',
   subcategory: '',
   subtopic: '',
@@ -47,6 +50,9 @@ const QuestionFormModalInner: React.FC<Omit<QuestionFormModalProps, 'open'>> = (
           options: { ...editingQuestion.options },
           correctAnswer: editingQuestion.correctAnswer,
           explanation: editingQuestion.explanation ?? '',
+          context: editingQuestion.context ?? '',
+          contextImageUrl: editingQuestion.contextImageUrl ?? '',
+          contextImageAlt: editingQuestion.contextImageAlt ?? '',
           category: editingQuestion.category ?? '',
           subcategory: editingQuestion.subcategory ?? '',
           subtopic: editingQuestion.subtopic ?? '',
@@ -91,6 +97,9 @@ const QuestionFormModalInner: React.FC<Omit<QuestionFormModalProps, 'open'>> = (
         },
         correctAnswer: form.correctAnswer,
         explanation: form.explanation?.trim() || undefined,
+        context: form.context?.trim() || undefined,
+        contextImageUrl: form.contextImageUrl?.trim() || undefined,
+        contextImageAlt: form.contextImageAlt?.trim() || undefined,
         category: form.category?.trim() || undefined,
         subcategory: form.subcategory?.trim() || undefined,
         subtopic: form.subtopic?.trim() || undefined,
@@ -104,6 +113,9 @@ const QuestionFormModalInner: React.FC<Omit<QuestionFormModalProps, 'open'>> = (
         options: { A: '', B: '', C: '', D: '' },
         correctAnswer: 'A',
         explanation: '',
+        context: '',
+        contextImageUrl: '',
+        contextImageAlt: '',
         category: prev.category, // preserve topic for rapid entry
         subcategory: prev.subcategory,
         subtopic: prev.subtopic,
@@ -187,6 +199,39 @@ const QuestionFormModalInner: React.FC<Omit<QuestionFormModalProps, 'open'>> = (
               }`}
             />
             {errors.text && <p className="mt-1 text-xs font-medium text-rose-600">{errors.text}</p>}
+          </div>
+
+          {/* Optional shared table, passage, or visual used by this question set */}
+          <div className="space-y-3 rounded-xl border border-slate-200 bg-slate-50/60 p-4">
+            <p className="text-sm font-medium text-slate-700">
+              Shared information <span className="text-xs font-normal text-slate-400">(optional)</span>
+            </p>
+            <textarea
+              id="q-context"
+              rows={4}
+              value={form.context ?? ''}
+              onChange={(e) => setForm((prev) => ({ ...prev, context: e.target.value }))}
+              placeholder="Paste a shared passage, table, or data description for this question..."
+              className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500"
+            />
+            <input
+              id="q-context-image"
+              type="text"
+              value={form.contextImageUrl ?? ''}
+              onChange={(e) => setForm((prev) => ({ ...prev, contextImageUrl: e.target.value }))}
+              placeholder="Chart or diagram image URL (optional)"
+              aria-label="Chart or diagram image URL"
+              className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500"
+            />
+            <input
+              id="q-context-image-alt"
+              type="text"
+              value={form.contextImageAlt ?? ''}
+              onChange={(e) => setForm((prev) => ({ ...prev, contextImageAlt: e.target.value }))}
+              placeholder="Image description for screen readers (optional)"
+              aria-label="Image description for screen readers"
+              className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500"
+            />
           </div>
 
           {/* Options Grid */}

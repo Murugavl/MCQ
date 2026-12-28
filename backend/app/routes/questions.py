@@ -52,6 +52,9 @@ def create_question(
         },
         "correctAnswer": draft.correctAnswer,
         "explanation": draft.explanation.strip() if draft.explanation and draft.explanation.strip() else None,
+        "context": draft.context.strip() if draft.context and draft.context.strip() else None,
+        "contextImageUrl": draft.contextImageUrl.strip() if draft.contextImageUrl and draft.contextImageUrl.strip() else None,
+        "contextImageAlt": draft.contextImageAlt.strip() if draft.contextImageAlt and draft.contextImageAlt.strip() else None,
         "category": draft.category.strip() if draft.category and draft.category.strip() else None,
         "subcategory": draft.subcategory.strip() if draft.subcategory and draft.subcategory.strip() else None,
         "subtopic": draft.subtopic.strip() if draft.subtopic and draft.subtopic.strip() else None,
@@ -60,6 +63,12 @@ def create_question(
     }
     if doc["explanation"] is None:
         doc.pop("explanation")
+    if doc["context"] is None:
+        doc.pop("context")
+    if doc["contextImageUrl"] is None:
+        doc.pop("contextImageUrl")
+    if doc["contextImageAlt"] is None:
+        doc.pop("contextImageAlt")
     if doc["category"] is None:
         doc.pop("category")
     if doc["subcategory"] is None:
@@ -105,6 +114,12 @@ def bulk_import_questions(
         }
         if draft.explanation and draft.explanation.strip():
             doc["explanation"] = draft.explanation.strip()
+        if draft.context and draft.context.strip():
+            doc["context"] = draft.context.strip()
+        if draft.contextImageUrl and draft.contextImageUrl.strip():
+            doc["contextImageUrl"] = draft.contextImageUrl.strip()
+        if draft.contextImageAlt and draft.contextImageAlt.strip():
+            doc["contextImageAlt"] = draft.contextImageAlt.strip()
         if draft.category and draft.category.strip():
             doc["category"] = draft.category.strip()
         if draft.subcategory and draft.subcategory.strip():
@@ -150,6 +165,13 @@ def update_question(
         updates["explanation"] = draft.explanation.strip()
     else:
         unsets["explanation"] = ""
+
+    for field in ("context", "contextImageUrl", "contextImageAlt"):
+        value = getattr(draft, field)
+        if value and value.strip():
+            updates[field] = value.strip()
+        else:
+            unsets[field] = ""
 
     if draft.category and draft.category.strip():
         updates["category"] = draft.category.strip()
