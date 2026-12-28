@@ -3,8 +3,9 @@ import { RRB_CURRENT_AFFAIRS_2026 } from './rrbCurrentAffairs2026';
 import { BSM_BASIC_SCIENCE_2026 } from './bsmBasicScience';
 import { RRB_DATA_ANALYSIS_2026 } from './rrbDataAnalysis2026';
 import { RRB_DATA_ANALYSIS_2026_PART2 } from './rrbDataAnalysis2026Part2';
+import { RRB_LOGICAL_CAPABILITY_2026 } from './rrbLogicalCapability2026';
 
-export const DATASET_VERSION = 'rrb-bsm-2026-v15';
+export const DATASET_VERSION = 'rrb-bsm-2026-v16';
 
 export const LEGACY_SAMPLE_IDS = new Set([
   'sample-python-1',
@@ -17,6 +18,7 @@ export const SAMPLE_QUESTIONS: Question[] = [
   ...BSM_BASIC_SCIENCE_2026,
   ...RRB_DATA_ANALYSIS_2026,
   ...RRB_DATA_ANALYSIS_2026_PART2,
+  ...RRB_LOGICAL_CAPABILITY_2026,
 ];
 
 export const SAMPLE_JSON_TEMPLATE = JSON.stringify(

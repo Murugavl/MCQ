@@ -10,6 +10,7 @@ MCQ/
 │   ├── .env                   # Local frontend environment variables (gitignored)
 │   ├── .env.example           # Example frontend env template
 │   ├── public/rrb-data-analysis/ # Bundled charts and diagrams for data questions
+│   ├── public/rrb-logical-capability/ # Shared diagrams for logical-reasoning questions
 │   └── src/
 │       ├── services/api.ts    # Typed API client for FastAPI backend
 │       └── ...                # Pages, components, context, utils, seed data
@@ -19,7 +20,7 @@ MCQ/
 │   ├── requirements.txt       # Python dependencies
 │   ├── seed.py                # One-time idempotent MongoDB Atlas seeder
 │   ├── data/
-│   │   └── questions_seed.json # 3,258 Current Affairs, Basic Science, and Data Analysis questions
+│   │   └── questions_seed.json # 3,658 Current Affairs, Basic Science, Data Analysis, and Logical Capability questions
 │   └── app/
 │       ├── main.py            # FastAPI entrypoint, CORS, /api/health
 │       ├── config.py          # Loads backend/.env via pydantic-settings
