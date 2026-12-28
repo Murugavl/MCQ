@@ -4,6 +4,7 @@ import {
   LEGACY_SAMPLE_IDS,
   SAMPLE_QUESTIONS,
 } from '../data/sampleQuestions';
+import { getQuestionDuplicateKey } from './questionIdentity';
 
 const KEYS = {
   questions: 'prepdesk_questions_v1',
@@ -76,14 +77,12 @@ export function loadQuestions(): Question[] {
   // while preserving any custom non-duplicate questions they added manually.
   if (storedVersion !== DATASET_VERSION) {
     const sampleIds = new Set(SAMPLE_QUESTIONS.map((q) => q.id));
-    const sampleTexts = new Set(
-      SAMPLE_QUESTIONS.map((q) => q.text.trim().toLowerCase())
-    );
+    const sampleQuestionKeys = new Set(SAMPLE_QUESTIONS.map(getQuestionDuplicateKey));
     const customQuestions = existing.filter(
       (q) =>
         !LEGACY_SAMPLE_IDS.has(q.id) &&
         !sampleIds.has(q.id) &&
-        !sampleTexts.has(q.text.trim().toLowerCase())
+        !sampleQuestionKeys.has(getQuestionDuplicateKey(q))
     );
     const merged = [...SAMPLE_QUESTIONS, ...customQuestions];
     saveQuestions(merged);

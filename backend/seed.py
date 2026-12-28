@@ -1,6 +1,6 @@
-"""One-time idempotent seed script for MongoDB Atlas.
+"""Idempotently add missing questions from the bundled bank to MongoDB Atlas.
 
-Loads all 2,738 questions from backend/data/questions_seed.json
+Loads all 3,258 questions from backend/data/questions_seed.json
 and ensures the bcrypt-hashed admin user from backend/.env exists.
 
 Usage:
@@ -15,6 +15,7 @@ from pathlib import Path
 from app.auth import hash_password
 from app.config import settings
 from app.database import close_mongo, connect_to_mongo, get_db
+from app.question_identity import question_duplicate_key
 
 SEED_PATH = Path(__file__).resolve().parent / "data" / "questions_seed.json"
 
@@ -49,34 +50,42 @@ def main() -> None:
     )
     print(f"Admin account ready: username='{settings.ADMIN_USERNAME}'")
 
-    # 2. Seed all questions idempotently (never duplicates existing IDs)
+    # 2. Insert only questions with new IDs and content.
     if not SEED_PATH.exists():
         print(f"ERROR: Seed file not found at {SEED_PATH}")
         close_mongo()
         raise SystemExit(1)
 
     seed_questions = json.loads(SEED_PATH.read_text(encoding="utf-8"))
-    existing_ids = {doc["id"] for doc in db.questions.find({}, {"_id": 0, "id": 1})}
-    new_docs = [dict(q) for q in seed_questions if q["id"] not in existing_ids]
+    existing_questions = list(
+        db.questions.find(
+            {},
+            {
+                "_id": 0,
+                "id": 1,
+                "text": 1,
+                "options": 1,
+                "context": 1,
+                "contextImageUrl": 1,
+            },
+        )
+    )
+    existing_ids = {doc["id"] for doc in existing_questions if doc.get("id")}
+    existing_content = {question_duplicate_key(doc) for doc in existing_questions}
+    new_docs = []
+    for question in seed_questions:
+        identity = question_duplicate_key(question)
+        if question["id"] in existing_ids or identity in existing_content:
+            continue
+        new_docs.append(dict(question))
+        existing_ids.add(question["id"])
+        existing_content.add(identity)
 
     if new_docs:
         db.questions.insert_many(new_docs)
-    refreshed_contexts = 0
-    for question in seed_questions:
-        if (
-            question["id"].startswith("rrb-da-2026-")
-            and question["id"] in existing_ids
-            and question.get("context")
-        ):
-            result = db.questions.update_one(
-                {"id": question["id"]},
-                {"$set": {"context": question["context"]}},
-            )
-            refreshed_contexts += result.modified_count
     print(
         f"Seed complete: inserted {len(new_docs)} new question(s), "
-        f"skipped {len(seed_questions) - len(new_docs)} already present, "
-        f"refreshed {refreshed_contexts} table context(s). "
+        f"skipped {len(seed_questions) - len(new_docs)} already present by ID or content. "
         f"Total in DB: {db.questions.count_documents({})}"
     )
 

@@ -8,6 +8,7 @@ from fastapi import APIRouter, Depends, HTTPException, status
 
 from ..auth import require_admin
 from ..database import get_db
+from ..question_identity import question_duplicate_key
 from ..schemas import BulkDeleteRequest, BulkImportRequest, QuestionDraft, QuestionModel
 
 router = APIRouter(prefix="/questions", tags=["Questions"])
@@ -85,29 +86,40 @@ def bulk_import_questions(
     _: str = Depends(require_admin),
 ) -> dict[str, Any]:
     db = get_db()
-    existing_texts = {
-        doc.get("text", "").strip().lower()
-        for doc in db.questions.find({}, {"_id": 0, "text": 1})
+    existing_questions = {
+        question_duplicate_key(doc)
+        for doc in db.questions.find(
+            {},
+            {"_id": 0, "text": 1, "options": 1, "context": 1, "contextImageUrl": 1},
+        )
     }
     now = _now_iso()
     to_insert: list[dict[str, Any]] = []
     skipped = 0
 
     for draft in payload.questions:
-        norm_text = draft.text.strip().lower()
-        if payload.skipDuplicates and norm_text in existing_texts:
+        doc_options = {
+            "A": draft.options.A.strip(),
+            "B": draft.options.B.strip(),
+            "C": draft.options.C.strip(),
+            "D": draft.options.D.strip(),
+        }
+        identity = question_duplicate_key(
+            {
+                "text": draft.text,
+                "options": doc_options,
+                "context": draft.context,
+                "contextImageUrl": draft.contextImageUrl,
+            }
+        )
+        if payload.skipDuplicates and identity in existing_questions:
             skipped += 1
             continue
-        existing_texts.add(norm_text)
+        existing_questions.add(identity)
         doc: dict[str, Any] = {
             "id": f"q-{uuid4()}",
             "text": draft.text.strip(),
-            "options": {
-                "A": draft.options.A.strip(),
-                "B": draft.options.B.strip(),
-                "C": draft.options.C.strip(),
-                "D": draft.options.D.strip(),
-            },
+            "options": doc_options,
             "correctAnswer": draft.correctAnswer,
             "createdAt": now,
             "updatedAt": now,

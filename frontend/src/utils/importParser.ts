@@ -5,6 +5,7 @@ import type {
   Question,
   QuestionDraft,
 } from '../types';
+import { getQuestionDuplicateKey } from './questionIdentity';
 
 function normalizeKey(raw: string): string {
   return raw.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -182,12 +183,12 @@ function validateRecord(
 }
 
 function countDuplicates(drafts: QuestionDraft[], existing: Question[]): number {
-  const existingTexts = new Set(existing.map((q) => q.text.trim().toLowerCase()));
+  const existingQuestions = new Set(existing.map(getQuestionDuplicateKey));
   const seen = new Set<string>();
   let dupes = 0;
   drafts.forEach((d) => {
-    const key = d.text.trim().toLowerCase();
-    if (existingTexts.has(key) || seen.has(key)) {
+    const key = getQuestionDuplicateKey(d);
+    if (existingQuestions.has(key) || seen.has(key)) {
       dupes += 1;
     }
     seen.add(key);
