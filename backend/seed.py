@@ -1,6 +1,6 @@
 """Idempotently add missing questions from the bundled bank to MongoDB Atlas.
 
-Loads all 3,938 questions from backend/data/questions_seed.json
+Loads all 4,338 questions from backend/data/questions_seed.json
 and ensures the bcrypt-hashed admin user from backend/.env exists.
 
 Usage:

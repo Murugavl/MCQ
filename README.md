@@ -20,7 +20,7 @@ MCQ/
 │   ├── requirements.txt       # Python dependencies
 │   ├── seed.py                # One-time idempotent MongoDB Atlas seeder
 │   ├── data/
-│   │   └── questions_seed.json # 3,938 Current Affairs, Basic Science, Data Analysis, Logical Capability, and Mental Reasoning questions
+│   │   └── questions_seed.json # 4,338 Current Affairs, Basic Science, Data Analysis, Logical Capability, and Mental Reasoning questions
 │   └── app/
 │       ├── main.py            # FastAPI entrypoint, CORS, /api/health
 │       ├── config.py          # Loads backend/.env via pydantic-settings
@@ -70,7 +70,7 @@ python -m venv venv
 # Install dependencies
 pip install -r requirements.txt
 
-# One-time seed: uploads all 3,938 questions + bcrypt-hashed admin account
+# One-time seed: uploads all 4,338 questions + bcrypt-hashed admin account
 python seed.py
 
 # Run FastAPI server
@@ -119,7 +119,7 @@ The Daily Quiz adds 10 random questions from all topics each local calendar day.
 | `PUT` | `/api/questions/{id}` | Admin | Updates an existing question |
 | `DELETE` | `/api/questions/{id}` | Admin | Deletes a question |
 | `POST` | `/api/questions/bulk-delete` | Admin | Deletes multiple questions |
-| `POST` | `/api/questions/reset` | Admin | Resets DB bank to all 3,938 seed questions |
+| `POST` | `/api/questions/reset` | Admin | Resets DB bank to all 4,338 seed questions |
 | `GET/POST/DELETE` | `/api/history` | Public | Reads, saves, or clears quiz history |
 | `GET/PUT/DELETE` | `/api/progress` | Public | Reads, updates, or resets `seenQuestionIds` |
 | `GET/PUT` | `/api/settings` | Public | Reads or updates default quiz settings |
