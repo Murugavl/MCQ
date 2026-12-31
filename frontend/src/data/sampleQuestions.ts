@@ -3,11 +3,14 @@ import { RRB_CURRENT_AFFAIRS_2026 } from './rrbCurrentAffairs2026';
 import { BSM_BASIC_SCIENCE_2026 } from './bsmBasicScience';
 import { RRB_DATA_ANALYSIS_2026 } from './rrbDataAnalysis2026';
 import { RRB_DATA_ANALYSIS_2026_PART2 } from './rrbDataAnalysis2026Part2';
+import { RRB_DATA_ANALYSIS_2026_PART3 } from './rrbDataAnalysis2026Part3';
+import { RRB_DATA_ANALYSIS_2026_PART4 } from './rrbDataAnalysis2026Part4';
 import { RRB_LOGICAL_CAPABILITY_2026 } from './rrbLogicalCapability2026';
 import { RRB_MENTAL_REASONING_2026 } from './rrbMentalReasoning2026';
+import { RRB_MENTAL_REASONING_2026_PART2 } from './rrbMentalReasoning2026Part2';
 import { RRB_LOGICAL_CAPABILITY_TOPICS_2026 } from './rrbLogicalCapabilityTopics2026';
 
-export const DATASET_VERSION = 'rrb-bsm-2026-v18';
+export const DATASET_VERSION = 'rrb-bsm-2026-v21';
 
 export const LEGACY_SAMPLE_IDS = new Set([
   'sample-python-1',
@@ -20,8 +23,11 @@ export const SAMPLE_QUESTIONS: Question[] = [
   ...BSM_BASIC_SCIENCE_2026,
   ...RRB_DATA_ANALYSIS_2026,
   ...RRB_DATA_ANALYSIS_2026_PART2,
+  ...RRB_DATA_ANALYSIS_2026_PART3,
+  ...RRB_DATA_ANALYSIS_2026_PART4,
   ...RRB_LOGICAL_CAPABILITY_2026,
   ...RRB_MENTAL_REASONING_2026,
+  ...RRB_MENTAL_REASONING_2026_PART2,
   ...RRB_LOGICAL_CAPABILITY_TOPICS_2026,
 ];
 

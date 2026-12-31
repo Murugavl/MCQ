@@ -539,7 +539,7 @@ export const QuestionBank: React.FC = () => {
       <ConfirmModal
         open={resetSampleOpen}
         title="Reset to default question bank?"
-        description="This will replace your current question bank with all 2,218 default questions across Current Affairs and Basic Science and Mathematics."
+        description="This will replace your current question bank with all 5,546 default questions across all categories."
         confirmLabel="Reset Bank"
         variant="warning"
         onCancel={() => setResetSampleOpen(false)}
